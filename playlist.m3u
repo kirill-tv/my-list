@@ -4,8 +4,6 @@
 # MyList-Check: /who iNa68en
 #EXTM3U url-tvg="https://epg.bcumedia.pro/epg.xml.gz"
 #EXTM3U url-tvg="http://epg.streaming-elbrus.su/xmltv/epg.xml.gz,https://doas.top/epg.xml.gz,https://rus.epg.team/3.1.xml.gz,http://epg.cdntv.online/full.xml.gz,https://iptvx.one/EPG,http://epg.one/epg2.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz"
-#EXTINF:0 tvg-rec="7",VF Сериалы Турции
-
 #EXTGRP:Общие
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/2402/index.m3u8
 #EXTINF:0 tvg-rec="0" tvg-logo="http://epg.one/img2/983.png" tvg-id="146",Первый канал HD orig
@@ -372,6 +370,8 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU
 #EXTGRP:Общие
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/16025/index.m3u8
 
+
+#EXTINF:0 tvg-rec="7",VF Сериалы Турции
 #EXTGRP:кино
 https://8z5hionr.streamoras.top/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/9123/index.m3u8
 #EXTINF:0 tvg-rec="0",НТВ Скорая помощь
