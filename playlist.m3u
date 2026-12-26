@@ -3,6 +3,119 @@
 # MyList-Watermark: code=iNa68en; user=unknown; hash=5c7e06dcd53c255a
 # MyList-Check: /who iNa68en
 #EXTM3U url-tvg="https://epg.bcumedia.pro/epg.xml.gz"
+
+
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=37r0i4iGPQZJD4e8EdIalg&e=2091270828&scheme=https
+#EXTINF:-1 tvg-id="pervy" tvg-name="ПЕРВЫЙ КАНАЛ HD" tvg-logo="https://iptvx.one/picons/pervy.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ПЕРВЫЙ КАНАЛ FHD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=1TV_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
+#EXTINF:-1 tvg-id="rossia1" tvg-name="РОССИЯ 1 HD" tvg-logo="https://iptvx.one/picons/rossia1.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РОССИЯ 1 FHD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="rossia1" tvg-name="РОССИЯ HD" tvg-logo="https://iptvx.one/picons/rossia1.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РОССИЯ 1 HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Rossia_1_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
+#EXTINF:-1 tvg-id="ntv" tvg-name="НТВ HD" tvg-logo="https://iptvx.one/picons/ntv.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", НТВ FHD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://cdn.ntv.ru/ntv-msk_hd/rewind-7150.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
+#EXTINF:-1 tvg-id="ntv" tvg-name="НТВ HD" tvg-logo="https://iptvx.one/picons/ntv.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", НТВ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=NTV_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
+#EXTINF:-1 tvg-id="tnt" tvg-name="ТНТ HD" tvg-logo="https://iptvx.one/picons/tnt.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ТНТ FHD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=hOsaGSdMarg9o_OFMDJfkA&e=2091270829&scheme=https
+#EXTINF:-1 tvg-id="tnt" tvg-name="ТНТ HD" tvg-logo="https://iptvx.one/picons/tnt.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ТНТ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=tnt_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
+#EXTINF:-1 tvg-id="sts" tvg-name="СТС HD" tvg-logo="https://iptvx.one/picons/sts.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", СТС FHD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=STS_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
+#EXTINF:-1 tvg-id="rentv" tvg-name="РЕН ТВ HD" tvg-logo="https://iptvx.one/picons/rentv.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РЕН ТВ FHD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=REN-TV_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
+#EXTINF:-1 tvg-id="tv3-ru" tvg-name="ТВ3 HD" tvg-logo="https://iptvx.one/picons/tv3-ru.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ТВ3 FHD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=vq0bd0IMK6dGIOdJpZjL5Q&e=2094126696&scheme=https
+#EXTINF:-1 tvg-id="domashny" tvg-name="ДОМАШНИЙ HD" tvg-logo="https://iptvx.one/picons/domashny.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ДОМАШНИЙ FHD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=domashny.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
+#EXTINF:-1 tvg-id="piatnica" tvg-name="ПЯТНИЦА! HD" tvg-logo="https://iptvx.one/picons/piatnica.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ПЯТНИЦА! FHD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=8EVO7PAUjWsMJwUyXyEvnA&e=2094126695&scheme=https
+#EXTINF:-1 tvg-id="5kanal-ru" tvg-name="Пятый канал" tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ПЯТЫЙ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+https://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=5_kanal.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
+#EXTINF:-1 tvg-id="zvezda" tvg-name="ЗВЕЗДА HD" tvg-logo="https://iptvx.one/picons/zvezda.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ЗВЕЗДА HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+#EXTINF:-1 tvg-id="360-news" tvg-name="360° Новости" tvg-logo="https://iptvx.one/picons/360-news.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", 360° НОВОСТИ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
+#EXTINF:-1 tvg-id="rossia-24" tvg-name="Россия 24 HD" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РОССИЯ 24 HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=rossia_24.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
+#EXTINF:-1 tvg-id="tvcentr" tvg-name="ТВ Центр" tvg-logo="https://iptvx.one/picons/tvcentr.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ТВ ЦЕНТР HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=TV_Center_HD.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
+#EXTINF:-1 tvg-id="kultura" tvg-name="Россия К" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РОССИЯ К HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=rossia_k.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
+#EXTINF:-1 tvg-name="ИЗВЕСТИЯ HD" tvg-logo="https://iptvx.one/picons/izvestia.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ИЗВЕСТИЯ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+http://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="РБК" tvg-id="rbk" tvg-logo="https://epg.iptvx.one/picons/rbk.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РБК HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+http://online.video.rbc.ru/online2/rbctv_1080p/index.m3u8
+#EXTINF:-1 tvg-name="МИР 24" tvg-logo="https://iptvx.one/picons/mir24.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", МИР 24 HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="ПЕРВЫЙ КАНАЛ" tvg-logo="http://i120.fastpic.org/big/2022/0731/5a/975757b7227dd15519c6a0e0d5f0065a.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", ПЕРВЫЙ КАНАЛ
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="РОССИЯ 1" tvg-logo="http://i122.fastpic.org/big/2023/0705/17/1f78a821046a3a5dedc9b714a6e0b717.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", РОССИЯ 1
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="НТВ" tvg-logo="http://epg.it999.ru/img/2001.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", НТВ
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="РЕН ТВ" tvg-logo="https://iptvx.one/picons/rentv.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", РЕН ТВ
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="СТС" tvg-logo="https://iptvx.one/picons/sts.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", СТС
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="ТНТ" tvg-logo="https://iptvx.one/picons/tnt.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", ТНТ
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="ПЯТЫЙ КАНАЛ" tvg-logo="https://iptvx.one/picons/5kanal-ru.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", ПЯТЫЙ КАНАЛ
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="ДОМАШНИЙ" tvg-logo="https://iptvx.one/picons/domashny.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", ДОМАШНИЙ
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="ПЯТНИЦА" tvg-logo="https://i116.fastpic.org/big/2021/1107/d9/129dc2e5164bfcd303ad98fbde6e78d9.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", ПЯТНИЦА
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="ТВ3" tvg-logo="https://iptvx.one/picons/tv3-ru.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", ТВ3
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="ТВ ЦЕНТР" tvg-logo="https://iptvx.one/picons/tvcentr.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", ТВ ЦЕНТР
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
+#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
+
 #EXTM3U x-tvg-url="bcumedia"
 #EXTINF:-1 tvg-id="Домашний" group-title="Основные" tvg-logo="https://bcumedia.pro/storage/images/channels/e95f9c5189fe76ab962d12715d9b9ede.png?d=1792072283" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/e95f9c5189fe76ab962d12715d9b9ede/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Домашний HD
 http://tv.bcumedia.pro/e95f9c5189fe76ab962d12715d9b9ede/video.m3u8?token=z68cdxrqxk
