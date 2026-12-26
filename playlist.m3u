@@ -8340,49 +8340,7 @@ http://cdn.iptvcinema.ru/lb0/cineman_cartoons_short/index.m3u8?token=Vm9samFuaW5
 #EXTGRP:CineMan
 http://cdn.iptvcinema.ru/lb0/cineman_voennieseriali/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
 #EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Просто Мария" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Просто Мария
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_prostomaria/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Хороший доктор" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Хороший доктор
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_gooddoctor/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Агенты Щ.И.Т." tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Агенты Щ.И.Т.
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_agent/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Викинги" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Викинги
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_vikings/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Комедия" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Комедия
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_comedy/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Гуфи и его команда" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Гуфи и его команда
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_guf/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Ретро комедии. Европа" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Ретро комедии. Европа
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_retroeu/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Ретро комедии. Америка" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Ретро комедии. Америка
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_retrousa/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Рабыня Изаура" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Рабыня Изаура
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_izaura/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Мировая классика" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Мировая классика
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_world/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Люди и животные" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Люди и животные
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_lyudi/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Топ Гир" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Топ Гир
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_topgear/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Между молотом и наковальней" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Между молотом и наковальней
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_molot/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Спартак" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Спартак
-#EXTGRP:Infinity
-http://cdn.iptvcinema.ru/lb0/inf_spartak/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Клон" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Клон
-#EXTGRP:Infinity
+
 http://cdn.iptvcinema.ru/lb0/inf_clone/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
 #EXTINF:0  tvg-id="kernel_timon_i_pumba"  tvg-name="Kernel TV Тимон и Пумба" tvg-logo="https://iptvcinema.ru/channels/kerneltimon.png",Kernel TV Тимон и Пумба
 #EXTGRP:Kernel TV
