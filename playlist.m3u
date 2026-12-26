@@ -5517,32 +5517,6 @@ http://217.114.43.113:8080/channel/5770ae62/index.m3u8?q=18335474e221f538071bcde
 http://217.114.43.113:8080/channel/n1beac000/index.m3u8?q=18335474e221f538071bcde2a75aec08
 
 
-#EXTINF:0 group-title="Кинотеатры Blitz TV" catchup-type="flussonic" tvg-logo="https://tvboom.vip/ico/blitz1.png" catchup-days="14",Blitz TV NewFilm FHD
-http://217.114.43.113:8080/channel/70a5e77d/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:0 group-title="Кинотеатры Blitz TV" catchup-type="flussonic" tvg-logo="https://tvboom.vip/ico/blitz2.png" catchup-days="14",Blitz TV Fantastic HD
-http://217.114.43.113:8080/channel/63f37b8a/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:0 group-title="Кинотеатры Blitz TV" catchup-type="flussonic" tvg-logo="https://tvboom.vip/ico/blitz10.png" catchup-days="14",Blitz TV Трудный ребёнок HD
-http://217.114.43.113:8080/channel/n48ffc3bb/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:0 group-title="Кинотеатры Blitz TV" catchup-type="flussonic" tvg-logo="https://tvboom.vip/ico/blitz4.png" catchup-days="14",Blitz TV Бородач HD
-http://217.114.43.113:8080/channel/a37cd25/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:0 group-title="Кинотеатры Blitz TV" catchup-type="flussonic" tvg-logo="https://tvboom.vip/ico/blitz9.png" catchup-days="14",Blitz TV ВашаБриташа HD
-http://217.114.43.113:8080/channel/n623661f4/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:0 group-title="Кинотеатры Blitz TV" catchup-type="flussonic" tvg-logo="https://tvboom.vip/ico/blitz5.png" catchup-days="14",Blitz TV Fallout HD
-http://217.114.43.113:8080/channel/44b57cd2/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:0 group-title="Кинотеатры Blitz TV" catchup-type="flussonic" tvg-logo="https://tvboom.vip/ico/blitz6.png" catchup-days="14",Blitz TV Гоблин HD
-http://217.114.43.113:8080/channel/23362399/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:0 group-title="Кинотеатры Blitz TV" catchup-type="flussonic" tvg-logo="https://tvboom.vip/ico/blitz3.png" catchup-days="14",Blitz TV Jackass HD
-http://217.114.43.113:8080/channel/2209f623/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:0 group-title="Кинотеатры Blitz TV" catchup-type="flussonic" tvg-logo="https://tvboom.vip/ico/blitz7.png" catchup-days="14",Blitz TV NewMult FHD
-http://217.114.43.113:8080/channel/n3d0472d7/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:0 group-title="Кинотеатры Blitz TV" catchup-type="flussonic" tvg-logo="https://tvboom.vip/ico/blitz8.png" catchup-days="14",Blitz TV Disney FHD
-http://217.114.43.113:8080/channel/2e3d0a7f/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:0 group-title="Кинотеатры Blitz TV" catchup-type="flussonic" tvg-logo="https://tvboom.vip/ico/blitz11.png" catchup-days="14",Blitz TV UFO HD
-http://217.114.43.113:8080/channel/14d0b67/index.m3u8?q=18335474e221f538071bcde2a75aec08
-
-
-
-
 
 #EXTM3U url-tvg="http://epg.iptvcinema.ru/epg.gz" refresh="3600"
 #EXTINF:0  tvg-id="NEXTBlaze"  tvg-name="NEXT Blaze" tvg-logo="https://iptvcinema.ru/channels/next_blaze.png",NEXT Blaze
