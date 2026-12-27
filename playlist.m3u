@@ -3457,8 +3457,6 @@ https://icecast-vgtrk.cdnvideo.ru/unost_mp3_128kbps
 https://silverrain.hostingradio.ru/silver128.mp3
 #EXTINF:-1 tvg-id="yumor-fm" tvg-name="Юмор ФМ" group-title="📻 РАДИО", Юмор ФМ
 #EXTGRP:📻 РАДИО
-https://pub0201.101.ru/stream/air/aac/64/102
-#EXTINF:-1 tvg-id="2600" tvg-name="EL TV" tvg-logo="https://app.playlistbox.com/icon/lgyq19r83p50mxYy7exVkQXvADRObGP7.png" group-title="🇦🇿 АЗЕРБАЙДЖАН", EL TV
 
 
 
@@ -3596,21 +3594,6 @@ http://127.0.0.1:6878/ace/getstream?id=f6d68cfa8694f814983f2a5757f4e0c4964b880c
 #EXTINF:-1 tvg-id="anekdottv" tvg-name="АНЕКДОТ ТВ" tvg-logo="https://mt.media/upload/iblock/8f2/8f2609d7444d9266d2b9b2c1bb73068d.png" group-title="👀 РАЗНОЕ", АНЕКДОТ ТВ
 #EXTGRP:👀 РАЗНОЕ
 https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=Anekdot_TV.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
-#EXTINF:-1 tvg-name="БелРос" tvg-logo="http://epg.it999.ru/img/2294.png" group-title="🇧🇾 БЕЛОРУССИЯ", БелРос
-#EXTGRP:🇧🇾 БЕЛАРУСЬ
-https://live3.mediacdn.ru/sr1/tro/playlist_1.5M.m3u8
-#EXTINF:-1 tvg-name="Беларусь 1 HD" tvg-id="belarus1" tvg-logo="http://epg.it999.ru/img/2538.png" group-title="🇧🇾 БЕЛОРУССИЯ", Беларусь 1 HD
-#EXTGRP:🇧🇾 БЕЛАРУСЬ
-http://levshanov.tlkf.ru:8080/live/stream15.php?q=HQE5hobdntmg0hamzjKwh_DlBs2Jjdi8onTp34FlNiY5hU-HfzbyEiSv1QMUvWnq2MbFbTj5JQckfkmdARNnzA&token=MjIyMjoyMjIyMjI=
-#EXTINF:-1 tvg-name="Беларусь 2 HD" tvg-id="belarus2" tvg-logo="http://epg.it999.ru/img/2539.png" group-title="🇧🇾 БЕЛОРУССИЯ", Беларусь 2 HD
-#EXTGRP:🇧🇾 БЕЛАРУСЬ
-http://levshanov.tlkf.ru:8080/live/stream15.php?q=HQE5hobdntmg0hamzjKwhztuN4L4SKKBZAm2CHZ8_zmQS7auY_Of_xHsWuyIA84B&token=MjIyMjoyMjIyMjI=
-#EXTINF:-1 tvg-name="Беларусь 3 HD" tvg-id="belarus3" tvg-logo="http://epg.it999.ru/img/2540.png" group-title="🇧🇾 БЕЛОРУССИЯ", Беларусь 3 HD
-#EXTGRP:🇧🇾 БЕЛАРУСЬ
-http://levshanov.tlkf.ru:8080/live/stream15.php?q=HQE5hobdntmg0hamzjKwh7TE_Qwf8aHZve_vDdr9Ub973i5pWP9PkDBBgHipqPlV&token=MjIyMjoyMjIyMjI=
-#EXTINF:-1 tvg-name="Беларусь 5 HD" tvg-id="belarus5" tvg-logo="http://epg.it999.ru/img/2541.png" group-title="🇧🇾 БЕЛОРУССИЯ", Беларусь 5 HD
-#EXTGRP:🇧🇾 БЕЛАРУСЬ
-http://levshanov.tlkf.ru:8080/live/stream15.php?q=HQE5hobdntmg0hamzjKwh9pAyVEYXaj39iIJ9qlGzmGc1tt_sfH1Rl621PZu4ntV&token=MjIyMjoyMjIyMjI=
 #EXTINF:-1 tvg-id="travel-channel" tvg-name="Travel Channel HD" tvg-logo="http://stb.uspeh.sbs/images/logo_chanel/TRAVELCHANNEL200.png" group-title="🌏 ПОЗНАВАТЕЛЬНЫЕ", TRAVEL CHANNEL HD (Torrent TV)
 #EXTGRP:🌏 ПОЗНАВАТЕЛЬНЫЕ
 http://127.0.0.1:6878/ace/getstream?id=48566a80593d54be5543583173fd520ce675d5b2
@@ -3853,91 +3836,9 @@ https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=ChannelLIVE.m3u8
 #EXTINF:-1 tvg-id="era" tvg-name="Эра" tvg-logo="https://epg.iptvx.one/picons/era.png" group-title="👀 РАЗНОЕ", ЭРА
 #EXTGRP:👀 РАЗНОЕ
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Channel_LIVE3.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
-#EXTINF:-1 tvg-id="4KurdHD.fr" tvg-logo="https://i.imgur.com/xy7W0wD.png" group-title="КУРДИСТАН",4Kurd HD
-https://4kuhls.persiana.live/hls/stream.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="AfarinTV.iq" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="КУРДИСТАН",Afarin TV
-https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="AryenTV.se" tvg-logo="https://i.imgur.com/hIhzT7t.png" group-title="КУРДИСТАН",Aryen TV
-https://aryen.tv/live/tv/playlist.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="Channel8.iq" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/480px-Channel8corp.png" group-title="КУРДИСТАН",Channel8
-https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8
-#EXTGRP: КУРДИСТАН
-#EXTINF:-1 tvg-id="CiraTV.de" tvg-logo="https://i.imgur.com/YFnmSLW.png" group-title="КУРДИСТАН",Cira TV
-https://cira-tv.akamaized.net/hls/stream_0.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="GaliKurdistan.iq" tvg-logo="https://i.imgur.com/Jd9DywP.png" group-title="КУРДИСТАН",Gali Kurdistan
-https://live.bradosti.net/live/GaliKurdistan_playlist.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="JinTV.nl" tvg-logo="https://i.imgur.com/37ajg2j.png" group-title="КУРДИСТАН",Jin TV
-https://live.jintv.org/medialive/jintv.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="KurdChannel.iq" tvg-logo="https://i.imgur.com/xPwzad9.png" group-title="КУРДИСТАН",Kurd Channel
-https://kurd-channel.ikoflix.com/hls/stream_2.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="Kurdistan24.iq" tvg-logo="https://i.imgur.com/9QWs2ms.png" group-title="КУРДИСТАН",Kurdistan 24
-https://d1x82nydcxndze.cloudfront.net/live/index.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="KurdistanTV.iq" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="КУРДИСТАН",Kurdistan TV
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="KurdMaxMusic.iq" tvg-logo="https://i.imgur.com/otnIdEu.png" group-title="КУРДИСТАН",KurdMax Music
-https://6476e46b58f91.streamlock.net/music/livestream/playlist.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="KurdMaxShow.iq" tvg-logo="https://i.imgur.com/XTmyGmL.png" group-title="КУРДИСТАН",KurdMax Show
-https://6476e46b58f91.streamlock.net/liveTrans/SHOW2/playlist.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="KurdMaxSorani.iq" tvg-logo="https://i.imgur.com/JkK8HG8.png" group-title="КУРДИСТАН",KurdMax Sorani
-https://6476e46b58f91.streamlock.net/liveTrans/KurdmaxS0rani!/playlist.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="Kurdsat.iq" tvg-logo="https://i.imgur.com/UAbSwYA.png" group-title="КУРДИСТАН",Kurdsat
-https://kurdsat.akamaized.net/hls/kurdsat.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="KurdsatNews.iq" tvg-logo="https://i.imgur.com/F3XRwkt.png" group-title="КУРДИСТАН",Kurdsat News
-https://kurdsat-news.akamaized.net/hls/kurdsat-news.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="NRTTV.iq" tvg-logo="https://i.imgur.com/uGKGtbW.png" group-title="КУРДИСТАН",NRT TV
-https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="RojavaTV.sy" tvg-logo="https://i.imgur.com/42noysO.png" group-title="КУРДИСТАН",Rojava TV
-https://rojava-tv.akamaized.net/hls/rojava-tv.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="RonahiTV.sy" tvg-logo="https://i.imgur.com/JSvJpD8.png" group-title="КУРДИСТАН",Ronahi TV
-https://ronahi-tv.akamaized.net/hls/ronahi-tv.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="RudawTV.iq" tvg-logo="https://i.imgur.com/Zo3IWOn.png" group-title="КУРДИСТАН",Rudaw TV
-https://svs.itworkscdn.net/rudawlive/rudawlive.smil/playlist.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="SterkTV.be" tvg-logo="https://i.imgur.com/bIheNAI.png" group-title="КУРДИСТАН",Sterk TV
-https://muzkurd.com/sterktv/sterk/playlist.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/512px-TRT_Kurd%C3%AE_logo.svg.png" group-title="КУРДИСТАН",TRT Kurdi
-http://185.234.111.229:8000/play/a00j
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="WaarTV.iq" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="КУРДИСТАН",Waar TV
-https://ca-rt.onetv.app/Waar/index-0.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="ZagrosTV.iq" tvg-logo="https://i.imgur.com/9Mspf32.png" group-title="КУРДИСТАН",Zagros TV
-https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8
-#EXTGRP:КУРДИСТАН
-#EXTINF:-1 tvg-id="ZarokTV.tr" tvg-logo="https://i.imgur.com/o0eevnb.png" group-title="КУРДИСТАН",Zarok TV
-https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-id="312-kino" tvg-name="312 KINO KG" tvg-logo="https://iptvx.one/picons/312-kino.png" group-title="🇰🇬 КЫРГЫЗСТАН", 312 KINO KG
-#EXTGRP:🇰🇬 КЫРГЫЗСТАН
-http://176.126.166.43:1935/live/312kino/chunklist_w1360416837.m3u8
-#EXTINF:-1 tvg-id="/" tvg-name="MANAS TV" group-title="🇰🇬 КЫРГЫЗСТАН", MANAS TV
-#EXTGRP:🇰🇬 КЫРГЫЗСТАН
-http://212.42.111.152:8080/hls/manas.m3u8
 #EXTINF:-1 tvg-name="Южная Каролина Мертл-Бич Пляж" group-title="📷 WEB КАМЕРЫ", Южная Каролина Мертл-Бич Пляж
 #EXTGRP:📷 WEB КАМЕРЫ
 https://5ab0d1d85f91f.streamlock.net/fuel/boardwalk_1.stream/chunklist_w609308605.m3u8
-#EXTINF:-1 tvg-id="/" tvg-name="KYRGYZ RADIO" group-title="🇰🇬 КЫРГЫЗСТАН", KYRGYZ RADIO
-#EXTGRP:🇰🇬 КЫРГЫЗСТАН
-https://liveradio.utrk.kg/kyrgyzradio
-#EXTINF:-1 tvg-id="/" tvg-name="1000 KIYAL RADIO" group-title="🇰🇬 КЫРГЫЗСТАН", 1000 KIYAL RADIO
-#EXTGRP:🇰🇬 КЫРГЫЗСТАН
 https://liveradio.utrk.kg/1000kiyal
 #EXTINF:-1 tvg-id="canal-pl-sport-1" tvg-name="CANAL+ Sport HD [PL]" tvg-logo="https://iptvx.one/picons/canal-pl-sport.png" group-title="🏅 СПОРТ", CANAL+ SPORT 1 HD (Torrent TV)
 #EXTGRP:🏅 СПОРТ
