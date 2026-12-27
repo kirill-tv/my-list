@@ -1829,6 +1829,35 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
 
 
 
+#EXTINF:-1 group-title="🔎Познавательные",Viasat Explore
+https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Viasat History
+https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Viasat Nature
+https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Бобер
+https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Большая азия
+https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Живи Активно
+https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Здоовое ТВ
+https://flussonic.mkpnet.ru/tv-92fa9d648cab0f3f/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Моя планета
+https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Наша тема
+https://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Точка отрыва
+https://flussonic.mkpnet.ru/tv-025f6f42ae5bcfc6/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Авто24
+https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Диалоги о рыбалке
+https://flussonic.mkpnet.ru/tv-695a246cce5fb820/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Загородная Жизнь
+https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
+#EXTINF:-1 group-title="🔎Познавательные",Мужской
+https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
+
 
 
 #EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-fakty.png",Смотрим 100% Факты
@@ -2288,20 +2317,6 @@ https://rpn3.bozztv.com/dvrfl07/ushba-t10/tracks-v1a1/mono.m3u8
 https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
 
 
-
-
-
-
-#EXTGRP:📡 ULTRA HD
-http://127.0.0.1:6878/ace/getstream?id=038b448c810cad19a2a9e615d94696a23141e379
-#EXTINF:-1 tvg-id="bcu-premiere-4k" tvg-name="BCU PREMIERE ULTRA 4K" tvg-logo="https://epg.iptvx.one/picons/bcu-premiere-4k.png" group-title="📡 ULTRA HD", BCU PREMIERE ULTRA 4K (Torrent TV)
-#EXTGRP:📡 ULTRA HD
-http://127.0.0.1:6878/ace/getstream?id=30b1dba65edffa2c0c8ade75257508b00d8a61ea
-#EXTINF:-1 tvg-id="bcu-ultra4k" tvg-name="BCU Ultra 4K" tvg-logo="https://karnei4.github.io/convert/img/3906.png" group-title="📡 ULTRA HD", BCU ULTRA 4K (Torrent tV)
-#EXTGRP:📡 ULTRA HD
-http://127.0.0.1:6878/ace/getstream?id=6c82a952053419ef358907fc2fc52151626be0b7
-#EXTINF:-1 tvg-id="ultra-hd-cinema" tvg-name="ULTRA HD CINEMA" tvg-logo="https://www.msk-ix.ru/images/1423922.png" group-title="📡 ULTRA HD", ULTRA HD CINEMA (Torrent TV)
-#EXTGRP:📡 ULTRA HD
 http://127.0.0.1:6878/ace/getstream?id=6c76dccd15ff935fb1442223529d1aecc8f515d8
 #EXTINF:-1 tvg-id="sts-kids-hd" tvg-name="СТС KIDS" tvg-logo="https://iptvx.one/picons/sts-kids-hd.png" group-title="🧸 ДЕТСКИЕ", СТС KIDS
 #EXTGRP:🧸 ДЕТСКИЕ
@@ -3794,14 +3809,8 @@ http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8
 #EXTGRP:💘 ВЗРОСЛЫЕ
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="eleven-sport1-pt" tvg-name="ELEVEN SPORT 4K" tvg-logo="https://www.vhv.rs/dpng/d/499-4999134_thumb-image-graphic-design-hd-png-download.png" group-title="📡 ULTRA HD", ELEVEN SPORTS 1 4K (Torrent TV)
-#EXTGRP:📡 ULTRA HD
-http://127.0.0.1:6878/ace/getstream?infohash=f25b57322b5337df43bfde801e03f70363737581
-#EXTINF:-1 tvg-id="love-nature-4k" tvg-name="LOVE NATURE 4K" tvg-logo="http://stb.uspeh.sbs/images/logo_chanel/LOVENATURE4K200.png" group-title="📡 ULTRA HD", LOVE NATURE 4K (Torrent TV)
-#EXTGRP:📡 ULTRA HD
-http://127.0.0.1:6878/ace/getstream?infohash=cd8c7fcc7fb8c597d64b41429e0596887e097e54&pid=38900686757
-#EXTINF:-1 tvg-id="nasha-sibir-4k" tvg-name="НАША СИБИРЬ 4K" tvg-logo="https://karnei4.github.io/convert/index_files/nasha-sibir-4k.png" group-title="📡 ULTRA HD", НАША СИБИРЬ 4К (Torrent TV)
-#EXTGRP:📡 ULTRA HD
+
+
 http://127.0.0.1:6878/ace/getstream?id=4b7237f2e654d6c1e03ece1d2fffc249e0324ae6
 #EXTINF:-1 tvg-id="no_epg_xxx" tvg-name="PORN CLASSIC" tvg-logo="https://s.rbk.ru/v1_companies_s3/media/trademarks/0737acd5-1854-4f3c-9521-2b9d82c4d54e.jpg" group-title="💘 ВЗРОСЛЫЕ", PORN CLASSIC
 #EXTGRP:💘 ВЗРОСЛЫЕ
@@ -3814,14 +3823,8 @@ http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 #EXTGRP:💘 ВЗРОСЛЫЕ
 http://151.237.83.99:5500/PassionXXX
 #EXTINF:-1 tvg-id="kinojam1" tvg-name="KINOJAM 1 HD" tvg-logo="https://iptvx.one/picons/kinojam1.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", KINOJAM 1 HD
-#EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
-https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Kinojam_1.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
-#EXTINF:-1 tvg-id="insight-ultra-hd" tvg-name="Insight UHD" tvg-logo="http://epg.it999.ru/img/2800.png" group-title="📡 ULTRA HD", INSIGHT UHD 4K (Torrent TV)
-#EXTGRP:📡 ULTRA HD
-http://127.0.0.1:6878/ace/getstream?id=2bc787fab6cfce8b5c7a7c6b85e862066d967a68
-#EXTINF:-1 tvg-id="Loupe 4K" tvg-name="LOUPE ULTRA HD" group-title="📡 ULTRA HD", LOUPE ULTRA HD
-#EXTGRP:📡 ULTRA HD
-http://d2dw21aq0j0l5c.cloudfront.net/playlist_3840x2160.m3u8
+
+
 #EXTINF:-1 tvg-id="kinojam2" tvg-name="KINOJAM 2 HD" tvg-logo="https://iptvx.one/picons/kinojam2.png" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", KINOJAM 2 HD
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Kinojam_2.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
@@ -3879,9 +3882,7 @@ http://194.26.229.213/souzmultfilm/index.m3u8
 #EXTINF:-1 tvg-name="ЧИП И ДЕЙЛ" tvg-logo="https://i.postimg.cc/BvqS8HVV/1.png" group-title="🧸 ДЕТСКИЕ", ЧИП И ДЕЙЛ
 #EXTGRP:🧸 ДЕТСКИЕ
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
-#EXTINF:-1 tvg-id="fashion-tv" tvg-name="Fashion TV" tvg-logo="https://iptvx.one/picons/fashion-tv.png" group-title="📡 ULTRA HD", FTV UHD
-#EXTGRP:📡 ULTRA HD
-https://fash2043.cloudycdn.services/slive/ftv_ftv_4k_hevc_73d_42080_default_466_hls.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-id="bcu-romantic" tvg-name="BCU Romantic HD" tvg-logo="https://iptvx.one/picons/bcu-romantic.png" group-title="🎞️ КИНОЗАЛЫ", BCU ROMANTIC HD (Torrent TV)
 #EXTGRP:🎞️ КИНОЗАЛЫ
 http://127.0.0.1:6878/ace/getstream?id=62f68471bab075eb96e5db4559e7994427db111b
@@ -4059,6 +4060,122 @@ http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 tvg-name="Классика кино" tvg-id="klassika-kino" tvg-logo="https://static.tildacdn.com/tild6665-3564-4161-a335-623161373939/_-1.jpg" group-title="📽️ ФИЛЬМЫ И СЕРИАЛЫ", КЛАССИКА КИНО
 #EXTGRP:📽️ ФИЛЬМЫ И СЕРИАЛЫ
 https://stitch.teletarget.ru/peerstv/movieclassic/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="no_epg_sport" tvg-logo="http://epg.one/img2/4580.png" group-title="Наш Спорт ТРИКОЛОР 🏆",Триколор Спорт 1
+https://stream-msk-14.ott.tricolor.tv:443/dtv/id794_MSKSG-PVR-1--Nash_khokkey1/01/plst.m3u8
+#EXTINF:-1 tvg-id="Наш спорт 2" tvg-logo="http://epg.one/img2/4581.png" group-title="Наш Спорт ТРИКОЛОР 🏆",Триколор Спорт 2
+https://stream-msk-07.ott.tricolor.tv:443/dtv/id732_MSKSG-PVR-1--Nash_khokkey2/03/plst.m3u8
+#EXTINF:-1 tvg-id="Наш спорт 3" tvg-logo="http://epg.one/img2/4582.png" group-title="Наш Спорт ТРИКОЛОР 🏆",Триколор Спорт 3
+https://stream-msk-05.ott.tricolor.tv:443/dtv/id728_MSKSG-PVR-1--Nash_khokkey3/01/plst.m3u8
+#EXTINF:-1 tvg-id="Наш спорт 4" tvg-logo="http://epg.one/img2/4583.png" group-title="Наш Спорт ТРИКОЛОР 🏆",Триколор Спорт 4
+https://stream-msk-07.ott.tricolor.tv:443/dtv/id834_MSKSG-PVR-1--Nash_khokkey4/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 1
+http://stream-msk-14.ott.tricolor.tv/dtv/id794_MSKSG-PVR-1--Nash_khokkey1/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 2
+http://stream-msk-07.ott.tricolor.tv/dtv/id732_MSKSG-PVR-1--Nash_khokkey2/03/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 3
+http://stream-msk-05.ott.tricolor.tv/dtv/id728_MSKSG-PVR-1--Nash_khokkey3/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 4
+http://stream-msk-07.ott.tricolor.tv/dtv/id834_MSKSG-PVR-1--Nash_khokkey4/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 5
+http://stream-msk-03.ott.tricolor.tv/dtv/id730_MSKSG-PVR-1--Nash_khokkey5/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 6
+http://stream-msk-08.ott.tricolor.tv/dtv/id740_MSKSG-PVR-1--Nash_khokkey6/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 7
+http://stream-msk-09.ott.tricolor.tv/dtv/id741_MSKSG-PVR-1--Nash_khokkey7/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 8
+http://stream-msk-04.ott.tricolor.tv/dtv/id747_MSKSG-PVR-1--Nash_khokkey8/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 9
+http://stream-msk-08.ott.tricolor.tv/dtv/id749_MSKSG-PVR-1--Nash_khokkey9/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 10
+http://stream-msk-04.ott.tricolor.tv/dtv/id797_MSKSG-PVR-1--Nash_sport10/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 11
+http://stream-msk-11.ott.tricolor.tv/dtv/id798_MSKSG-PVR-1--Nash_sport11/03/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 12
+http://stream-msk-05.ott.tricolor.tv/dtv/id799_MSKSG-PVR-1--Nash_sport12/03/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 13
+http://stream-msk-10.ott.tricolor.tv/dtv/id800_MSKSG-PVR-1--Nash_sport13/03/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 14
+http://stream-msk-08.ott.tricolor.tv/dtv/id817_MSKSG-PVR-1--Nash_sport14/03/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 15
+http://stream-msk-10.ott.tricolor.tv/dtv/id804_MSKSG-PVR-1--Nash_sport15/03/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 16
+http://stream-msk-13.ott.tricolor.tv/dtv/id806_MSKSG-PVR-1--Nash_sport16/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 17
+http://stream-msk-03.ott.tricolor.tv/dtv/id807_MSKSG-PVR-1--Nash_sport17/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 18
+http://stream-msk-12.ott.tricolor.tv/dtv/id808_MSKSG-PVR-1--Nash_sport18/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 19
+http://stream-msk-07.ott.tricolor.tv/dtv/id809_MSKSG-PVR-1--Nash_sport19/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 20
+http://stream-msk-08.ott.tricolor.tv/dtv/id810_MSKSG-PVR-1--Nash_sport20/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 21
+http://stream-msk-05.ott.tricolor.tv/dtv/id814_MSKSG-PVR-1--Nash_sport21/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 22
+http://stream-msk-13.ott.tricolor.tv/dtv/id812_MSKSG-PVR-1--Nash_sport23/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 23
+http://stream-msk-09.ott.tricolor.tv/dtv/id813_MSKSG-PVR-1--Nash_sport24/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 24
+https://stream-msk-09.ott.tricolor.tv:443/dtv/id813_MSKSG-PVR-1--Nash_sport24/01/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 25
+https://stream-msk-13.ott.tricolor.tv:443/dtv/id881_MSKSG-PVR-1--Nash_sport25/03/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 26
+https://stream-msk-14.ott.tricolor.tv:443/dtv/id875_MSKSG-PVR-1--Nash_sport26/03/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 27
+https://stream-msk-01.ott.tricolor.tv:443/dtv/id876_MSKSG-PVR-1--Nash_sport27/03/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 28
+https://stream-msk-09.ott.tricolor.tv:443/dtv/id877_MSKSG-PVR-1--Nash_sport28/03/plst.m3u8
+#EXTINF:-1 group-title="Наш Спорт ТРИКОЛОР 🏆",Наш спорт 29
+https://stream-msk-11.ott.tricolor.tv:443/dtv/id878_MSKSG-PVR-1--Nash_sport29/03/plst.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Amedia HIT
+https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Amedia 2
+https://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",viju TV1000
+https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",viju TV1000 Action
+https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",viju TV1000 Русское
+https://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",viju+ Comedy
+https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",viju+ megahit
+https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",viju+ premiere
+https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Киносат
+https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Киносвидание
+https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Кинохит
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Русский Бестселлер
+https://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Русский Детектив
+https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Русский Роман
+https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",.Black
+https://flussonic.mkpnet.ru/tv-5aad8f3268a56002/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Sci Fi
+https://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",No Name
+http://185.57.68.33:8091/255/index.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Смотрим 100% Факты
+https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Смотрим 100% Детское
+https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Смотрим 100% Праздник
+https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Смотрим 100% Классика
+https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Смотрим 100% Мужское
+https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
+#EXTINF:-1 group-title="🔥Фильмовые🔥",Смотрим 100% Любовь
+https://stream.smotrim.ru/hls/fasttv01/playlist_3.m3u8
+
 
 #EXTINF:-1 group-title="🎬Кино и сериалы" tvg-id="no_epg_cinema" tvg-logo="https://545-tv.com/style/strah.jpg", СТРАХ HD
 https://s.catcast.tv/content/34816/index.m3u8?token=363b2d019c87d592fcd7113b5099b1e8
