@@ -1718,7 +1718,7 @@ http://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="РБК" tvg-id="rbk" tvg-logo="https://epg.iptvx.one/picons/rbk.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РБК HD
 #EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://online.video.rbc.ru/online2/rbctv_1080p/index.m3u8
-#EXTINF:-1 tvg-name="МИР 24" tvg-logo="https://iptvx.one/picons/mir24.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", МИР 24 HD
+#EXTINF:-1 tvg-name="МИР 24" tvg-logo="https://iptvx.one/picons/mir24.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", МИР 24 HD
 #EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="ПЕРВЫЙ КАНАЛ" tvg-logo="http://i120.fastpic.org/big/2022/0731/5a/975757b7227dd15519c6a0e0d5f0065a.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", ПЕРВЫЙ КАНАЛ
