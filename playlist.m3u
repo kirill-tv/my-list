@@ -1587,7 +1587,7 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
 #EXTINF:-1 group-title="Любимое ❤" tvg-logo="https://fasadochka.ru/images/gerbi_goroda/Centralniy%20FO/gerb_l_yaroslavl.png",Первый Ярославский
 #EXTVLCOPT:http-user-agent=slluler
 http://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_YARL_GTREG/variant.m3u8?version=2
-#EXTINF:-1 group-title="Favorite ❤",Звезда HD
+#EXTINF:-1 group-title="Любимое ❤",Звезда HD
 http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 #EXTINF:-1 group-title="Любимое ❤",Известия
 http://stream.tvbelgorod.ru:8080/izvestiya/index.m3u8
