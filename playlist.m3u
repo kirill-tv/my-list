@@ -6,6 +6,26 @@
 #EXTM3U url-tvg="http://epg.streaming-elbrus.su/xmltv/epg.xml.gz,https://doas.top/epg.xml.gz,https://rus.epg.team/3.1.xml.gz,http://epg.cdntv.online/full.xml.gz,https://iptvx.one/EPG,http://epg.one/epg2.xml.gz,https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz"
 
 
+#EXTINF:-1 tvg-id="Диалоги о рыбалке HD" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/1b753ebc647f3b96f1be8ce5e852.png?d=1792067470" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/1b753ebc647f3b96f1be8ce5e852/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Диалоги о рыбалке HD
+http://tv.bcumedia.pro/1b753ebc647f3b96f1be8ce5e852/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Дикая охота HD" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/10bab22b2edd3694c29bb5f737437a1e.png?d=1787067047" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/10bab22b2edd3694c29bb5f737437a1e/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикая охота HD
+http://tv.bcumedia.pro/10bab22b2edd3694c29bb5f737437a1e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Дикая рыбалка HD" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/b623447fa96f2e4239cb4ba5c977ffc3.png?d=1787067047" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b623447fa96f2e4239cb4ba5c977ffc3/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикая рыбалка HD
+http://tv.bcumedia.pro/b623447fa96f2e4239cb4ba5c977ffc3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Дикий" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/4076843ca7f6f40484fa4a015793616c.png?d=1785691848" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/4076843ca7f6f40484fa4a015793616c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикий
+http://tv.bcumedia.pro/4076843ca7f6f40484fa4a015793616c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Охота и рыбалка" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/e7b73fb39bfc56fb6fca26e8f33fc0cb.png?d=1792243821" catchup-days="0",Охота и рыбалка HD
+http://tv.bcumedia.pro/e7b73fb39bfc56fb6fca26e8f33fc0cb/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Охотник и рыболов HD" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/952b9d9b804fd06e909e8c5dadf.png?d=1792070485" catchup-days="0",Охотник и рыболов HD
+http://tv.bcumedia.pro/952b9d9b804fd06e909e8c5dadf/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Рыбалка и охота" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/57b4e4ca784316bc440ded0af9a5adf3.png?d=1792065683" catchup-days="0",Рыбалка и охота HD
+http://tv.bcumedia.pro/57b4e4ca784316bc440ded0af9a5adf3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="Рыболов" group-title="🎣 Охота Рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/b3890f3223b3040d69fe2404c159dace.png?d=1792065683" catchup-days="0",Рыболов HD
+http://tv.bcumedia.pro/b3890f3223b3040d69fe2404c159dace/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 group-title="🎣 Охота Рыбалка" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00532.jpg",Рыбалка 
+http://iptv.prosto.tv:7000/ch344/video.m3u
+#EXTINF:-1 group-title="🎣 Охота Рыбалка" tvg-logo="https://katinklev.ru/wp-content/uploads/2025/07/klev_logo-1.png" tvg-id="no_epg", Астраханский Клёв!
+https://live-mirror-18.ott.tricolor.tv/dtv/id1014_MSKSG-PVR-1--Kinozal26_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
 
 
@@ -14763,74 +14783,6 @@ http://cdn.iptvcinema.ru/lb0/vf_adventure/index.m3u8?token=Vm9samFuaW58fFZtOXNhb
 
 
 
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Kinozakaz_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/KLICOMEDY.png" tvg-id="KLI КОМЕДИИ",KLI Comedy HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Comedy_Hd/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/KLIHISTORY.png" tvg-id="KLI ДЕТЕКТИВЫ",KLI Детективы
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_History_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/KLIPREMIUM.png" tvg-id="KLI PREMIUM",KLI Premium HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Premium_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/KLIRUSSIAN.png" tvg-id="KLI RUSSIA",KLI Russian HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Russian_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/KLIFANTASTICA.png" tvg-id="KLI FANTASTIC",KLI Fantastic HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Fantastic_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/KLIVHS.png" tvg-id="KLI СЕМЕЙНЫЙ",KLI Family
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_VHS_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/kliaction.png" tvg-id="6396",KLI Thriller HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Thriller_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/KLICCCP.png" tvg-id="6397",KLI СССР HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/kli_ssr_hd/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/klifamily.png" tvg-id="KLI Простоквашино",KLI Простоквашино
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Family_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/KLIKinosetial.png" tvg-id="6830",KLI Киносерия HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_kinoser_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/KLIHorror.png" tvg-id="7229",KLI Horror FHD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Horror_FHD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/kli_action.png" tvg-id="kli_action",KLI Action HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Action_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/kliDrama.png" tvg-id="7174",KLI DRAMA HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_DRAMA_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/klifantasy.png" tvg-id="7175",KLI Fantasy HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Fantasy_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/klimillennium.png" tvg-id="8755",KLI Millennium
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Millennium/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/klimarvel.png" tvg-id="8756",KLI Marvel HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Marvel_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/klinovinci.png" tvg-id="8747",KLI Новинки HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/kli_nov_Hd/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/Klifranchise.png" tvg-id="8757",KLI Franchise HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Franchise_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/85357854.png" tvg-id="KLI БИТВА СИЛЬНЕЙШИХ",KLI Битва Экстрасенсов
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/kli_neyr/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/70845.png" tvg-id="70845",KLI Сериал HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/70845/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/KLIKids.png" tvg-id="7178",KLI Kids FHD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_Kids_FHD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
-#EXTINF:0 tvg-logo="https://tvboom.vip/ico/klimultiki.png" tvg-id="7179",KLI Мультики HD
-#EXTGRP:Кинотеатры KLI
-http://ru.tvboom.vip:81/KLI_mult_HD/index.m3u8?token=U2VyZ2lvMzN8fGMyVnlaek16
 
 #EXTGRP:VF
 http://cdn.iptvcinema.ru/lb0/vf_anime/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
