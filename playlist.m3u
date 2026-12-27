@@ -8,338 +8,7 @@
 
 
 
-#EXTGRP:🍧 BCU
-#EXTINF:-1 tvg-id="BCU Premiere 1 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/74f157dbaa1e37a122a0daafc21f4c02.png?d=1779514858",BCU Premiere 1 HD
-http://tv.bcumedia.pro/74f157dbaa1e37a122a0daafc21f4c02/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere 2 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/79ce343127a0c46892da934f9c9df88f.png?d=1779514703",BCU Premiere 2 HD
-http://tv.bcumedia.pro/79ce343127a0c46892da934f9c9df88f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCUMedia HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/43c915c157dbed0cb88ad488ebf892f3.png?d=1788553796",BCUMedia HD
-http://tv.bcumedia.pro/43c915c157dbed0cb88ad488ebf892f3/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere+ 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/561952b1d4c131bc6256f2839943af4e.png?d=1795612453",BCU Premiere+ 4K HDR
-http://tv.bcumedia.pro/561952b1d4c131bc6256f2839943af4e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Action HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b07330451f0ad573a06794d9367f7fa9.png?d=1788037712",BCU Action HD
-http://tv.bcumedia.pro/b07330451f0ad573a06794d9367f7fa9/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Action HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/4c168b81723f9a4337aa0541a9957cda.png?d=1788037729",BCU Action HDR
-http://tv.bcumedia.pro/4c168b81723f9a4337aa0541a9957cda/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Biography HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/79adefad8e37a9a4d46f2d49ab5426df.png?d=1788550970",BCU Biography HDR
-http://tv.bcumedia.pro/79adefad8e37a9a4d46f2d49ab5426df/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Catastrophe HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9bdbd567718a48e53b4a75f64675f696.png?d=1788123436",BCU Catastrophe HD
-http://tv.bcumedia.pro/9bdbd567718a48e53b4a75f64675f696/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Cinema HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/f02f58f1c301b62e641c4af1793756d7.png?d=1788289189",BCU Cinema HDR
-http://tv.bcumedia.pro/f02f58f1c301b62e641c4af1793756d7/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Cinema+ HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/d1c2e2185e4add597c8b6ef5db122e9a.png?d=1788028529",BCU Cinema+ HD
-http://tv.bcumedia.pro/d1c2e2185e4add597c8b6ef5db122e9a/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Comedy HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/4440fc4e9be78244d253480b6f89ea56.png?d=1788289418",BCU Comedy HD
-http://tv.bcumedia.pro/4440fc4e9be78244d253480b6f89ea56/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Comedy HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/3829d6362d77f4138684be67ea09f2ce.png?d=1788289430",BCU Comedy HDR
-http://tv.bcumedia.pro/3829d6362d77f4138684be67ea09f2ce/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Cosmo HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/ad2be02eefdedd00f2dc105c86b33b0d.png?d=1788642246",BCU Cosmo HDR
-http://tv.bcumedia.pro/ad2be02eefdedd00f2dc105c86b33b0d/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Criminal HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/8c94b875279879b88e53d6f29f5d54c0.png?d=1788548608",BCU Criminal HDR
-http://tv.bcumedia.pro/8c94b875279879b88e53d6f29f5d54c0/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Family HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/45fb9742f4b7387edcb25d5b5961e8db.png?d=1790623333",BCU Family HDR
-http://tv.bcumedia.pro/45fb9742f4b7387edcb25d5b5961e8db/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Fantastic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/2a0d3762c39e6bfcbac078718fde460c.png?d=1787944609",BCU Fantastic HD
-http://tv.bcumedia.pro/2a0d3762c39e6bfcbac078718fde460c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Fantastic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/857768e3b2da08abc40ed91e09fec040.png?d=1787944628",BCU Fantastic HDR
-http://tv.bcumedia.pro/857768e3b2da08abc40ed91e09fec040/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Fantasy HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/bee3b2837c74a55855b68b4dd4a1a570.png?d=1790539131",BCU Fantasy HDR
-http://tv.bcumedia.pro/bee3b2837c74a55855b68b4dd4a1a570/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU FilMystic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b15754b3b4e1b1f0c722b173485a39f1.png?d=1780084692",BCU FilMystic HD
-http://tv.bcumedia.pro/b15754b3b4e1b1f0c722b173485a39f1/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU FilMystic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/ad9d806dddb7e8fb672fe8cc168c4070.png?d=1780084708",BCU FilMystic HDR
-http://tv.bcumedia.pro/ad9d806dddb7e8fb672fe8cc168c4070/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU History HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/13dfa850e751f47bf161239b8eeb4ca5.png?d=1788434014",BCU History HDR
-http://tv.bcumedia.pro/13dfa850e751f47bf161239b8eeb4ca5/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Kids 4K" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a13e9a0ebc7681dac876504e193a51bf.png?d=1730569215",BCU Kids 4K
-http://tv.bcumedia.pro/a13e9a0ebc7681dac876504e193a51bf/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Kids HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/31af20a71b9323cdd646a25f56baade3.png?d=1780861303",BCU Kids HD
-http://tv.bcumedia.pro/31af20a71b9323cdd646a25f56baade3/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Kids+ HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b1e662f991083526dda8833c3a85e52b.png?d=1788028363",BCU Kids+ HD
-http://tv.bcumedia.pro/b1e662f991083526dda8833c3a85e52b/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Kinorating HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b3609e81c6632809071bb2d38b6bb855.png?d=1788109375",BCU Kinorating HD
-http://tv.bcumedia.pro/b3609e81c6632809071bb2d38b6bb855/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Little HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a1dace9807affab7c609bf09b55916c0.png?d=1726488670",BCU Little HD
-http://tv.bcumedia.pro/a1dace9807affab7c609bf09b55916c0/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Marvel HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/654be4e5dc53051f76f86c63d4ab8b8d.png?d=1779514555",BCU Marvel HD
-http://tv.bcumedia.pro/654be4e5dc53051f76f86c63d4ab8b8d/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Marvel HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/2503eb8c286b153d016f8a4c54eb46e0.png?d=1779514576",BCU Marvel HDR
-http://tv.bcumedia.pro/2503eb8c286b153d016f8a4c54eb46e0/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Multserial HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/f2f1bf6626f8352e4eadd955f8a96020.png?d=1726450743",BCU Multserial HD
-http://tv.bcumedia.pro/f2f1bf6626f8352e4eadd955f8a96020/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere 1 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6146323d10a864586ffcc8088a894ef0.png?d=1779514703",BCU Premiere 1 HDR
-http://tv.bcumedia.pro/6146323d10a864586ffcc8088a894ef0/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere 2 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/77071e8337444d0a405cede5fba2019e.png?d=1779514703",BCU Premiere 2 HDR
-http://tv.bcumedia.pro/77071e8337444d0a405cede5fba2019e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere 3 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9d614e0fac0591b4d8248664aa5efbae.png?d=1779514703",BCU Premiere 3 HD
-http://tv.bcumedia.pro/9d614e0fac0591b4d8248664aa5efbae/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere 3 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/63b364674c0835118878dd962303902e.png?d=1779514703",BCU Premiere 3 HDR
-http://tv.bcumedia.pro/63b364674c0835118878dd962303902e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e2b44805754b3857753c243710173961.png?d=1795612454",BCU Premiere 4K HDR
-http://tv.bcumedia.pro/e2b44805754b3857753c243710173961/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/715f680f25578cdc9615252e69d597fb.png?d=1780862385",BCU Premiere HD
-http://tv.bcumedia.pro/715f680f25578cdc9615252e69d597fb/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e1e7c0736bb50ca714cd75e5523f3a89.png?d=1780862402",BCU Premiere HDR
-http://tv.bcumedia.pro/e1e7c0736bb50ca714cd75e5523f3a89/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium 80 Лет Победы 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6be9c4932d564ffcfcbd5cc77f8351ad.png?d=1755711915",BCU Premium 80 Лет Победы 4K HDR
-http://tv.bcumedia.pro/6be9c4932d564ffcfcbd5cc77f8351ad/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Action 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/7ab59c732b2eb9033303a30d44b08279.png?d=1755712215",BCU Premium Action 4K HDR
-http://tv.bcumedia.pro/7ab59c732b2eb9033303a30d44b08279/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Antistress 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/fa8f012410b5f632c9ab93f96a4380b7.png?d=1759748255",BCU Premium Antistress 4K HDR
-http://tv.bcumedia.pro/fa8f012410b5f632c9ab93f96a4380b7/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Comedy 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/c02b3758c7b834ea1bd774ec40fd8b0a.png?d=1779546639",BCU Premium Comedy 4K HDR
-http://tv.bcumedia.pro/c02b3758c7b834ea1bd774ec40fd8b0a/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Crime 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/84471977536e514a21c96af801340fe4.png?d=1755711915",BCU Premium Crime 4K HDR
-http://tv.bcumedia.pro/84471977536e514a21c96af801340fe4/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Family 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/3238018475693fa1e88fa2d74a506a1f.png?d=1768056917",BCU Premium Family 4K HDR
-http://tv.bcumedia.pro/3238018475693fa1e88fa2d74a506a1f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Fantastic 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/d22fc214930a367eede7922895b22b93.png?d=1755711915",BCU Premium Fantastic 4K HDR
-http://tv.bcumedia.pro/d22fc214930a367eede7922895b22b93/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Fantasy 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/77787d671f296ecca32f282c4e19b5a6.png?d=1768056917",BCU Premium Fantasy 4K HDR
-http://tv.bcumedia.pro/77787d671f296ecca32f282c4e19b5a6/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Franchise 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9656c98381a49e33fd89032757f4b1f3.png?d=1755711915",BCU Premium Franchise 4K HDR
-http://tv.bcumedia.pro/9656c98381a49e33fd89032757f4b1f3/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium History 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e9cf5daf3240abfada8f9915b1de03af.png?d=1755711915",BCU Premium History 4K HDR
-http://tv.bcumedia.pro/e9cf5daf3240abfada8f9915b1de03af/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Horror 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/639601e746221f0b6b2e44161f20b781.png?d=1755712215",BCU Premium Horror 4K HDR
-http://tv.bcumedia.pro/639601e746221f0b6b2e44161f20b781/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Kids 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6716908b76e6a115e204cadd4350c4c6.png?d=1755712215",BCU Premium Kids 4K HDR
-http://tv.bcumedia.pro/6716908b76e6a115e204cadd4350c4c6/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Kinozakaz 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e5e1f20f16ecedfd2427803918fc2181.png?d=1766589915",BCU Premium Kinozakaz 4K HDR
-http://tv.bcumedia.pro/e5e1f20f16ecedfd2427803918fc2181/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Kinozakaz+ 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a531434172482f9a77e749b39c3e7e4e.png?d=1758136770",BCU Premium Kinozakaz+ 4K HDR
-http://tv.bcumedia.pro/a531434172482f9a77e749b39c3e7e4e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Marvel 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6be9448ac2cf5698ee281a03a20bbcee.png?d=1763240427",BCU Premium Marvel 4K HDR
-http://tv.bcumedia.pro/6be9448ac2cf5698ee281a03a20bbcee/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium New Year 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/0012ff07796d3493fbe1d5b413bc112c.png?d=1797268890",BCU Premium New Year 4K HDR
-http://tv.bcumedia.pro/0012ff07796d3493fbe1d5b413bc112c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Premiere 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/952b6d662548ce923de796031a88de47.png?d=1755712215",BCU Premium Premiere 4K HDR
-http://tv.bcumedia.pro/952b6d662548ce923de796031a88de47/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Premiere+ 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/d366b81c7d268464ddab432c5ff3e802.png?d=1758136788",BCU Premium Premiere+ 4K HDR
-http://tv.bcumedia.pro/d366b81c7d268464ddab432c5ff3e802/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium Russian 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5979dd58c921f70c9696981263fb6aee.png?d=1779717268",BCU Premium Russian 4K HDR
-http://tv.bcumedia.pro/5979dd58c921f70c9696981263fb6aee/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premium СССР 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/cfe335e923427a70468a38e746e5903c.png?d=1779718945",BCU Premium СССР 4K HDR
-http://tv.bcumedia.pro/cfe335e923427a70468a38e746e5903c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Reality HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9875efdd23a4688b9bcb243a20da4481.png?d=1732781115",BCU Reality HD
-http://tv.bcumedia.pro/9875efdd23a4688b9bcb243a20da4481/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Reality HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5d4b4f0448bef9d03dc5242ec1ac22e6.png?d=1740935864",BCU Reality OLD
-http://tv.bcumedia.pro/5d4b4f0448bef9d03dc5242ec1ac22e6/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Romantic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/8dbd0e49c234e07ecde1547fc07331f9.png?d=1788204668",BCU Romantic HD
-http://tv.bcumedia.pro/8dbd0e49c234e07ecde1547fc07331f9/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Romantic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/652440aa4b6279bf48b26243dde4ed4d.png?d=1788291664",BCU Romantic HDR
-http://tv.bcumedia.pro/652440aa4b6279bf48b26243dde4ed4d/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU RuSerial HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/68f7bb8e26e491b2452f56352a724eed.png?d=1743092123",BCU RuSerial HD
-http://tv.bcumedia.pro/68f7bb8e26e491b2452f56352a724eed/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Russia 90s HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/85cce2c6db239f88e1404025520bf0ab.png?d=1725790215",BCU Russia 90s HD
-http://tv.bcumedia.pro/85cce2c6db239f88e1404025520bf0ab/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Russian HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/16be9de3f61753b82632f07f845c7b6f.png?d=1788288790",BCU Russian HDR
-http://tv.bcumedia.pro/16be9de3f61753b82632f07f845c7b6f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Stars HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/df626bdfabd2a607229d899cfd376655.png?d=1730233072",BCU Stars HD
-http://tv.bcumedia.pro/df626bdfabd2a607229d899cfd376655/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Survival HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a73e0995a7925d700885c397c6289a73.png?d=1732781115",BCU Survival HD
-http://tv.bcumedia.pro/a73e0995a7925d700885c397c6289a73/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Survival HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/c2caf809bf013f4f8d5f7d08582e4268.png?d=1740935864",BCU Survival OLD
-http://tv.bcumedia.pro/c2caf809bf013f4f8d5f7d08582e4268/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU TEST" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b9e67465530954d647ea3eb70647fd35.png?d=1775854232",BCU TEST
-http://tv.bcumedia.pro/b9e67465530954d647ea3eb70647fd35/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU TruMotion HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5ce117eddd78cfcce2e1e95cb9c7dd38.png?d=1732376717",BCU TruMotion HD
-http://tv.bcumedia.pro/5ce117eddd78cfcce2e1e95cb9c7dd38/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Ultra 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/29c597e89e3a7ae99dd68192f79ee20c.png?d=1795203271",BCU Ultra 4K HDR
-http://tv.bcumedia.pro/29c597e89e3a7ae99dd68192f79ee20c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Unity 1 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/aa396b79b80b373ff668af0f39924d98.png?d=1777360833",BCU Unity 1 HDR
-http://tv.bcumedia.pro/aa396b79b80b373ff668af0f39924d98/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Unity 2 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/1630c4caca391fb21299c0bd532f46f9.png?d=1777360833",BCU Unity 2 HDR
-http://tv.bcumedia.pro/1630c4caca391fb21299c0bd532f46f9/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Unity 3 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/804bb8c586a13b2f4bd3c40219659128.png?d=1777524105",BCU Unity 3 HD
-http://tv.bcumedia.pro/804bb8c586a13b2f4bd3c40219659128/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Unity 4 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/3fed6992451fdf95937670aa6d8eb530.png?d=1777360833",BCU Unity 4 HD
-http://tv.bcumedia.pro/3fed6992451fdf95937670aa6d8eb530/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Unity 5 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/44b745d5aaaff2cfcfe2f8da9fdaca64.png?d=1777360833",BCU Unity 5 HD
-http://tv.bcumedia.pro/44b745d5aaaff2cfcfe2f8da9fdaca64/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU VHS HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e8e926f3415022e842b35c7ff458ea1f.png?d=1795203556",BCU VHS HDR
-http://tv.bcumedia.pro/e8e926f3415022e842b35c7ff458ea1f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Праздники HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/db5e05db2aa8b005339ed4755b034a37.png?d=1788621003",BCU Праздники HDR
-http://tv.bcumedia.pro/db5e05db2aa8b005339ed4755b034a37/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Сваты HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/365ed7fefd3a893ad074bb96b257a8a4.png?d=1788619188",BCU Сваты HDR
-http://tv.bcumedia.pro/365ed7fefd3a893ad074bb96b257a8a4/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU СССР HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5fb73aee819b1de8f3e4961feaa6d1af.png?d=1797345588",BCU СССР HDR
-http://tv.bcumedia.pro/5fb73aee819b1de8f3e4961feaa6d1af/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCUMedia 2 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9e2a8f70d189ebf62469248fae6d566b.png?d=1788553845",BCUMedia 2 HDR
-http://tv.bcumedia.pro/9e2a8f70d189ebf62469248fae6d566b/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCUMedia 3 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/daf58ee75d18d6b6b994bbd011a73e1c.png?d=1788553813",BCUMedia 3 HDR
-http://tv.bcumedia.pro/daf58ee75d18d6b6b994bbd011a73e1c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCUMedia HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/dd76bc2957b595776e6cd8ec82f6f416.png?d=1788553784",BCUMedia OLD
-http://tv.bcumedia.pro/dd76bc2957b595776e6cd8ec82f6f416/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCUMedia Premium 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5a71b86ec1fdfe875a59f4e5d02d62d4.png?d=1755712215",BCUMedia Premium 4K HDR
-http://tv.bcumedia.pro/5a71b86ec1fdfe875a59f4e5d02d62d4/video.m3u8?token=z68cdxrqxk
 
-
-
-
-#EXTGRP:📦 BOX
-#EXTINF:-1 tvg-id="BOX Anime HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/0c7e7885d670c64d8543bebf3fc4be5a.png?d=1730539515",BOX Anime HD
-http://tv.bcumedia.pro/0c7e7885d670c64d8543bebf3fc4be5a/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Apocalypse HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/417a03a32c3272ae39369a33c6ba7518.png?d=1726451099",BOX Apocalypse HD
-http://tv.bcumedia.pro/417a03a32c3272ae39369a33c6ba7518/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX AutoTrend HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/c530fa6d6015c8da027522db5039c654.png?d=1721123715",BOX AutoTrend HD
-http://tv.bcumedia.pro/c530fa6d6015c8da027522db5039c654/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Be On Edge HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/41cd00e23fa3930b84c4d977eb832ebb.png?d=1720072255",BOX Be On Edge HD
-http://tv.bcumedia.pro/41cd00e23fa3930b84c4d977eb832ebb/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Be On Edge Live 1 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/a067d02da035b7a41419fc658d4d28ea.png?d=1720072255",BOX Be On Edge Live 1 HD
-http://tv.bcumedia.pro/a067d02da035b7a41419fc658d4d28ea/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Be On Edge Live 2 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/b12a979b73ba9a1c558ac2624d115afe.png?d=1720072255",BOX Be On Edge Live 2 HD
-http://tv.bcumedia.pro/b12a979b73ba9a1c558ac2624d115afe/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Cyber HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/b0dbfa79862bbedc8cc996eb4e351f9c.png?d=1735191595",BOX Cyber HD
-http://tv.bcumedia.pro/b0dbfa79862bbedc8cc996eb4e351f9c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Docu HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/b8c3c311215558a756efb3ae2e62ed54.png?d=1730539515",BOX Docu HD
-http://tv.bcumedia.pro/b8c3c311215558a756efb3ae2e62ed54/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Fantasy HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/ed34d7bff811094442216eb021141ce5.png?d=1726451130",BOX Fantasy HD
-http://tv.bcumedia.pro/ed34d7bff811094442216eb021141ce5/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Franchise HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/8194aabf7a3ecffa4131895f51946197.png?d=1726451137",BOX Franchise HD
-http://tv.bcumedia.pro/8194aabf7a3ecffa4131895f51946197/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Game HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/2f41290673174ba93f69061f3c20d1d3.png?d=1721123715",BOX Game HD
-http://tv.bcumedia.pro/2f41290673174ba93f69061f3c20d1d3/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Gangster HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/ea2bf19d0ad716ee62359d9cc5ebecdb.png?d=1726451150",BOX Gangster HD
-http://tv.bcumedia.pro/ea2bf19d0ad716ee62359d9cc5ebecdb/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Ghost HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/c9f9203e410615a6924c2ccf8aa1272b.png?d=1726451173",BOX Ghost HD
-http://tv.bcumedia.pro/c9f9203e410615a6924c2ccf8aa1272b/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Gurman HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/0e7e9d1997b371b6e16b3cbc6e840ad0.png?d=1720072255",BOX Gurman HD
-http://tv.bcumedia.pro/0e7e9d1997b371b6e16b3cbc6e840ad0/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Hybrid HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/5d314bebc6e77d036e4f7ed19ddb9d66.png?d=1726451192",BOX Hybrid HD
-http://tv.bcumedia.pro/5d314bebc6e77d036e4f7ed19ddb9d66/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX M.Serial HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/bf892e361c42f3e624caeed7f66a030f.png?d=1730539515",BOX M.Serial HD
-http://tv.bcumedia.pro/bf892e361c42f3e624caeed7f66a030f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Mayday HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/7d736d7fb5991ac86af807f89d7b3c4f.png?d=1726652265",BOX Mayday HD
-http://tv.bcumedia.pro/7d736d7fb5991ac86af807f89d7b3c4f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Memory HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/6963e8f68d13dce7b2896ac899881234.png?d=1726451202",BOX Memory HD
-http://tv.bcumedia.pro/6963e8f68d13dce7b2896ac899881234/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Metall HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/a859cec372b3e880830ac4315e41e3e1.png?d=1720072255",BOX Metall HD
-http://tv.bcumedia.pro/a859cec372b3e880830ac4315e41e3e1/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Music 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/bb3e3491825976bbe629f007569b6509.png?d=1730539515",BOX Music 4K
-http://tv.bcumedia.pro/bb3e3491825976bbe629f007569b6509/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Oscar HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/1d440485372feaf4ee61f538d50f6115.png?d=1726451212",BOX Oscar HD
-http://tv.bcumedia.pro/1d440485372feaf4ee61f538d50f6115/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Relax 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/9568b12824ab65e6f2e048618abb1fa6.png?d=1720072255",BOX Relax 4K
-http://tv.bcumedia.pro/9568b12824ab65e6f2e048618abb1fa6/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Remast 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/98d710ceded573e1b0f37db89e7f8eec.png?d=1735191630",BOX Remast 4K
-http://tv.bcumedia.pro/98d710ceded573e1b0f37db89e7f8eec/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Remast+ 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/09b8171abe97584aad2943d23d20f907.png?d=1756401918",BOX Remast+ 4K
-http://tv.bcumedia.pro/09b8171abe97584aad2943d23d20f907/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX RU.RAP HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/5deff4778ba855d3ea8078db91805677.png?d=1732882812",BOX RU.RAP HD
-http://tv.bcumedia.pro/5deff4778ba855d3ea8078db91805677/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Serial 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/797165bf60f2a9fb44cbbc5e7d3a0afa.png?d=1766590215",BOX Serial 4K
-http://tv.bcumedia.pro/797165bf60f2a9fb44cbbc5e7d3a0afa/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Serial HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/75cc3d28252eca1176d633c24ca32246.png?d=1726451271",BOX Serial HD
-http://tv.bcumedia.pro/75cc3d28252eca1176d633c24ca32246/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 1 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/6b39ebe96919d64047129774bce16a04.png?d=1726652265",BOX SportCast Live 1 HD
-http://tv.bcumedia.pro/6b39ebe96919d64047129774bce16a04/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 2 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/cb4d2584c815902ab88ae88bbf9797ee.png?d=1726652265",BOX SportCast Live 2 HD
-http://tv.bcumedia.pro/cb4d2584c815902ab88ae88bbf9797ee/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 3 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/4022b49e8e04c3e42df8775a64db3b53.png?d=1726652265",BOX SportCast Live 3 HD
-http://tv.bcumedia.pro/4022b49e8e04c3e42df8775a64db3b53/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 4 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/2e5f977c8cd14d9079b2a0b45363ed6e.png?d=1726652265",BOX SportCast Live 4 HD
-http://tv.bcumedia.pro/2e5f977c8cd14d9079b2a0b45363ed6e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 5 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/681fe63f7a8ec6761e476725e8c31239.png?d=1726652265",BOX SportCast Live 5 HD
-http://tv.bcumedia.pro/681fe63f7a8ec6761e476725e8c31239/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 6 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/b1595f2b0097aa10d7191ab6a1c57c60.png?d=1726652265",BOX SportCast Live 6 HD
-http://tv.bcumedia.pro/b1595f2b0097aa10d7191ab6a1c57c60/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 7 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/a5c1250eb3dd2cbe4568f42a4b678f13.png?d=1726652265",BOX SportCast Live 7 HD
-http://tv.bcumedia.pro/a5c1250eb3dd2cbe4568f42a4b678f13/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Spy HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/4ba648fab85ce046cc6b64cb9d309952.png?d=1726451303",BOX Spy HD
-http://tv.bcumedia.pro/4ba648fab85ce046cc6b64cb9d309952/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Stories HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/83ca5887106ee2a2e66e926490af8b58.png?d=1720072255",BOX Stories HD
-http://tv.bcumedia.pro/83ca5887106ee2a2e66e926490af8b58/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Travel HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/37831846f870d585a9e2e3df9bf342ed.png?d=1720072255",BOX Travel HD
-http://tv.bcumedia.pro/37831846f870d585a9e2e3df9bf342ed/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Travel Premiere HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/de8d7e79a8d2c81284152f49cc1fe207.png?d=1726489052",BOX Travel Premiere HD
-http://tv.bcumedia.pro/de8d7e79a8d2c81284152f49cc1fe207/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Western HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/c5703a3bd546a404295c289672b65d12.png?d=1726451326",BOX Western HD
-http://tv.bcumedia.pro/c5703a3bd546a404295c289672b65d12/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Zombie HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/b82dc1a4632c3406bc51bf915874ea01.png?d=1726451332",BOX Zombie HD
-http://tv.bcumedia.pro/b82dc1a4632c3406bc51bf915874ea01/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Be On Edge Live 3 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/d9ef6d9bc694d28687e8707b26fa6dc6.png?d=1720072255",BOX Be On Edge Live 3 HD
-http://tv.bcumedia.pro/d9ef6d9bc694d28687e8707b26fa6dc6/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Franchise HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/72dd8cd1cef91e6df435d9c2df5717e6.png?d=1730570115",BOX Franchise HDR
-http://tv.bcumedia.pro/72dd8cd1cef91e6df435d9c2df5717e6/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX History 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/4072793ee1ffa681f8661d0c0b8d848e.png?d=1736148914",BOX History 4K
-http://tv.bcumedia.pro/4072793ee1ffa681f8661d0c0b8d848e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Kosmo 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/207bde2abe99a00823bdc7027436c63c.png?d=1736149214",BOX Kosmo 4K
-http://tv.bcumedia.pro/207bde2abe99a00823bdc7027436c63c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX LoFi HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/8db34233647b567d0d9c19e5e945bd69.png?d=1736148914",BOX LoFi HD
-http://tv.bcumedia.pro/8db34233647b567d0d9c19e5e945bd69/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Music 2 4K HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/099e4d952f6e271525378c96ad1bfb21.png?d=1766335340",BOX Music 2 4K HDR
-http://tv.bcumedia.pro/099e4d952f6e271525378c96ad1bfb21/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Russian 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/f24d2007c1fef1af484e1f9fab880e76.png?d=1795620000",BOX Russian 4K
-http://tv.bcumedia.pro/f24d2007c1fef1af484e1f9fab880e76/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Serial Premiere 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/eaf1c7a1000bf8352f5920b23dbb81d5.png?d=1736149514",BOX Serial Premiere 4K
-http://tv.bcumedia.pro/eaf1c7a1000bf8352f5920b23dbb81d5/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sitcom HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/652fb1eb28d29afbad84aa3cb30fdf2e.png?d=1735141514",BOX Sitcom HD
-http://tv.bcumedia.pro/652fb1eb28d29afbad84aa3cb30fdf2e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 1 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/9baf52393a546c0462f63775cc2d03b8.png?d=1765652715",BOX Sport 1 Live HD
-http://tv.bcumedia.pro/9baf52393a546c0462f63775cc2d03b8/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 10 Live 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/9980bda6c1cdec018d894676916e15b1.png?d=1765652715",BOX Sport 10 Live 4K
-http://tv.bcumedia.pro/9980bda6c1cdec018d894676916e15b1/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 11 Live 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/fab21fd192860621049160c623685f4d.png?d=1765653014",BOX Sport 11 Live 4K
-http://tv.bcumedia.pro/fab21fd192860621049160c623685f4d/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 12 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/c5c4a040665b63de36a47bb74e553d7d.png?d=1765653014",BOX Sport 12 Live HD
-http://tv.bcumedia.pro/c5c4a040665b63de36a47bb74e553d7d/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 13 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/570dae01ea8895097aadb79710aa174f.png?d=1765653014",BOX Sport 13 Live HD
-http://tv.bcumedia.pro/570dae01ea8895097aadb79710aa174f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 14 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/927b98722b6c30f28a8cd958f0b26dab.png?d=1765652715",BOX Sport 14 Live HD
-http://tv.bcumedia.pro/927b98722b6c30f28a8cd958f0b26dab/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 15 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/3d44a19f8ee2ee83e5dd559ccc2754fb.png?d=1765652715",BOX Sport 15 Live HD
-http://tv.bcumedia.pro/3d44a19f8ee2ee83e5dd559ccc2754fb/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 2 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/3e4ab992f924ebfd3cad0a4650945b36.png?d=1765652715",BOX Sport 2 Live HD
-http://tv.bcumedia.pro/3e4ab992f924ebfd3cad0a4650945b36/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 3 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/5d0e0254435ebdd9c1ae2c015139caf2.png?d=1765652715",BOX Sport 3 Live HD
-http://tv.bcumedia.pro/5d0e0254435ebdd9c1ae2c015139caf2/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 4 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/c9d786d5c454a1dc00c8486d37f0c34b.png?d=1765652715",BOX Sport 4 Live HD
-http://tv.bcumedia.pro/c9d786d5c454a1dc00c8486d37f0c34b/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 5 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/833d85d921ebc30ff4c559468dada703.png?d=1765652715",BOX Sport 5 Live HD
-http://tv.bcumedia.pro/833d85d921ebc30ff4c559468dada703/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 6 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/044bb6c76ca5072590b0a0b53808ba2a.png?d=1765652715",BOX Sport 6 Live HD
-http://tv.bcumedia.pro/044bb6c76ca5072590b0a0b53808ba2a/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 7 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/6db33451e3d63e32068bd41e782dc418.png?d=1765652715",BOX Sport 7 Live HD
-http://tv.bcumedia.pro/6db33451e3d63e32068bd41e782dc418/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 8 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/2febb037c24e9fddc9bf7f6ff90b5c1a.png?d=1765652715",BOX Sport 8 Live HD
-http://tv.bcumedia.pro/2febb037c24e9fddc9bf7f6ff90b5c1a/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Sport 9 Live HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/e5abec852983f8abfd9121cf2342a335.png?d=1765652715",BOX Sport 9 Live HD
-http://tv.bcumedia.pro/e5abec852983f8abfd9121cf2342a335/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/3589ca723e16e494540b9e85eccf7095.png?d=1721838543",BOX SportCast HD
-http://tv.bcumedia.pro/3589ca723e16e494540b9e85eccf7095/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 8 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/6a0c0873291b1d6ee78205139d7a066f.png?d=1726652265",BOX SportCast Live 8 HD
-http://tv.bcumedia.pro/6a0c0873291b1d6ee78205139d7a066f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 9 HD" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/68b701d620d333b0fa88af362e446ba8.png?d=1734807915",BOX SportCast Live 9 HD
-http://tv.bcumedia.pro/68b701d620d333b0fa88af362e446ba8/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SR Sport 1 Live HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/9a0ee85b5751c659f44ea5336f3ffa2a.png?d=1790507022",BOX SR Sport 1 Live HDR
-http://tv.bcumedia.pro/9a0ee85b5751c659f44ea5336f3ffa2a/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SR Sport 10 Live HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/1f87a2cb55e35a3c8e1b59d3259a3d0d.png?d=1790507029",BOX SR Sport 10 Live HDR
-http://tv.bcumedia.pro/1f87a2cb55e35a3c8e1b59d3259a3d0d/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SR Sport 2 Live HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/238476506ca8b81d3b834b98a5f4e736.png?d=1790507036",BOX SR Sport 2 Live HDR
-http://tv.bcumedia.pro/238476506ca8b81d3b834b98a5f4e736/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SR Sport 3 Live HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/5f5806a44098d92d5822909c6204f6ee.png?d=1790507045",BOX SR Sport 3 Live HDR
-http://tv.bcumedia.pro/5f5806a44098d92d5822909c6204f6ee/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SR Sport 4 Live HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/539c54ceee0f6f3297fe55a633ff3825.png?d=1791231681",BOX SR Sport 4 Live HDR
-http://tv.bcumedia.pro/539c54ceee0f6f3297fe55a633ff3825/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SR Sport 5 Live HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/e8c62c46d338aec61d291082531aac0e.png?d=1790507059",BOX SR Sport 5 Live HDR
-http://tv.bcumedia.pro/e8c62c46d338aec61d291082531aac0e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SR Sport 6 Live HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/75e62bbae8e36d0fb008ae16f14aa84c.png?d=1790507065",BOX SR Sport 6 Live HDR
-http://tv.bcumedia.pro/75e62bbae8e36d0fb008ae16f14aa84c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SR Sport 7 Live HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/afed4a14d88c98634f2e8f2990cf9f78.png?d=1790507072",BOX SR Sport 7 Live HDR
-http://tv.bcumedia.pro/afed4a14d88c98634f2e8f2990cf9f78/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SR Sport 8 Live HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/b557c43e13214845582750f794f76152.png?d=1790507079",BOX SR Sport 8 Live HDR
-http://tv.bcumedia.pro/b557c43e13214845582750f794f76152/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SR Sport 9 Live HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/0597573caf448e4ecf68de2d521d0c66.png?d=1790507085",BOX SR Sport 9 Live HDR
-http://tv.bcumedia.pro/0597573caf448e4ecf68de2d521d0c66/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SR Sport HDR" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/f2e03f47ffc473c9c65d55d272422e5f.png?d=1790507096",BOX SR Sport HDR
-http://tv.bcumedia.pro/f2e03f47ffc473c9c65d55d272422e5f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX UltraStars 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/28eb4bef87ccbcfc286af6e21793ca2e.png?d=1736747714",BOX UltraStars 4K
-http://tv.bcumedia.pro/28eb4bef87ccbcfc286af6e21793ca2e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Новогодний 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/29830a6ec9203e4e54c36ccb064e2553.png?d=1797359457",BOX Новогодний 4K
-http://tv.bcumedia.pro/29830a6ec9203e4e54c36ccb064e2553/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX СССР 4K" group-title="📦 BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/ee3c2b37198ea0bcd24cace3065c87cc.png?d=1736148914",BOX СССР 4K
-http://tv.bcumedia.pro/ee3c2b37198ea0bcd24cace3065c87cc/video.m3u8?token=z68cdxrqxk
 
 
 #EXTINF:-1 group-title="АРХИВ с ➕" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Первый канал (+2)
@@ -348,7 +17,7 @@ https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R03_OTT_1TV_EKT/variant.m3u8
 #EXTINF:-1 group-title="АРХИВ с ➕" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Первый канал (+3)
 #EXTVLCOPT:http-user-agent=KizugTV
 https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_OMSK_1TV_OMSKOBL/variant.m3u8
-#EXTINF:-1 group-title="АРХИВ с ➕" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="http://epg.it999.ru/img/146.png",Первый канал (+4)
+#EXTINF:-1 group-title="АРХИВ с ➕" catchup="append" catchup-days="3" catchup-source="?ofboxfset=-${offset}&utcstart=${timestamp}" tvg-logo="http://epg.it999.ru/img/146.png",Первый канал (+4)
 #EXTVLCOPT:http-user-agent=KizugTV
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_4/variant.m3u8
 #EXTINF:-1 group-title="АРХИВ с ➕" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}",Первый канал (+5)
@@ -3815,6 +3484,349 @@ https://silverrain.hostingradio.ru/silver128.mp3
 
 
 
+
+
+#EXTGRP:🍧 BCU
+#EXTINF:-1 tvg-id="BCU Premiere 1 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/74f157dbaa1e37a122a0daafc21f4c02.png?d=1779514858",BCU Premiere 1 HD
+http://tv.bcumedia.pro/74f157dbaa1e37a122a0daafc21f4c02/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 2 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/79ce343127a0c46892da934f9c9df88f.png?d=1779514703",BCU Premiere 2 HD
+http://tv.bcumedia.pro/79ce343127a0c46892da934f9c9df88f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCUMedia HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/43c915c157dbed0cb88ad488ebf892f3.png?d=1788553796",BCUMedia HD
+http://tv.bcumedia.pro/43c915c157dbed0cb88ad488ebf892f3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere+ 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/561952b1d4c131bc6256f2839943af4e.png?d=1795612453",BCU Premiere+ 4K HDR
+http://tv.bcumedia.pro/561952b1d4c131bc6256f2839943af4e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Action HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b07330451f0ad573a06794d9367f7fa9.png?d=1788037712",BCU Action HD
+http://tv.bcumedia.pro/b07330451f0ad573a06794d9367f7fa9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Action HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/4c168b81723f9a4337aa0541a9957cda.png?d=1788037729",BCU Action HDR
+http://tv.bcumedia.pro/4c168b81723f9a4337aa0541a9957cda/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Biography HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/79adefad8e37a9a4d46f2d49ab5426df.png?d=1788550970",BCU Biography HDR
+http://tv.bcumedia.pro/79adefad8e37a9a4d46f2d49ab5426df/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Catastrophe HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9bdbd567718a48e53b4a75f64675f696.png?d=1788123436",BCU Catastrophe HD
+http://tv.bcumedia.pro/9bdbd567718a48e53b4a75f64675f696/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Cinema HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/f02f58f1c301b62e641c4af1793756d7.png?d=1788289189",BCU Cinema HDR
+http://tv.bcumedia.pro/f02f58f1c301b62e641c4af1793756d7/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Cinema+ HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/d1c2e2185e4add597c8b6ef5db122e9a.png?d=1788028529",BCU Cinema+ HD
+http://tv.bcumedia.pro/d1c2e2185e4add597c8b6ef5db122e9a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Comedy HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/4440fc4e9be78244d253480b6f89ea56.png?d=1788289418",BCU Comedy HD
+http://tv.bcumedia.pro/4440fc4e9be78244d253480b6f89ea56/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Comedy HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/3829d6362d77f4138684be67ea09f2ce.png?d=1788289430",BCU Comedy HDR
+http://tv.bcumedia.pro/3829d6362d77f4138684be67ea09f2ce/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Cosmo HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/ad2be02eefdedd00f2dc105c86b33b0d.png?d=1788642246",BCU Cosmo HDR
+http://tv.bcumedia.pro/ad2be02eefdedd00f2dc105c86b33b0d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Criminal HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/8c94b875279879b88e53d6f29f5d54c0.png?d=1788548608",BCU Criminal HDR
+http://tv.bcumedia.pro/8c94b875279879b88e53d6f29f5d54c0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Family HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/45fb9742f4b7387edcb25d5b5961e8db.png?d=1790623333",BCU Family HDR
+http://tv.bcumedia.pro/45fb9742f4b7387edcb25d5b5961e8db/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Fantastic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/2a0d3762c39e6bfcbac078718fde460c.png?d=1787944609",BCU Fantastic HD
+http://tv.bcumedia.pro/2a0d3762c39e6bfcbac078718fde460c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Fantastic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/857768e3b2da08abc40ed91e09fec040.png?d=1787944628",BCU Fantastic HDR
+http://tv.bcumedia.pro/857768e3b2da08abc40ed91e09fec040/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Fantasy HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/bee3b2837c74a55855b68b4dd4a1a570.png?d=1790539131",BCU Fantasy HDR
+http://tv.bcumedia.pro/bee3b2837c74a55855b68b4dd4a1a570/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU FilMystic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b15754b3b4e1b1f0c722b173485a39f1.png?d=1780084692",BCU FilMystic HD
+http://tv.bcumedia.pro/b15754b3b4e1b1f0c722b173485a39f1/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU FilMystic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/ad9d806dddb7e8fb672fe8cc168c4070.png?d=1780084708",BCU FilMystic HDR
+http://tv.bcumedia.pro/ad9d806dddb7e8fb672fe8cc168c4070/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU History HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/13dfa850e751f47bf161239b8eeb4ca5.png?d=1788434014",BCU History HDR
+http://tv.bcumedia.pro/13dfa850e751f47bf161239b8eeb4ca5/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Kids 4K" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a13e9a0ebc7681dac876504e193a51bf.png?d=1730569215",BCU Kids 4K
+http://tv.bcumedia.pro/a13e9a0ebc7681dac876504e193a51bf/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Kids HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/31af20a71b9323cdd646a25f56baade3.png?d=1780861303",BCU Kids HD
+http://tv.bcumedia.pro/31af20a71b9323cdd646a25f56baade3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Kids+ HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b1e662f991083526dda8833c3a85e52b.png?d=1788028363",BCU Kids+ HD
+http://tv.bcumedia.pro/b1e662f991083526dda8833c3a85e52b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Kinorating HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b3609e81c6632809071bb2d38b6bb855.png?d=1788109375",BCU Kinorating HD
+http://tv.bcumedia.pro/b3609e81c6632809071bb2d38b6bb855/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Little HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a1dace9807affab7c609bf09b55916c0.png?d=1726488670",BCU Little HD
+http://tv.bcumedia.pro/a1dace9807affab7c609bf09b55916c0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Marvel HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/654be4e5dc53051f76f86c63d4ab8b8d.png?d=1779514555",BCU Marvel HD
+http://tv.bcumedia.pro/654be4e5dc53051f76f86c63d4ab8b8d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Marvel HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/2503eb8c286b153d016f8a4c54eb46e0.png?d=1779514576",BCU Marvel HDR
+http://tv.bcumedia.pro/2503eb8c286b153d016f8a4c54eb46e0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Multserial HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/f2f1bf6626f8352e4eadd955f8a96020.png?d=1726450743",BCU Multserial HD
+http://tv.bcumedia.pro/f2f1bf6626f8352e4eadd955f8a96020/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 1 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6146323d10a864586ffcc8088a894ef0.png?d=1779514703",BCU Premiere 1 HDR
+http://tv.bcumedia.pro/6146323d10a864586ffcc8088a894ef0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 2 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/77071e8337444d0a405cede5fba2019e.png?d=1779514703",BCU Premiere 2 HDR
+http://tv.bcumedia.pro/77071e8337444d0a405cede5fba2019e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 3 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9d614e0fac0591b4d8248664aa5efbae.png?d=1779514703",BCU Premiere 3 HD
+http://tv.bcumedia.pro/9d614e0fac0591b4d8248664aa5efbae/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 3 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/63b364674c0835118878dd962303902e.png?d=1779514703",BCU Premiere 3 HDR
+http://tv.bcumedia.pro/63b364674c0835118878dd962303902e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e2b44805754b3857753c243710173961.png?d=1795612454",BCU Premiere 4K HDR
+http://tv.bcumedia.pro/e2b44805754b3857753c243710173961/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/715f680f25578cdc9615252e69d597fb.png?d=1780862385",BCU Premiere HD
+http://tv.bcumedia.pro/715f680f25578cdc9615252e69d597fb/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e1e7c0736bb50ca714cd75e5523f3a89.png?d=1780862402",BCU Premiere HDR
+http://tv.bcumedia.pro/e1e7c0736bb50ca714cd75e5523f3a89/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium 80 Лет Победы 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6be9c4932d564ffcfcbd5cc77f8351ad.png?d=1755711915",BCU Premium 80 Лет Победы 4K HDR
+http://tv.bcumedia.pro/6be9c4932d564ffcfcbd5cc77f8351ad/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Action 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/7ab59c732b2eb9033303a30d44b08279.png?d=1755712215",BCU Premium Action 4K HDR
+http://tv.bcumedia.pro/7ab59c732b2eb9033303a30d44b08279/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Antistress 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/fa8f012410b5f632c9ab93f96a4380b7.png?d=1759748255",BCU Premium Antistress 4K HDR
+http://tv.bcumedia.pro/fa8f012410b5f632c9ab93f96a4380b7/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Comedy 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/c02b3758c7b834ea1bd774ec40fd8b0a.png?d=1779546639",BCU Premium Comedy 4K HDR
+http://tv.bcumedia.pro/c02b3758c7b834ea1bd774ec40fd8b0a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Crime 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/84471977536e514a21c96af801340fe4.png?d=1755711915",BCU Premium Crime 4K HDR
+http://tv.bcumedia.pro/84471977536e514a21c96af801340fe4/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Family 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/3238018475693fa1e88fa2d74a506a1f.png?d=1768056917",BCU Premium Family 4K HDR
+http://tv.bcumedia.pro/3238018475693fa1e88fa2d74a506a1f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Fantastic 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/d22fc214930a367eede7922895b22b93.png?d=1755711915",BCU Premium Fantastic 4K HDR
+http://tv.bcumedia.pro/d22fc214930a367eede7922895b22b93/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Fantasy 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/77787d671f296ecca32f282c4e19b5a6.png?d=1768056917",BCU Premium Fantasy 4K HDR
+http://tv.bcumedia.pro/77787d671f296ecca32f282c4e19b5a6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Franchise 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9656c98381a49e33fd89032757f4b1f3.png?d=1755711915",BCU Premium Franchise 4K HDR
+http://tv.bcumedia.pro/9656c98381a49e33fd89032757f4b1f3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium History 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e9cf5daf3240abfada8f9915b1de03af.png?d=1755711915",BCU Premium History 4K HDR
+http://tv.bcumedia.pro/e9cf5daf3240abfada8f9915b1de03af/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Horror 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/639601e746221f0b6b2e44161f20b781.png?d=1755712215",BCU Premium Horror 4K HDR
+http://tv.bcumedia.pro/639601e746221f0b6b2e44161f20b781/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Kids 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6716908b76e6a115e204cadd4350c4c6.png?d=1755712215",BCU Premium Kids 4K HDR
+http://tv.bcumedia.pro/6716908b76e6a115e204cadd4350c4c6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Kinozakaz 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e5e1f20f16ecedfd2427803918fc2181.png?d=1766589915",BCU Premium Kinozakaz 4K HDR
+http://tv.bcumedia.pro/e5e1f20f16ecedfd2427803918fc2181/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Kinozakaz+ 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a531434172482f9a77e749b39c3e7e4e.png?d=1758136770",BCU Premium Kinozakaz+ 4K HDR
+http://tv.bcumedia.pro/a531434172482f9a77e749b39c3e7e4e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Marvel 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6be9448ac2cf5698ee281a03a20bbcee.png?d=1763240427",BCU Premium Marvel 4K HDR
+http://tv.bcumedia.pro/6be9448ac2cf5698ee281a03a20bbcee/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium New Year 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/0012ff07796d3493fbe1d5b413bc112c.png?d=1797268890",BCU Premium New Year 4K HDR
+http://tv.bcumedia.pro/0012ff07796d3493fbe1d5b413bc112c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Premiere 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/952b6d662548ce923de796031a88de47.png?d=1755712215",BCU Premium Premiere 4K HDR
+http://tv.bcumedia.pro/952b6d662548ce923de796031a88de47/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Premiere+ 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/d366b81c7d268464ddab432c5ff3e802.png?d=1758136788",BCU Premium Premiere+ 4K HDR
+http://tv.bcumedia.pro/d366b81c7d268464ddab432c5ff3e802/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Russian 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5979dd58c921f70c9696981263fb6aee.png?d=1779717268",BCU Premium Russian 4K HDR
+http://tv.bcumedia.pro/5979dd58c921f70c9696981263fb6aee/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium СССР 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/cfe335e923427a70468a38e746e5903c.png?d=1779718945",BCU Premium СССР 4K HDR
+http://tv.bcumedia.pro/cfe335e923427a70468a38e746e5903c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Reality HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9875efdd23a4688b9bcb243a20da4481.png?d=1732781115",BCU Reality HD
+http://tv.bcumedia.pro/9875efdd23a4688b9bcb243a20da4481/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Reality HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5d4b4f0448bef9d03dc5242ec1ac22e6.png?d=1740935864",BCU Reality OLD
+http://tv.bcumedia.pro/5d4b4f0448bef9d03dc5242ec1ac22e6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Romantic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/8dbd0e49c234e07ecde1547fc07331f9.png?d=1788204668",BCU Romantic HD
+http://tv.bcumedia.pro/8dbd0e49c234e07ecde1547fc07331f9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Romantic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/652440aa4b6279bf48b26243dde4ed4d.png?d=1788291664",BCU Romantic HDR
+http://tv.bcumedia.pro/652440aa4b6279bf48b26243dde4ed4d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU RuSerial HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/68f7bb8e26e491b2452f56352a724eed.png?d=1743092123",BCU RuSerial HD
+http://tv.bcumedia.pro/68f7bb8e26e491b2452f56352a724eed/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Russia 90s HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/85cce2c6db239f88e1404025520bf0ab.png?d=1725790215",BCU Russia 90s HD
+http://tv.bcumedia.pro/85cce2c6db239f88e1404025520bf0ab/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Russian HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/16be9de3f61753b82632f07f845c7b6f.png?d=1788288790",BCU Russian HDR
+http://tv.bcumedia.pro/16be9de3f61753b82632f07f845c7b6f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Stars HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/df626bdfabd2a607229d899cfd376655.png?d=1730233072",BCU Stars HD
+http://tv.bcumedia.pro/df626bdfabd2a607229d899cfd376655/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Survival HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a73e0995a7925d700885c397c6289a73.png?d=1732781115",BCU Survival HD
+http://tv.bcumedia.pro/a73e0995a7925d700885c397c6289a73/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Survival HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/c2caf809bf013f4f8d5f7d08582e4268.png?d=1740935864",BCU Survival OLD
+http://tv.bcumedia.pro/c2caf809bf013f4f8d5f7d08582e4268/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU TEST" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b9e67465530954d647ea3eb70647fd35.png?d=1775854232",BCU TEST
+http://tv.bcumedia.pro/b9e67465530954d647ea3eb70647fd35/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU TruMotion HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5ce117eddd78cfcce2e1e95cb9c7dd38.png?d=1732376717",BCU TruMotion HD
+http://tv.bcumedia.pro/5ce117eddd78cfcce2e1e95cb9c7dd38/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Ultra 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/29c597e89e3a7ae99dd68192f79ee20c.png?d=1795203271",BCU Ultra 4K HDR
+http://tv.bcumedia.pro/29c597e89e3a7ae99dd68192f79ee20c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Unity 1 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/aa396b79b80b373ff668af0f39924d98.png?d=1777360833",BCU Unity 1 HDR
+http://tv.bcumedia.pro/aa396b79b80b373ff668af0f39924d98/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Unity 2 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/1630c4caca391fb21299c0bd532f46f9.png?d=1777360833",BCU Unity 2 HDR
+http://tv.bcumedia.pro/1630c4caca391fb21299c0bd532f46f9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Unity 3 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/804bb8c586a13b2f4bd3c40219659128.png?d=1777524105",BCU Unity 3 HD
+http://tv.bcumedia.pro/804bb8c586a13b2f4bd3c40219659128/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Unity 4 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/3fed6992451fdf95937670aa6d8eb530.png?d=1777360833",BCU Unity 4 HD
+http://tv.bcumedia.pro/3fed6992451fdf95937670aa6d8eb530/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Unity 5 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/44b745d5aaaff2cfcfe2f8da9fdaca64.png?d=1777360833",BCU Unity 5 HD
+http://tv.bcumedia.pro/44b745d5aaaff2cfcfe2f8da9fdaca64/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU VHS HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e8e926f3415022e842b35c7ff458ea1f.png?d=1795203556",BCU VHS HDR
+http://tv.bcumedia.pro/e8e926f3415022e842b35c7ff458ea1f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Праздники HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/db5e05db2aa8b005339ed4755b034a37.png?d=1788621003",BCU Праздники HDR
+http://tv.bcumedia.pro/db5e05db2aa8b005339ed4755b034a37/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Сваты HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/365ed7fefd3a893ad074bb96b257a8a4.png?d=1788619188",BCU Сваты HDR
+http://tv.bcumedia.pro/365ed7fefd3a893ad074bb96b257a8a4/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU СССР HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5fb73aee819b1de8f3e4961feaa6d1af.png?d=1797345588",BCU СССР HDR
+http://tv.bcumedia.pro/5fb73aee819b1de8f3e4961feaa6d1af/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCUMedia 2 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9e2a8f70d189ebf62469248fae6d566b.png?d=1788553845",BCUMedia 2 HDR
+http://tv.bcumedia.pro/9e2a8f70d189ebf62469248fae6d566b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCUMedia 3 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/daf58ee75d18d6b6b994bbd011a73e1c.png?d=1788553813",BCUMedia 3 HDR
+http://tv.bcumedia.pro/daf58ee75d18d6b6b994bbd011a73e1c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCUMedia HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/dd76bc2957b595776e6cd8ec82f6f416.png?d=1788553784",BCUMedia OLD
+http://tv.bcumedia.pro/dd76bc2957b595776e6cd8ec82f6f416/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCUMedia Premium 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5a71b86ec1fdfe875a59f4e5d02d62d4.png?d=1755712215",BCUMedia Premium 4K HDR
+http://tv.bcumedia.pro/5a71b86ec1fdfe875a59f4e5d02d62d4/video.m3u8?token=z68cdxrqxk
+
+
+
+
+
+
+
+
+#EXTGRP:🍧 BCU
+#EXTINF:-1 tvg-id="BCU Premiere 1 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/74f157dbaa1e37a122a0daafc21f4c02.png?d=1779514858",BCU Premiere 1 HD
+http://tv.bcumedia.pro/74f157dbaa1e37a122a0daafc21f4c02/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 2 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/79ce343127a0c46892da934f9c9df88f.png?d=1779514703",BCU Premiere 2 HD
+http://tv.bcumedia.pro/79ce343127a0c46892da934f9c9df88f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCUMedia HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/43c915c157dbed0cb88ad488ebf892f3.png?d=1788553796",BCUMedia HD
+http://tv.bcumedia.pro/43c915c157dbed0cb88ad488ebf892f3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere+ 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/561952b1d4c131bc6256f2839943af4e.png?d=1795612453",BCU Premiere+ 4K HDR
+http://tv.bcumedia.pro/561952b1d4c131bc6256f2839943af4e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Action HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b07330451f0ad573a06794d9367f7fa9.png?d=1788037712",BCU Action HD
+http://tv.bcumedia.pro/b07330451f0ad573a06794d9367f7fa9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Action HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/4c168b81723f9a4337aa0541a9957cda.png?d=1788037729",BCU Action HDR
+http://tv.bcumedia.pro/4c168b81723f9a4337aa0541a9957cda/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Biography HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/79adefad8e37a9a4d46f2d49ab5426df.png?d=1788550970",BCU Biography HDR
+http://tv.bcumedia.pro/79adefad8e37a9a4d46f2d49ab5426df/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Catastrophe HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9bdbd567718a48e53b4a75f64675f696.png?d=1788123436",BCU Catastrophe HD
+http://tv.bcumedia.pro/9bdbd567718a48e53b4a75f64675f696/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Cinema HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/f02f58f1c301b62e641c4af1793756d7.png?d=1788289189",BCU Cinema HDR
+http://tv.bcumedia.pro/f02f58f1c301b62e641c4af1793756d7/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Cinema+ HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/d1c2e2185e4add597c8b6ef5db122e9a.png?d=1788028529",BCU Cinema+ HD
+http://tv.bcumedia.pro/d1c2e2185e4add597c8b6ef5db122e9a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Comedy HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/4440fc4e9be78244d253480b6f89ea56.png?d=1788289418",BCU Comedy HD
+http://tv.bcumedia.pro/4440fc4e9be78244d253480b6f89ea56/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Comedy HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/3829d6362d77f4138684be67ea09f2ce.png?d=1788289430",BCU Comedy HDR
+http://tv.bcumedia.pro/3829d6362d77f4138684be67ea09f2ce/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Cosmo HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/ad2be02eefdedd00f2dc105c86b33b0d.png?d=1788642246",BCU Cosmo HDR
+http://tv.bcumedia.pro/ad2be02eefdedd00f2dc105c86b33b0d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Criminal HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/8c94b875279879b88e53d6f29f5d54c0.png?d=1788548608",BCU Criminal HDR
+http://tv.bcumedia.pro/8c94b875279879b88e53d6f29f5d54c0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Family HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/45fb9742f4b7387edcb25d5b5961e8db.png?d=1790623333",BCU Family HDR
+http://tv.bcumedia.pro/45fb9742f4b7387edcb25d5b5961e8db/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Fantastic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/2a0d3762c39e6bfcbac078718fde460c.png?d=1787944609",BCU Fantastic HD
+http://tv.bcumedia.pro/2a0d3762c39e6bfcbac078718fde460c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Fantastic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/857768e3b2da08abc40ed91e09fec040.png?d=1787944628",BCU Fantastic HDR
+http://tv.bcumedia.pro/857768e3b2da08abc40ed91e09fec040/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Fantasy HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/bee3b2837c74a55855b68b4dd4a1a570.png?d=1790539131",BCU Fantasy HDR
+http://tv.bcumedia.pro/bee3b2837c74a55855b68b4dd4a1a570/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU FilMystic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b15754b3b4e1b1f0c722b173485a39f1.png?d=1780084692",BCU FilMystic HD
+http://tv.bcumedia.pro/b15754b3b4e1b1f0c722b173485a39f1/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU FilMystic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/ad9d806dddb7e8fb672fe8cc168c4070.png?d=1780084708",BCU FilMystic HDR
+http://tv.bcumedia.pro/ad9d806dddb7e8fb672fe8cc168c4070/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU History HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/13dfa850e751f47bf161239b8eeb4ca5.png?d=1788434014",BCU History HDR
+http://tv.bcumedia.pro/13dfa850e751f47bf161239b8eeb4ca5/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Kids 4K" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a13e9a0ebc7681dac876504e193a51bf.png?d=1730569215",BCU Kids 4K
+http://tv.bcumedia.pro/a13e9a0ebc7681dac876504e193a51bf/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Kids HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/31af20a71b9323cdd646a25f56baade3.png?d=1780861303",BCU Kids HD
+http://tv.bcumedia.pro/31af20a71b9323cdd646a25f56baade3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Kids+ HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b1e662f991083526dda8833c3a85e52b.png?d=1788028363",BCU Kids+ HD
+http://tv.bcumedia.pro/b1e662f991083526dda8833c3a85e52b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Kinorating HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b3609e81c6632809071bb2d38b6bb855.png?d=1788109375",BCU Kinorating HD
+http://tv.bcumedia.pro/b3609e81c6632809071bb2d38b6bb855/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Little HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a1dace9807affab7c609bf09b55916c0.png?d=1726488670",BCU Little HD
+http://tv.bcumedia.pro/a1dace9807affab7c609bf09b55916c0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Marvel HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/654be4e5dc53051f76f86c63d4ab8b8d.png?d=1779514555",BCU Marvel HD
+http://tv.bcumedia.pro/654be4e5dc53051f76f86c63d4ab8b8d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Marvel HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/2503eb8c286b153d016f8a4c54eb46e0.png?d=1779514576",BCU Marvel HDR
+http://tv.bcumedia.pro/2503eb8c286b153d016f8a4c54eb46e0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Multserial HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/f2f1bf6626f8352e4eadd955f8a96020.png?d=1726450743",BCU Multserial HD
+http://tv.bcumedia.pro/f2f1bf6626f8352e4eadd955f8a96020/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 1 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6146323d10a864586ffcc8088a894ef0.png?d=1779514703",BCU Premiere 1 HDR
+http://tv.bcumedia.pro/6146323d10a864586ffcc8088a894ef0/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 2 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/77071e8337444d0a405cede5fba2019e.png?d=1779514703",BCU Premiere 2 HDR
+http://tv.bcumedia.pro/77071e8337444d0a405cede5fba2019e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 3 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9d614e0fac0591b4d8248664aa5efbae.png?d=1779514703",BCU Premiere 3 HD
+http://tv.bcumedia.pro/9d614e0fac0591b4d8248664aa5efbae/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 3 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/63b364674c0835118878dd962303902e.png?d=1779514703",BCU Premiere 3 HDR
+http://tv.bcumedia.pro/63b364674c0835118878dd962303902e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e2b44805754b3857753c243710173961.png?d=1795612454",BCU Premiere 4K HDR
+http://tv.bcumedia.pro/e2b44805754b3857753c243710173961/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/715f680f25578cdc9615252e69d597fb.png?d=1780862385",BCU Premiere HD
+http://tv.bcumedia.pro/715f680f25578cdc9615252e69d597fb/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premiere HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e1e7c0736bb50ca714cd75e5523f3a89.png?d=1780862402",BCU Premiere HDR
+http://tv.bcumedia.pro/e1e7c0736bb50ca714cd75e5523f3a89/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium 80 Лет Победы 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6be9c4932d564ffcfcbd5cc77f8351ad.png?d=1755711915",BCU Premium 80 Лет Победы 4K HDR
+http://tv.bcumedia.pro/6be9c4932d564ffcfcbd5cc77f8351ad/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Action 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/7ab59c732b2eb9033303a30d44b08279.png?d=1755712215",BCU Premium Action 4K HDR
+http://tv.bcumedia.pro/7ab59c732b2eb9033303a30d44b08279/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Antistress 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/fa8f012410b5f632c9ab93f96a4380b7.png?d=1759748255",BCU Premium Antistress 4K HDR
+http://tv.bcumedia.pro/fa8f012410b5f632c9ab93f96a4380b7/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Comedy 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/c02b3758c7b834ea1bd774ec40fd8b0a.png?d=1779546639",BCU Premium Comedy 4K HDR
+http://tv.bcumedia.pro/c02b3758c7b834ea1bd774ec40fd8b0a/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Crime 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/84471977536e514a21c96af801340fe4.png?d=1755711915",BCU Premium Crime 4K HDR
+http://tv.bcumedia.pro/84471977536e514a21c96af801340fe4/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Family 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/3238018475693fa1e88fa2d74a506a1f.png?d=1768056917",BCU Premium Family 4K HDR
+http://tv.bcumedia.pro/3238018475693fa1e88fa2d74a506a1f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Fantastic 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/d22fc214930a367eede7922895b22b93.png?d=1755711915",BCU Premium Fantastic 4K HDR
+http://tv.bcumedia.pro/d22fc214930a367eede7922895b22b93/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Fantasy 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/77787d671f296ecca32f282c4e19b5a6.png?d=1768056917",BCU Premium Fantasy 4K HDR
+http://tv.bcumedia.pro/77787d671f296ecca32f282c4e19b5a6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Franchise 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9656c98381a49e33fd89032757f4b1f3.png?d=1755711915",BCU Premium Franchise 4K HDR
+http://tv.bcumedia.pro/9656c98381a49e33fd89032757f4b1f3/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium History 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e9cf5daf3240abfada8f9915b1de03af.png?d=1755711915",BCU Premium History 4K HDR
+http://tv.bcumedia.pro/e9cf5daf3240abfada8f9915b1de03af/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Horror 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/639601e746221f0b6b2e44161f20b781.png?d=1755712215",BCU Premium Horror 4K HDR
+http://tv.bcumedia.pro/639601e746221f0b6b2e44161f20b781/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Kids 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6716908b76e6a115e204cadd4350c4c6.png?d=1755712215",BCU Premium Kids 4K HDR
+http://tv.bcumedia.pro/6716908b76e6a115e204cadd4350c4c6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Kinozakaz 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e5e1f20f16ecedfd2427803918fc2181.png?d=1766589915",BCU Premium Kinozakaz 4K HDR
+http://tv.bcumedia.pro/e5e1f20f16ecedfd2427803918fc2181/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Kinozakaz+ 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a531434172482f9a77e749b39c3e7e4e.png?d=1758136770",BCU Premium Kinozakaz+ 4K HDR
+http://tv.bcumedia.pro/a531434172482f9a77e749b39c3e7e4e/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Marvel 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/6be9448ac2cf5698ee281a03a20bbcee.png?d=1763240427",BCU Premium Marvel 4K HDR
+http://tv.bcumedia.pro/6be9448ac2cf5698ee281a03a20bbcee/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium New Year 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/0012ff07796d3493fbe1d5b413bc112c.png?d=1797268890",BCU Premium New Year 4K HDR
+http://tv.bcumedia.pro/0012ff07796d3493fbe1d5b413bc112c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Premiere 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/952b6d662548ce923de796031a88de47.png?d=1755712215",BCU Premium Premiere 4K HDR
+http://tv.bcumedia.pro/952b6d662548ce923de796031a88de47/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Premiere+ 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/d366b81c7d268464ddab432c5ff3e802.png?d=1758136788",BCU Premium Premiere+ 4K HDR
+http://tv.bcumedia.pro/d366b81c7d268464ddab432c5ff3e802/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium Russian 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5979dd58c921f70c9696981263fb6aee.png?d=1779717268",BCU Premium Russian 4K HDR
+http://tv.bcumedia.pro/5979dd58c921f70c9696981263fb6aee/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Premium СССР 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/cfe335e923427a70468a38e746e5903c.png?d=1779718945",BCU Premium СССР 4K HDR
+http://tv.bcumedia.pro/cfe335e923427a70468a38e746e5903c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Reality HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9875efdd23a4688b9bcb243a20da4481.png?d=1732781115",BCU Reality HD
+http://tv.bcumedia.pro/9875efdd23a4688b9bcb243a20da4481/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Reality HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5d4b4f0448bef9d03dc5242ec1ac22e6.png?d=1740935864",BCU Reality OLD
+http://tv.bcumedia.pro/5d4b4f0448bef9d03dc5242ec1ac22e6/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Romantic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/8dbd0e49c234e07ecde1547fc07331f9.png?d=1788204668",BCU Romantic HD
+http://tv.bcumedia.pro/8dbd0e49c234e07ecde1547fc07331f9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Romantic HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/652440aa4b6279bf48b26243dde4ed4d.png?d=1788291664",BCU Romantic HDR
+http://tv.bcumedia.pro/652440aa4b6279bf48b26243dde4ed4d/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU RuSerial HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/68f7bb8e26e491b2452f56352a724eed.png?d=1743092123",BCU RuSerial HD
+http://tv.bcumedia.pro/68f7bb8e26e491b2452f56352a724eed/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Russia 90s HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/85cce2c6db239f88e1404025520bf0ab.png?d=1725790215",BCU Russia 90s HD
+http://tv.bcumedia.pro/85cce2c6db239f88e1404025520bf0ab/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Russian HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/16be9de3f61753b82632f07f845c7b6f.png?d=1788288790",BCU Russian HDR
+http://tv.bcumedia.pro/16be9de3f61753b82632f07f845c7b6f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Stars HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/df626bdfabd2a607229d899cfd376655.png?d=1730233072",BCU Stars HD
+http://tv.bcumedia.pro/df626bdfabd2a607229d899cfd376655/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Survival HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/a73e0995a7925d700885c397c6289a73.png?d=1732781115",BCU Survival HD
+http://tv.bcumedia.pro/a73e0995a7925d700885c397c6289a73/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Survival HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/c2caf809bf013f4f8d5f7d08582e4268.png?d=1740935864",BCU Survival OLD
+http://tv.bcumedia.pro/c2caf809bf013f4f8d5f7d08582e4268/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU TEST" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/b9e67465530954d647ea3eb70647fd35.png?d=1775854232",BCU TEST
+http://tv.bcumedia.pro/b9e67465530954d647ea3eb70647fd35/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU TruMotion HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5ce117eddd78cfcce2e1e95cb9c7dd38.png?d=1732376717",BCU TruMotion HD
+http://tv.bcumedia.pro/5ce117eddd78cfcce2e1e95cb9c7dd38/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Ultra 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/29c597e89e3a7ae99dd68192f79ee20c.png?d=1795203271",BCU Ultra 4K HDR
+http://tv.bcumedia.pro/29c597e89e3a7ae99dd68192f79ee20c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Unity 1 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/aa396b79b80b373ff668af0f39924d98.png?d=1777360833",BCU Unity 1 HDR
+http://tv.bcumedia.pro/aa396b79b80b373ff668af0f39924d98/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Unity 2 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/1630c4caca391fb21299c0bd532f46f9.png?d=1777360833",BCU Unity 2 HDR
+http://tv.bcumedia.pro/1630c4caca391fb21299c0bd532f46f9/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Unity 3 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/804bb8c586a13b2f4bd3c40219659128.png?d=1777524105",BCU Unity 3 HD
+http://tv.bcumedia.pro/804bb8c586a13b2f4bd3c40219659128/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Unity 4 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/3fed6992451fdf95937670aa6d8eb530.png?d=1777360833",BCU Unity 4 HD
+http://tv.bcumedia.pro/3fed6992451fdf95937670aa6d8eb530/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Unity 5 HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/44b745d5aaaff2cfcfe2f8da9fdaca64.png?d=1777360833",BCU Unity 5 HD
+http://tv.bcumedia.pro/44b745d5aaaff2cfcfe2f8da9fdaca64/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU VHS HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/e8e926f3415022e842b35c7ff458ea1f.png?d=1795203556",BCU VHS HDR
+http://tv.bcumedia.pro/e8e926f3415022e842b35c7ff458ea1f/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Праздники HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/db5e05db2aa8b005339ed4755b034a37.png?d=1788621003",BCU Праздники HDR
+http://tv.bcumedia.pro/db5e05db2aa8b005339ed4755b034a37/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU Сваты HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/365ed7fefd3a893ad074bb96b257a8a4.png?d=1788619188",BCU Сваты HDR
+http://tv.bcumedia.pro/365ed7fefd3a893ad074bb96b257a8a4/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCU СССР HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5fb73aee819b1de8f3e4961feaa6d1af.png?d=1797345588",BCU СССР HDR
+http://tv.bcumedia.pro/5fb73aee819b1de8f3e4961feaa6d1af/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCUMedia 2 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/9e2a8f70d189ebf62469248fae6d566b.png?d=1788553845",BCUMedia 2 HDR
+http://tv.bcumedia.pro/9e2a8f70d189ebf62469248fae6d566b/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCUMedia 3 HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/daf58ee75d18d6b6b994bbd011a73e1c.png?d=1788553813",BCUMedia 3 HDR
+http://tv.bcumedia.pro/daf58ee75d18d6b6b994bbd011a73e1c/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCUMedia HD" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/dd76bc2957b595776e6cd8ec82f6f416.png?d=1788553784",BCUMedia OLD
+http://tv.bcumedia.pro/dd76bc2957b595776e6cd8ec82f6f416/video.m3u8?token=z68cdxrqxk
+#EXTINF:-1 tvg-id="BCUMedia Premium 4K HDR" group-title="🍧 BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5a71b86ec1fdfe875a59f4e5d02d62d4.png?d=1755712215",BCUMedia Premium 4K HDR
+http://tv.bcumedia.pro/5a71b86ec1fdfe875a59f4e5d02d62d4/video.m3u8?token=z68cdxrqxk
+
+
+
 #EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="РОССИЯ К" tvg-logo="https://iptvx.one/picons/kultura.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", РОССИЯ К
 #EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
@@ -5970,101 +5982,6 @@ http://tv.bcumedia.pro/4d63d4962d4eaa4bc70157faf98d58d4/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/6ef1735c6459ded9f5818b59e48a1c45/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Шокирующее HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/809646c473670bf072d142efc7c37f21.png?d=1791292880" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/809646c473670bf072d142efc7c37f21/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Шокирующее HD
 http://tv.bcumedia.pro/809646c473670bf072d142efc7c37f21/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere 1 HD" group-title="BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/74f157dbaa1e37a122a0daafc21f4c02.png?d=1779514858" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/74f157dbaa1e37a122a0daafc21f4c02/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BCU Premiere 1 HD
-http://tv.bcumedia.pro/74f157dbaa1e37a122a0daafc21f4c02/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere 2 HD" group-title="BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/79ce343127a0c46892da934f9c9df88f.png?d=1779514703" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/79ce343127a0c46892da934f9c9df88f/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BCU Premiere 2 HD
-http://tv.bcumedia.pro/79ce343127a0c46892da934f9c9df88f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCUMedia HD" group-title="BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/43c915c157dbed0cb88ad488ebf892f3.png?d=1788553796" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/43c915c157dbed0cb88ad488ebf892f3/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BCUMedia HD
-http://tv.bcumedia.pro/43c915c157dbed0cb88ad488ebf892f3/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Anime HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/0c7e7885d670c64d8543bebf3fc4be5a.png?d=1730539515" catchup-days="0",BOX Anime HD
-http://tv.bcumedia.pro/0c7e7885d670c64d8543bebf3fc4be5a/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Apocalypse HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/417a03a32c3272ae39369a33c6ba7518.png?d=1726451099" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/417a03a32c3272ae39369a33c6ba7518/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Apocalypse HD
-http://tv.bcumedia.pro/417a03a32c3272ae39369a33c6ba7518/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX AutoTrend HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/c530fa6d6015c8da027522db5039c654.png?d=1721123715" catchup-days="0",BOX AutoTrend HD
-http://tv.bcumedia.pro/c530fa6d6015c8da027522db5039c654/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Be On Edge HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/41cd00e23fa3930b84c4d977eb832ebb.png?d=1720072255" catchup-days="0",BOX Be On Edge HD
-http://tv.bcumedia.pro/41cd00e23fa3930b84c4d977eb832ebb/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Be On Edge Live 1 HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/a067d02da035b7a41419fc658d4d28ea.png?d=1720072255" catchup-days="0",BOX Be On Edge Live 1 HD
-http://tv.bcumedia.pro/a067d02da035b7a41419fc658d4d28ea/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Be On Edge Live 2 HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/b12a979b73ba9a1c558ac2624d115afe.png?d=1720072255" catchup-days="0",BOX Be On Edge Live 2 HD
-http://tv.bcumedia.pro/b12a979b73ba9a1c558ac2624d115afe/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Cyber HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/b0dbfa79862bbedc8cc996eb4e351f9c.png?d=1735191595" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b0dbfa79862bbedc8cc996eb4e351f9c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Cyber HD
-http://tv.bcumedia.pro/b0dbfa79862bbedc8cc996eb4e351f9c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Docu HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/b8c3c311215558a756efb3ae2e62ed54.png?d=1730539515" catchup-days="0",BOX Docu HD
-http://tv.bcumedia.pro/b8c3c311215558a756efb3ae2e62ed54/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Fantasy HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/ed34d7bff811094442216eb021141ce5.png?d=1726451130" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/ed34d7bff811094442216eb021141ce5/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Fantasy HD
-http://tv.bcumedia.pro/ed34d7bff811094442216eb021141ce5/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Franchise HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/8194aabf7a3ecffa4131895f51946197.png?d=1726451137" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/8194aabf7a3ecffa4131895f51946197/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Franchise HD
-http://tv.bcumedia.pro/8194aabf7a3ecffa4131895f51946197/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Game HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/2f41290673174ba93f69061f3c20d1d3.png?d=1721123715" catchup-days="0",BOX Game HD
-http://tv.bcumedia.pro/2f41290673174ba93f69061f3c20d1d3/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Gangster HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/ea2bf19d0ad716ee62359d9cc5ebecdb.png?d=1726451150" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/ea2bf19d0ad716ee62359d9cc5ebecdb/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Gangster HD
-http://tv.bcumedia.pro/ea2bf19d0ad716ee62359d9cc5ebecdb/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Ghost HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/c9f9203e410615a6924c2ccf8aa1272b.png?d=1726451173" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/c9f9203e410615a6924c2ccf8aa1272b/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Ghost HD
-http://tv.bcumedia.pro/c9f9203e410615a6924c2ccf8aa1272b/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Gurman HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/0e7e9d1997b371b6e16b3cbc6e840ad0.png?d=1720072255" catchup-days="0",BOX Gurman HD
-http://tv.bcumedia.pro/0e7e9d1997b371b6e16b3cbc6e840ad0/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Hybrid HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/5d314bebc6e77d036e4f7ed19ddb9d66.png?d=1726451192" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/5d314bebc6e77d036e4f7ed19ddb9d66/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Hybrid HD
-http://tv.bcumedia.pro/5d314bebc6e77d036e4f7ed19ddb9d66/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX M.Serial HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/bf892e361c42f3e624caeed7f66a030f.png?d=1730539515" catchup-days="0",BOX M.Serial HD
-http://tv.bcumedia.pro/bf892e361c42f3e624caeed7f66a030f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Mayday HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/7d736d7fb5991ac86af807f89d7b3c4f.png?d=1726652265" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/7d736d7fb5991ac86af807f89d7b3c4f/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Mayday HD
-http://tv.bcumedia.pro/7d736d7fb5991ac86af807f89d7b3c4f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Memory HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/6963e8f68d13dce7b2896ac899881234.png?d=1726451202" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/6963e8f68d13dce7b2896ac899881234/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Memory HD
-http://tv.bcumedia.pro/6963e8f68d13dce7b2896ac899881234/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Metall HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/a859cec372b3e880830ac4315e41e3e1.png?d=1720072255" catchup-days="0",BOX Metall HD
-http://tv.bcumedia.pro/a859cec372b3e880830ac4315e41e3e1/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Music 4K" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/bb3e3491825976bbe629f007569b6509.png?d=1730539515" catchup-days="0",BOX Music 4K
-http://tv.bcumedia.pro/bb3e3491825976bbe629f007569b6509/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Oscar HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/1d440485372feaf4ee61f538d50f6115.png?d=1726451212" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/1d440485372feaf4ee61f538d50f6115/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Oscar HD
-http://tv.bcumedia.pro/1d440485372feaf4ee61f538d50f6115/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BCU Premiere+ 4K HDR" group-title="BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/561952b1d4c131bc6256f2839943af4e.png?d=1795612453" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/561952b1d4c131bc6256f2839943af4e/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BCU Premiere+ 4K HDR
-http://tv.bcumedia.pro/561952b1d4c131bc6256f2839943af4e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Relax 4K" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/9568b12824ab65e6f2e048618abb1fa6.png?d=1720072255" catchup-days="0",BOX Relax 4K
-http://tv.bcumedia.pro/9568b12824ab65e6f2e048618abb1fa6/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Remast 4K" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/98d710ceded573e1b0f37db89e7f8eec.png?d=1735191630" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/98d710ceded573e1b0f37db89e7f8eec/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Remast 4K
-http://tv.bcumedia.pro/98d710ceded573e1b0f37db89e7f8eec/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Remast+ 4K" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/09b8171abe97584aad2943d23d20f907.png?d=1756401918" catchup-days="0",BOX Remast+ 4K
-http://tv.bcumedia.pro/09b8171abe97584aad2943d23d20f907/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX RU.RAP HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/5deff4778ba855d3ea8078db91805677.png?d=1732882812" catchup-days="0",BOX RU.RAP HD
-http://tv.bcumedia.pro/5deff4778ba855d3ea8078db91805677/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Serial 4K" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/797165bf60f2a9fb44cbbc5e7d3a0afa.png?d=1766590215" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/797165bf60f2a9fb44cbbc5e7d3a0afa/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Serial 4K
-http://tv.bcumedia.pro/797165bf60f2a9fb44cbbc5e7d3a0afa/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Serial HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/75cc3d28252eca1176d633c24ca32246.png?d=1726451271" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/75cc3d28252eca1176d633c24ca32246/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Serial HD
-http://tv.bcumedia.pro/75cc3d28252eca1176d633c24ca32246/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 1 HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/6b39ebe96919d64047129774bce16a04.png?d=1726652265" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/6b39ebe96919d64047129774bce16a04/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX SportCast Live 1 HD
-http://tv.bcumedia.pro/6b39ebe96919d64047129774bce16a04/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 2 HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/cb4d2584c815902ab88ae88bbf9797ee.png?d=1726652265" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/cb4d2584c815902ab88ae88bbf9797ee/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX SportCast Live 2 HD
-http://tv.bcumedia.pro/cb4d2584c815902ab88ae88bbf9797ee/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 3 HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/4022b49e8e04c3e42df8775a64db3b53.png?d=1726652265" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/4022b49e8e04c3e42df8775a64db3b53/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX SportCast Live 3 HD
-http://tv.bcumedia.pro/4022b49e8e04c3e42df8775a64db3b53/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 4 HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/2e5f977c8cd14d9079b2a0b45363ed6e.png?d=1726652265" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/2e5f977c8cd14d9079b2a0b45363ed6e/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX SportCast Live 4 HD
-http://tv.bcumedia.pro/2e5f977c8cd14d9079b2a0b45363ed6e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 5 HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/681fe63f7a8ec6761e476725e8c31239.png?d=1726652265" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/681fe63f7a8ec6761e476725e8c31239/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX SportCast Live 5 HD
-http://tv.bcumedia.pro/681fe63f7a8ec6761e476725e8c31239/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 6 HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/b1595f2b0097aa10d7191ab6a1c57c60.png?d=1726652265" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b1595f2b0097aa10d7191ab6a1c57c60/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX SportCast Live 6 HD
-http://tv.bcumedia.pro/b1595f2b0097aa10d7191ab6a1c57c60/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX SportCast Live 7 HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/a5c1250eb3dd2cbe4568f42a4b678f13.png?d=1726652265" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/a5c1250eb3dd2cbe4568f42a4b678f13/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX SportCast Live 7 HD
-http://tv.bcumedia.pro/a5c1250eb3dd2cbe4568f42a4b678f13/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Spy HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/4ba648fab85ce046cc6b64cb9d309952.png?d=1726451303" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/4ba648fab85ce046cc6b64cb9d309952/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Spy HD
-http://tv.bcumedia.pro/4ba648fab85ce046cc6b64cb9d309952/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Stories HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/83ca5887106ee2a2e66e926490af8b58.png?d=1720072255" catchup-days="0",BOX Stories HD
-http://tv.bcumedia.pro/83ca5887106ee2a2e66e926490af8b58/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Travel HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/37831846f870d585a9e2e3df9bf342ed.png?d=1720072255" catchup-days="0",BOX Travel HD
-http://tv.bcumedia.pro/37831846f870d585a9e2e3df9bf342ed/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Travel Premiere HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/de8d7e79a8d2c81284152f49cc1fe207.png?d=1726489052" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/de8d7e79a8d2c81284152f49cc1fe207/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Travel Premiere HD
-http://tv.bcumedia.pro/de8d7e79a8d2c81284152f49cc1fe207/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Western HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/c5703a3bd546a404295c289672b65d12.png?d=1726451326" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/c5703a3bd546a404295c289672b65d12/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Western HD
-http://tv.bcumedia.pro/c5703a3bd546a404295c289672b65d12/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BOX Zombie HD" group-title="BOX" tvg-logo="https://bcumedia.pro/storage/images/channels/b82dc1a4632c3406bc51bf915874ea01.png?d=1726451332" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b82dc1a4632c3406bc51bf915874ea01/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",BOX Zombie HD
-http://tv.bcumedia.pro/b82dc1a4632c3406bc51bf915874ea01/video.m3u8?token=z68cdxrqxk
-
-
-
-
-
-
-
 
 
 #EXTINF:-1 tvg-id="365 Дней ТВ" group-title="Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/170ff0413cc17e2087306abb90c9cca0.png?d=1792084881" catchup-days="0",365 Дней ТВ HD
