@@ -1566,178 +1566,160 @@ https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/am
 #EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://www.poda.cz/wp-content/uploads/2023/02/mnau-tv.png",MNAU TV
 https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
 
-#EXTINF:-1 group-title="Discovery 🌏 ❤ 🌎",Охотник и рыболов
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=MbVIRYTYdbZhFx7plPdClA&e=2089239024&scheme=https
-#EXTINF:-1 group-title="Discovery 🌏 ❤ 🌎",viju Explore
-https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
-#EXTINF:-1 group-title="Discovery 🌏 ❤ 🌎",viju History
-https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
-#EXTINF:-1 group-title="Discovery 🌏 ❤ 🌎",viju Nature
-https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
-#EXTINF:-1 group-title="Discovery 🌏 ❤ 🌎" tvg-id="terra-inkognita",Терра Инкогнита
-http://178.124.153.123:44400/terra
-#EXTINF:-1 group-title="Discovery 🌏 ❤ 🌎",TLC HD
-http://mfe02.cliptv.az/dash/TLC_HDerre2468.ism/playlist.mpd
-#EXTINF:-1 group-title="Discovery 🌏 ❤ 🌎" tvg-logo="https://i.imgur.com/rPAbMSu.png",TV5 Monde Europe
-https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/variant.m3u8
-#EXTINF:-1 group-title="Discovery
 
 
-
-
-#EXTINF:-1 group-title="Favorite ❤",360° Подмосковье HD
+#EXTINF:-1 group-title="Любимое ❤",360° Подмосковье HD
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/1080.m3u8
-#EXTINF:-1 group-title="Favorite ❤",360 Новости HD
+#EXTINF:-1 group-title="Любимое ❤",360 Новости HD
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/1080.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-logo="https://i.postimg.cc/SNzCzTBf/5c203420845831-562f213b2e6f7.png",Камин ТВ
+#EXTINF:-1 group-title="Любимое ❤" tvg-logo="https://i.postimg.cc/SNzCzTBf/5c203420845831-562f213b2e6f7.png",Камин ТВ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
-#EXTINF:-1 group-title="Favorite ❤",Китай ТВ
+#EXTINF:-1 group-title="Любимое ❤",Китай ТВ
 https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
-#EXTINF:-1 group-title="Favorite ❤",Большая Азия HD
+#EXTINF:-1 group-title="Любимое ❤",Большая Азия HD
 https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Favorite ❤",Всё ТВ
+#EXTINF:-1 group-title="Любимое ❤",Всё ТВ
 #EXTVLCOPT:http-user-agent=slluler
 https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-logo="https://fasadochka.ru/images/gerbi_goroda/Centralniy%20FO/gerb_l_yaroslavl.png",Первый Ярославский
+#EXTINF:-1 group-title="Любимое ❤" tvg-logo="https://fasadochka.ru/images/gerbi_goroda/Centralniy%20FO/gerb_l_yaroslavl.png",Первый Ярославский
 #EXTVLCOPT:http-user-agent=slluler
 http://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_YARL_GTREG/variant.m3u8?version=2
 #EXTINF:-1 group-title="Favorite ❤",Звезда HD
 http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
-#EXTINF:-1 group-title="Favorite ❤",Известия
+#EXTINF:-1 group-title="Любимое ❤",Известия
 http://stream.tvbelgorod.ru:8080/izvestiya/index.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-logo="https://static10.tgstat.ru/channels/_0/fa/fa53578817805779c5ede20db4c244e2.jpg" tvg-id="Канал 16",К16 (Саров)
+#EXTINF:-1 group-title="Любимое ❤" tvg-logo="https://static10.tgstat.ru/channels/_0/fa/fa53578817805779c5ede20db4c244e2.jpg" tvg-id="Канал 16",К16 (Саров)
 http://serv25.vintera.tv:8081/test/k16/playlist.m3u8?version=2
-#EXTINF:-1 group-title="Favorite ❤",Крик-ТВ
+#EXTINF:-1 group-title="Любимое ❤",Крик-ТВ
 http://cdn-01.bonus-tv.ru/kriktv_edge/index.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-logo="https://picon.pp.ua/mir.png",Мир HD
+#EXTINF:-1 group-title="Любимое ❤" tvg-logo="https://picon.pp.ua/mir.png",Мир HD
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-logo="https://picon.ml/ntv-pravo.png" tvg-id="ntv-xit",НТВ Право
+#EXTINF:-1 group-title="Любимое ❤" tvg-logo="https://picon.ml/ntv-pravo.png" tvg-id="ntv-xit",НТВ Право
 https://cdn.ntv.ru/th_pravo/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-logo="https://ntm13.ru/wp-content/uploads/2018/12/unnamed.jpg" tvg-id="ntm",НТМ
+#EXTINF:-1 group-title="Любимое ❤" tvg-logo="https://ntm13.ru/wp-content/uploads/2018/12/unnamed.jpg" tvg-id="ntm",НТМ
 #EXTVLCOPT:http-user-agent=slluler
 http://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R01_NTM/variant.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-logo="http://only4.tv/ch/1825.png" tvg-id="sankt-peterburg",Санкт-Петербург HD
+#EXTINF:-1 group-title="Любимое ❤" tvg-logo="http://only4.tv/ch/1825.png" tvg-id="sankt-peterburg",Санкт-Петербург HD
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-logo="http://tvoetv.space/tvoetv.png",Твоё ТВ HD
+#EXTINF:-1 group-title="Любимое ❤" tvg-logo="http://tvoetv.space/tvoetv.png",Твоё ТВ HD
 http://tvoetv.space:8080/tvoetv/index.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-logo="https://i.postimg.cc/m2FWVxW3/Background-Eraser-20230805-095630572.png" tvg-id="tvoetv-humor",ТВОЕ ТВ HD - ЮМОР
+#EXTINF:-1 group-title="Любимое ❤" tvg-logo="https://i.postimg.cc/m2FWVxW3/Background-Eraser-20230805-095630572.png" tvg-id="tvoetv-humor",ТВОЕ ТВ HD - ЮМОР
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-#EXTINF:-1 group-title="Favorite ❤",Вот тв
+#EXTINF:-1 group-title="Любимое ❤",Вот тв
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_LIPETSK_VOTTV/variant.m3u8
-#EXTINF:-1 group-title="Favorite ❤",ТВ Центр
+#EXTINF:-1 group-title="Любимое ❤",ТВ Центр
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NW_MURM_TVC/variant.m3u8?version=2
-#EXTINF:-1 group-title="Favorite ❤",Мир 24 HD
+#EXTINF:-1 group-title="Любимое ❤",Мир 24 HD
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-id="mir-belogoria",Мир Белогорья
+#EXTINF:-1 group-title="Любимое ❤" tvg-id="mir-belogoria",Мир Белогорья
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BELG_MIR_BLG/variant.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-logo="http://only4.tv/ch/417.png",Москва. Доверие
+#EXTINF:-1 group-title="Любимое ❤" tvg-logo="http://only4.tv/ch/417.png",Москва. Доверие
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-id="zvezda-plus",Звезда Плюс HD
+#EXTINF:-1 group-title="Любимое ❤" tvg-id="zvezda-plus",Звезда Плюс HD
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-id="ntv-serial",НТВ Сериал
+#EXTINF:-1 group-title="Любимое ❤" tvg-id="ntv-serial",НТВ Сериал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-id="ntv-xit",НТВ Хит
+#EXTINF:-1 group-title="Любимое ❤" tvg-id="ntv-xit",НТВ Хит
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://cdn.ntv.ru/th_hit/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-id="prnk-tv",Первый Российский Национальный канал
+#EXTINF:-1 group-title="Любимое ❤" tvg-id="prnk-tv",Первый Российский Национальный канал
 https://serv25.vintera.tv/1pnk/prnk/chunks.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-id="pervy",Первый канал
+#EXTINF:-1 group-title="Любимое ❤" tvg-id="pervy",Первый канал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-logo="http://epg.it999.ru/img/2001.png",НТВ HD
+#EXTINF:-1 group-title="Любимое ❤" tvg-logo="http://epg.it999.ru/img/2001.png",НТВ HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="Favorite ❤",Красная линия
+#EXTINF:-1 group-title="Любимое ❤",Красная линия
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Favorite ❤",49 канал Новосибирск
+#EXTINF:-1 group-title="Любимое ❤",49 канал Новосибирск
 #EXTVLCOPT:http-user-agent=shullers
 http://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_49CHANNEL/variant.m3u8?version=2
-#EXTINF:-1 group-title="Favorite ❤",The Pet Collective
+#EXTINF:-1 group-title="Любимое ❤",The Pet Collective
 https://pb-jc9emctsujawo.akamaized.net/playlist.m3u8
-#EXTINF:-1 group-title="Favorite ❤",Наша тема
+#EXTINF:-1 group-title="Любимое ❤",Наша тема
 http://live-3.otcnet.ru/nashatema/index.m3u8
-#EXTINF:-1 group-title="Favorite ❤" tvg-id="78kanal",78 канал
+#EXTINF:-1 group-title="Любимое ❤" tvg-id="78kanal",78 канал
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_KANAL78/variant.m3u8
 
 
 
 
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=37r0i4iGPQZJD4e8EdIalg&e=2091270828&scheme=https
 #EXTINF:-1 tvg-id="pervy" tvg-name="ПЕРВЫЙ КАНАЛ HD" tvg-logo="https://iptvx.one/picons/pervy.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ПЕРВЫЙ КАНАЛ FHD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=1TV_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-id="rossia1" tvg-name="РОССИЯ 1 HD" tvg-logo="https://iptvx.one/picons/rossia1.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РОССИЯ 1 FHD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="rossia1" tvg-name="РОССИЯ HD" tvg-logo="https://iptvx.one/picons/rossia1.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РОССИЯ 1 HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Rossia_1_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-id="ntv" tvg-name="НТВ HD" tvg-logo="https://iptvx.one/picons/ntv.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", НТВ FHD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn.ntv.ru/ntv-msk_hd/rewind-7150.m3u8?filter.tracks=v2v1v3v4v5a1l1t1
 #EXTINF:-1 tvg-id="ntv" tvg-name="НТВ HD" tvg-logo="https://iptvx.one/picons/ntv.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", НТВ HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=NTV_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-id="tnt" tvg-name="ТНТ HD" tvg-logo="https://iptvx.one/picons/tnt.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ТНТ FHD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=hOsaGSdMarg9o_OFMDJfkA&e=2091270829&scheme=https
 #EXTINF:-1 tvg-id="tnt" tvg-name="ТНТ HD" tvg-logo="https://iptvx.one/picons/tnt.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ТНТ HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=tnt_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-id="sts" tvg-name="СТС HD" tvg-logo="https://iptvx.one/picons/sts.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", СТС FHD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=STS_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-id="rentv" tvg-name="РЕН ТВ HD" tvg-logo="https://iptvx.one/picons/rentv.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РЕН ТВ FHD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=REN-TV_0_hd.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-id="tv3-ru" tvg-name="ТВ3 HD" tvg-logo="https://iptvx.one/picons/tv3-ru.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ТВ3 FHD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=vq0bd0IMK6dGIOdJpZjL5Q&e=2094126696&scheme=https
 #EXTINF:-1 tvg-id="domashny" tvg-name="ДОМАШНИЙ HD" tvg-logo="https://iptvx.one/picons/domashny.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ДОМАШНИЙ FHD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=domashny.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-id="piatnica" tvg-name="ПЯТНИЦА! HD" tvg-logo="https://iptvx.one/picons/piatnica.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ПЯТНИЦА! FHD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=8EVO7PAUjWsMJwUyXyEvnA&e=2094126695&scheme=https
 #EXTINF:-1 tvg-id="5kanal-ru" tvg-name="Пятый канал" tvg-logo="https://epg.iptvx.one/picons/5kanal-ru.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ПЯТЫЙ HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 https://cdngw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=5_kanal.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-id="zvezda" tvg-name="ЗВЕЗДА HD" tvg-logo="https://iptvx.one/picons/zvezda.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ЗВЕЗДА HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
 #EXTINF:-1 tvg-id="360-news" tvg-name="360° Новости" tvg-logo="https://iptvx.one/picons/360-news.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", 360° НОВОСТИ HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
 #EXTINF:-1 tvg-id="rossia-24" tvg-name="Россия 24 HD" tvg-logo="https://epg.iptvx.one/picons/rossia-24.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РОССИЯ 24 HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=rossia_24.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-id="tvcentr" tvg-name="ТВ Центр" tvg-logo="https://iptvx.one/picons/tvcentr.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ТВ ЦЕНТР HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=TV_Center_HD.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-id="kultura" tvg-name="Россия К" tvg-logo="https://epg.iptvx.one/picons/kultura.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РОССИЯ К HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 https://cdngw.ottgoods.ru/streamingGateway/GetLivePlayList?source=rossia_k.m3u8&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-name="ИЗВЕСТИЯ HD" tvg-logo="https://iptvx.one/picons/izvestia.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", ИЗВЕСТИЯ HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="РБК" tvg-id="rbk" tvg-logo="https://epg.iptvx.one/picons/rbk.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", РБК HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://online.video.rbc.ru/online2/rbctv_1080p/index.m3u8
 #EXTINF:-1 tvg-name="МИР 24" tvg-logo="https://iptvx.one/picons/mir24.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ HD", МИР 24 HD
-#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
+#EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 #EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-name="ПЕРВЫЙ КАНАЛ" tvg-logo="http://i120.fastpic.org/big/2022/0731/5a/975757b7227dd15519c6a0e0d5f0065a.png" group-title="🇷🇺 ФЕДЕРАЛЬНЫЕ", ПЕРВЫЙ КАНАЛ
 #EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
@@ -15752,123 +15734,6 @@ http://cdn.iptvcinema.ru/cinex_serialy_ru/index.m3u8?token=Vm9samFuaW58fFZtOXNhb
 
 
 
-
-
-
-
-
-
-#EXTINF:-1 tvg-id="000014" tvg-logo="http://odinson.me/storage/iptv/channels/10956.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/n6ndpCNjzl/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 1 HD
-http://s1.odinson.me/n6ndpCNjzl/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000020" tvg-logo="http://odinson.me/storage/iptv/channels/10957.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/tKR9cnDhsi/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 2 HD
-http://s1.odinson.me/tKR9cnDhsi/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000021" tvg-logo="http://odinson.me/storage/iptv/channels/10958.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/MYBfV4nGpc/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 3 HD
-http://s1.odinson.me/MYBfV4nGpc/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000022" tvg-logo="http://odinson.me/storage/iptv/channels/10959.png" group-title="КиноПлюс",Play-X Кинозал 4 HD
-http://s1.odinson.me/QU02kIj2yA/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000023" tvg-logo="http://odinson.me/storage/iptv/channels/10960.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/TLEb1kM4p5/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 5 HD
-http://s1.odinson.me/TLEb1kM4p5/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000024" tvg-logo="http://odinson.me/storage/iptv/channels/10961.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/TEVtmBtNbi/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 6 HD
-http://s1.odinson.me/TEVtmBtNbi/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000025" tvg-logo="http://odinson.me/storage/iptv/channels/10962.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/sTUPZAmmxh/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 7 HD
-http://s1.odinson.me/sTUPZAmmxh/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000026" tvg-logo="http://odinson.me/storage/iptv/channels/10963.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/i9143YBYeJ/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 8 HD
-http://s1.odinson.me/i9143YBYeJ/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000027" tvg-logo="http://odinson.me/storage/iptv/channels/10964.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/FFkuVJG66C/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 9 HD
-http://s1.odinson.me/FFkuVJG66C/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000028" tvg-logo="http://odinson.me/storage/iptv/channels/10965.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/CwVkdpOfn9/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 10 HD
-http://s1.odinson.me/CwVkdpOfn9/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000029" tvg-logo="http://odinson.me/storage/iptv/channels/10966.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/1GxkeWGQmX/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 11 HD
-http://s1.odinson.me/1GxkeWGQmX/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000030" tvg-logo="http://odinson.me/storage/iptv/channels/10967.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/kzXX9KJdcg/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 12 HD
-http://s1.odinson.me/kzXX9KJdcg/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000031" tvg-logo="http://odinson.me/storage/iptv/channels/10968.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/aS9ROCOfu5/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 13 HD
-http://s1.odinson.me/aS9ROCOfu5/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000032" tvg-logo="http://odinson.me/storage/iptv/channels/10969.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/pNMpTCweex/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 14 HD
-http://s1.odinson.me/pNMpTCweex/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000033" tvg-logo="http://odinson.me/storage/iptv/channels/10970.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/mY2Gr14FmG/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 15 HD
-http://s1.odinson.me/mY2Gr14FmG/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000034" tvg-logo="http://odinson.me/storage/iptv/channels/10971.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/BvaIiY1h3Z/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 16 HD
-http://s1.odinson.me/BvaIiY1h3Z/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000035" tvg-logo="http://odinson.me/storage/iptv/channels/10972.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/R2iNGUxGvj/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 17 HD
-http://s1.odinson.me/R2iNGUxGvj/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000036" tvg-logo="http://odinson.me/storage/iptv/channels/10973.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/ixIrAOW5ax/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 18 HD
-http://s1.odinson.me/ixIrAOW5ax/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000037" tvg-logo="http://odinson.me/storage/iptv/channels/10974.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/OJSUvo2ljv/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 19 HD
-http://s1.odinson.me/OJSUvo2ljv/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000038" tvg-logo="http://odinson.me/storage/iptv/channels/10975.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/q12tJ5JUAR/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 20 HD
-http://s1.odinson.me/q12tJ5JUAR/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000039" tvg-logo="http://odinson.me/storage/iptv/channels/10976.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/IY2CHhdrlc/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 21 HD
-http://s1.odinson.me/IY2CHhdrlc/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000040" tvg-logo="http://odinson.me/storage/iptv/channels/10977.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/4y1m7ircOn/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 22 HD
-http://s1.odinson.me/4y1m7ircOn/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000015" tvg-logo="http://odinson.me/storage/iptv/channels/10978.png" group-title="КиноПлюс" catchup="default" catchup-source="http://s1.odinson.me/dGw8S5MoA5/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Кинозал 23 HD
-http://s1.odinson.me/dGw8S5MoA5/mpegts?token=figeJWBrr3dPE3x2
-
-
-
-#EXTINF:-1 tvg-id="bbc-amerika-us" tvg-logo="http://odinson.me/storage/iptv/channels/kcUmmgmPEK.png" group-title="other",BBC America
-http://s1.odinson.me/nTl1Ih7Foy/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="bloomberg" tvg-logo="http://odinson.me/storage/iptv/channels/PS3Udvv9Cz.png" group-title="other",Bloomberg Technology
-http://s1.odinson.me/bs5CxHxCqa/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="TVPlayKakEtoBylo.tv" tvg-logo="http://odinson.me/storage/iptv/channels/11180.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/hG2gaISV2f/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",TVPlay Как это Было
-http://s1.odinson.me/hG2gaISV2f/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="TVPlayFitil.tv" tvg-logo="http://odinson.me/storage/iptv/channels/11179.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/Z8CCX6CSBG/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",TVPlay Фитиль
-http://s1.odinson.me/Z8CCX6CSBG/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="OstWest" tvg-logo="http://odinson.me/storage/iptv/channels/G8gmO045nq.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/qTICIgIhko/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",OstWest
-http://s1.odinson.me/qTICIgIhko/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="tri-angela" tvg-logo="http://odinson.me/storage/iptv/channels/Eo95CBlOxj.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/KTFdzMmZ1M/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Три Ангела
-http://s1.odinson.me/KTFdzMmZ1M/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://odinson.me/storage/iptv/channels/79ugcxbudx.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/TuPnBK2Uh0/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Beach TV
-http://s1.odinson.me/TuPnBK2Uh0/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://odinson.me/storage/iptv/channels/xQ8ky5lltV.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/wvNeWb9rq8/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Beach TV 2
-http://s1.odinson.me/wvNeWb9rq8/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://odinson.me/storage/iptv/channels/FU7B1d1OF5.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/fNfMELF3PF/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Beach TV 3
-http://s1.odinson.me/fNfMELF3PF/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000001" tvg-logo="http://odinson.me/storage/iptv/channels/10941.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/o1Q2U1jaBb/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Тайны Чапман HD
-http://s1.odinson.me/o1Q2U1jaBb/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000002" tvg-logo="http://odinson.me/storage/iptv/channels/10942.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/ySNEiILoJH/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Про Людей и Войну HD
-http://s1.odinson.me/ySNEiILoJH/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000003" tvg-logo="http://odinson.me/storage/iptv/channels/10943.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/OykpsWhWyr/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X География Уральских Пельменей HD
-http://s1.odinson.me/OykpsWhWyr/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000004" tvg-logo="http://odinson.me/storage/iptv/channels/10944.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/Yp1mEfZfqC/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Военная Приемка HD
-http://s1.odinson.me/Yp1mEfZfqC/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000005" tvg-logo="http://odinson.me/storage/iptv/channels/10945.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/khP8jTTPXC/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Импровизаторы HD
-http://s1.odinson.me/khP8jTTPXC/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000006" tvg-logo="http://odinson.me/storage/iptv/channels/10946.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/i2RJBWN7EJ/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X 6 Кадров HD
-http://s1.odinson.me/i2RJBWN7EJ/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000008" tvg-logo="http://odinson.me/storage/iptv/channels/10947.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/NnXJHzaTB4/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Между Нами HD
-http://s1.odinson.me/NnXJHzaTB4/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000009" tvg-logo="http://odinson.me/storage/iptv/channels/10948.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/jSIqO4i3X4/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Beast Games HD
-http://s1.odinson.me/jSIqO4i3X4/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000010" tvg-logo="http://odinson.me/storage/iptv/channels/10949.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/tiAiplX6Uf/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Последний Герой HD
-http://s1.odinson.me/tiAiplX6Uf/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000011" tvg-logo="http://odinson.me/storage/iptv/channels/10950.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/XTA7BEFuLg/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Русская Дорога HD
-http://s1.odinson.me/XTA7BEFuLg/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000012" tvg-logo="http://odinson.me/storage/iptv/channels/10951.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/XPhr0hYc7Z/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Уральские Пельмени HD
-http://s1.odinson.me/XPhr0hYc7Z/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000013" tvg-logo="http://odinson.me/storage/iptv/channels/10952.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/cfeWvBEgjw/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X 90-E HD
-http://s1.odinson.me/cfeWvBEgjw/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000016" tvg-logo="http://odinson.me/storage/iptv/channels/10953.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/2Pv88ZPqHo/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Женский Стендап HD
-http://s1.odinson.me/2Pv88ZPqHo/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000017" tvg-logo="http://odinson.me/storage/iptv/channels/10954.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/7lYzdKmwhK/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Пограничный HD
-http://s1.odinson.me/7lYzdKmwhK/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="000047" tvg-logo="http://odinson.me/storage/iptv/channels/10955.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/UvvX0trKRq/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Play-X Игра(ТНТ) HD
-http://s1.odinson.me/UvvX0trKRq/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="newrussian" tvg-logo="http://odinson.me/storage/iptv/channels/11184.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/NmVa16T5k8/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Новый Русский HD
-http://s1.odinson.me/NmVa16T5k8/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://odinson.me/storage/iptv/channels/11329.png" group-title="other",DTR Zona 1
-http://s1.odinson.me/613J9Uvnes/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="nashi-goroda" tvg-logo="http://odinson.me/storage/iptv/channels/11398.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/3lRYqlqcwj/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Наши Города HD
-http://s1.odinson.me/3lRYqlqcwj/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="world-fashion-channel" tvg-logo="http://odinson.me/storage/iptv/channels/11399.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/GNGFUh4znB/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",WFC HD
-http://s1.odinson.me/GNGFUh4znB/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="deviatka" tvg-logo="http://odinson.me/storage/iptv/channels/11400.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/jhMeNvkc1k/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Девятка ТВ HD
-http://s1.odinson.me/jhMeNvkc1k/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="http://odinson.me/storage/iptv/channels/11401.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/E2B8As2MaD/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Жизнь Глазова
-http://s1.odinson.me/E2B8As2MaD/mpegts?token=figeJWBrr3dPE3x2
-#EXTINF:-1 tvg-id="mamonttv" tvg-logo="http://odinson.me/storage/iptv/channels/11402.png" group-title="other" catchup="default" catchup-source="http://s1.odinson.me/kMMdRkyZgi/mpegts?token=figeJWBrr3dPE3x2&utc=${start}" catchup-days="1" timeshift="1",Мамонт ТВ HD
-http://s1.odinson.me/kMMdRkyZgi/mpegts?token=figeJWBrr3dPE3x2
 
 
 
