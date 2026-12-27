@@ -1713,6 +1713,125 @@ http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
 
 
 
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg",Смотрим 100% Ток-шоу
+https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/156/263/96.jpg",Смотрим 100% К одному
+https://stream.smotrim.ru/hls3/fasttv08/playlist_3.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-prazdnik.png",Смотрим 100% Праздник
+https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://pic.rutubelist.ru/video/2024-11-20/12/3e/123e13e18bc324a7cf4937f9f3c2dc95.jpg" tvg-id="no_epg",НТВ Ты супер!
+https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtCiWoSuw3jKX5gHoDpxpxbkCyNe3tfDC00KtKzcyyMQ&s=10" tvg-id="no_epg", Своя Игра
+https://cdn-dvr.ntv.ru/svoya_igra/tracks-v1a1/rewind-240.ts.m3u8
+
+#EXTINF:-1  group-title="🎉Развлекалово" tvg-id="gags-network", Gags Network
+https://stream-msk-06.ott.tricolor.tv:443/dtv/id697_MSKSG-PVR-1--Gagsnetwork/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://gia.tv/channels/logo/e35d19936548ac946f21bd010ff6f191.jpg",Camera Smile TV
+https://rpn.bozztv.com/gusa/gusa-camerasmile/tracks-v1a1/index.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://e7.pngegg.com/pngimages/496/939/png-clipart-youtube-logo-youtube-play-button-computer-icons-icon-library-video-play-miscellaneous-angle-thumbnail.png", Смотреть всем!
+https://live-mirror-19.ott.tricolor.tv/dtv/id1016_MSKSG-PVR-1--Kinozal28_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAai6ZWbPYQlioTPQwd0nxm_47f5l4JfCq6nV8S7f7BeanUud_3hVNw1M&s=10", ЗАЛИПАТЕЛЬНЫЕ_РОЛИКИ
+https://glb.bozztv.com/glb/ushba60/index.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN3KgX49p6UyVQCfRVKO9BPEUo08QsWwbgYlreqfdu-z34QtCOfdrM&s=10", Залипалово
+https://tvzavr.ru/api/dynamic/zalipalovo
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://i.postimg.cc/85hJM1pk/Tvoe-TV-Umor.png", Твоё ТВ - Юмор 
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="tnt4" tvg-logo="http://www.oreol.tv/img/tht4.jpg", ТНТ4 HD
+http://stream-msk-08.ott.tricolor.tv/dtv/id282_MSKSG-PVR-1--TNT4/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="sarafan" , Сарафан
+http://stream-msk-12.ott.tricolor.tv/dtv/id258_MSKSG-PVR-1--Sarafan/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="🎉Развлекалово", СУББОТА!
+http://stream-msk-06.ott.tricolor.tv/dtv/id588_MSKSG-PVR-1--Super/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="🎉Развлекалово", КВН ТВ
+http://178.124.179.122:8080/KVN-TV/index.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово", КВН ТВ
+http://radio.tvs.by:8080/KVN-TV/index.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="КВН ТВ", КВН ТВ
+http://195.64.140.147:10138/138
+
+#EXTINF:-1 group-title="🎉Развлекалово", Перец
+http://178.124.153.123:44400/peretz
+
+#EXTINF:-1 group-title="🎉Развлекалово", Перец
+https://fs.uplink.kz/perec/mono.m3u8?token=onlinetv2
+
+#EXTINF:-1 group-title="🎉Развлекалово", Че!
+http://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://mt.media/upload/iblock/619/619b4d955a42abdc4ff53125b1ceeaad.png", Анекдот ТВ
+http://stream-msk-06.ott.tricolor.tv/dtv/id358_MSKSG-PVR-1--Anekdot_TV/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="🎉Развлекалово", Плюс Минус 16
+https://live-mirror-19.ott.tricolor.tv/dtv/id1010_MSKSG-PVR-1--russian_ship_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="womens-magazine", Women's Magazine
+https://stream-msk-20.ott.tricolor.tv/dtv/id1020_MSKSG-PVR-1--WomensMagazine_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="🎉Развлекалово", Ю
+https://stream-msk-08.ott.tricolor.tv/dtv/id247_MSKSG-PVR-1--U/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="nostalgia" tvg-logo="http://epg.it999.ru/img/783.png", Ностальгия
+http://176.118.197.101/Nostalgiya/index.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово", Калейдоскоп ТВ
+https://stream-msk-08.ott.tricolor.tv/dtv/id862_MSKSG-PVR-1--Kaleydoskop/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="teledom", Теледом
+http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://freepngimg.com/save/94002-roblox-area-agario-games-io-circle/512x512",Agar.io
+https://glb.bozztv.com/glb/ushba41/index.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://i.pinimg.com/736x/41/58/86/41588635ad796b5237698a0003dbf5e9.jpg", Gameplay трейлеры
+https://glb.bozztv.com/glb/ushba44/index.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://centergoroda.com/upload/iblock/fb8/8ggo08x454jp9flmutkcrtmxb06mdhh5/500_500-rkh.png",Столото ТВ
+http://user10573.clients-cdnnow.ru/hls/user67240_1_1080p/index.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://e7.pngegg.com/pngimages/716/465/png-clipart-tik-tok-logo-tech-companies-thumbnail.png", Тик Ток
+https://rpn3.bozztv.com/dvrfl07/ushba61/index.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://w7.pngwing.com/pngs/493/479/png-transparent-mr-bean-illustration-youtube-coloring-book-character-cartoon-mr-bean-television-child-heroes-thumbnail.png",Мистер Бин
+https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://images.plex.tv/photo?size=large-1280&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2F6%2F009125463f%2F63a4b2e51e6be159fc4481935bff7d71.png",Шоу Бенни Хилла
+https://rpn3.bozztv.com/dvrfl07/ushba62/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://static.rustore.ru/imgproxy/0x093isnPXwhGmSXB4BuR5HP31C7WJR4avnFohEBjLw/preset:vk_og_img/plain/https://static.rustore.ru/apk/2063590767/content/ICON/c2824216-3072-4131-8611-d1202a120d50.png@webp",АНЕКДОТЫ
+https://rpn3.bozztv.com/dvrfl07/07/ushba81/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://30a.media/wp-content/uploads/2023/08/pzaz-30atv-2-230x366-ridiculous.jpg",30A Ridiculous TV
+https://30a-tv.com/feeds/720p/63.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://i.ibb.co/hMzzf2r/Screenshot-1.png", AMAZING SHOW
+http://49.0.64.96:8007/AMAZING
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/American_Ninja_Warrior_Logo.jpg", American Ninja Warrior
+https://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://i.imgur.com/UDeCRW1.png", Wipeout Xtra
+https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
+
+#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://www.poda.cz/wp-content/uploads/2023/02/mnau-tv.png",MNAU TV
+https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
+
+
+
 
 #EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ HD
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=37r0i4iGPQZJD4e8EdIalg&e=2091270828&scheme=https
@@ -1824,6 +1943,233 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
 #EXTGRP:🇷🇺 ФЕДЕРАЛЬНЫЕ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
+
+
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://freepngimg.com/thumb/kids/161179-vector-kids-png-file-hd.png",KIDS 4K
+http://45.146.165.179:8080/hls.php?c=n1366f6c
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://www.tvluch.ru/upload/iblock/a6c/multik.png",Мультик 4K
+http://45.146.165.179:8080/hls.php?c=6d038bad
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://static.tildacdn.com/tild3837-3332-4039-b837-346437613061/multilandia-logo-202.png",Мультляндия
+http://45.146.165.179:8080/hls.php?c=1deb7ec7
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://www.tricolor.ru/upload/iblock/31e/7h3628cuwp9m9dlxjn3r7a40txk5s2p4/402%D1%85402lz.png", Летающие звери
+https://stream-msk-16.ottgoods.ru/dtv/id928_MSKSG-PVR-1--Kinozal_7/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="👶Детские", СуперГерои
+http://109.94.1.3:8080/132/index.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://i.pinimg.com/474x/c3/8f/eb/c38febace26a93375da547d244c484ad.jpg" tvg-id="no_epg_mult", Мульт Зал
+https://stream-msk-01.ott.tricolor.tv/dtv/id928_MSKSG-PVR-1--Kinozal_7/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://tmsearch.onlinepatent.ru/images/22e/22e3696f-171a-44ac-8a1d-f77fb6de8565.jpg", ПРОСТОКВАШИНО
+https://stream-msk-19.ott.tricolor.tv/dtv/id996_MSKSG-PVR-1--Kinopokaz_3/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://igora.ru/netcat_files/310/2282/1636194858_20_papik_pro_p_smeshariki_logotip_foto_20.png", СМЕШАРИКИ
+https://stream-msk-16.ott.tricolor.tv/dtv/id976_MSKSG-PVR-1--Kinozal_11/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://federal.tv/i/sovmult.png" tvg-id="no_epg_mult", Советские Мультяшки
+https://stream-msk-10.ott.tricolor.tv/dtv/id905_MSKSG-PVR-1--Kinozal_10/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="👶Детские",О!
+http://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=O.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 tvg-id="no_epg_mult" group-title="👶Детские" tvg-logo="https://pic.rutubelist.ru/video/2025-12-19/56/cf/56cf3398388a803e6595c3c5dceb4fd8.jpg?width=500", Ключайка
+https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=8hKIWF5Ng40B0-kW7qvWBA&e=2070122249&scheme=https
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-detskoe.png", Смотрим 100% Детское
+https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
+
+#EXTINF:-1 group-title="👶Детские", Baby Time
+http://109.248.236.51/baby_time/video.m3u8
+
+#EXTINF:-1 group-title="👶Детские", BABY TIME
+http://tinyurl.com/TvZaTak007/baby_time/video.m3u8
+
+#EXTINF:-1 group-title="👶Детские", BABY TIME
+http://178.134.1.158:8081/babytime/index.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://ru-images.kinorium.com/movie/1080/578724.jpg?1767630802",Маша и Медведь
+https://rpn3.bozztv.com/dvrfl07/ushba79/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://s09.stc.yc.kpcdn.net/share/i/12/9635157/de-1200x900.jpg",Маша и Медведь (Eng)
+https://rpn3.bozztv.com/dvrfl07/ushba78/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_8J5ZvI-78VtGTqEdbiq4HtZHo79B5kOfW4DeE2QwDQ&s=10", Советские Мультфильмы
+https://rpn3.bozztv.com/dvrfl07/ushba80/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://epg.iptvx.one/picons/skazki-zayki.png",Сказки Зайки
+
+#EXTINF:-1 tvg-id="no_epg_mult" group-title="👶Детские" tvg-logo="https://niknik.tv/images/logo.png", NikNik-TV
+https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
+
+#EXTINF:-1 group-title="👶Детские", КИНОМУЛЬТ
+http://cdntv.online/high/kf28bzwndi/2188.m3u8
+
+#EXTINF:-1 group-title="👶Детские", МУЛЬТ и МУЗЫКА
+http://77.106.252.178:4022/udp/233.33.210.171:5050
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://psv4.userapi.com/s/v1/d/ni1BD2ijvTRmtAamNLRqy-YRmFoTjl9e9_t7WGcLmCmH8lXbCeoqNDALvtLkkFaKGZbQUKVm9K_6iYD0AEUK7Qmz2XQG9AhcJOe5S1rGD-ycFqsmtdeE0g/kidsfm.png" tvg-id="no_epg_music", KIDS FM
+https://188-127-240-35.sslip.io/hls/720p/index.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://iptvx.one/picons/multimania-lv.png", Мультимания
+https://venera.movify.tv/Multimania_16_9/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="👶Детские", Мультиландия
+http://176.118.197.101/Multilandiya/index.m3u8
+
+#EXTINF:-1 group-title="👶Детские",Nick Jr
+https://s1.iptv-24.net/1501/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="👶Детские",Nickelodeon
+https://stream8.cinerama.uz/1500/playlist.m3u8
+
+#EXTINF:-1 group-title="👶Детские",NICKTOONS
+https://stream8.cinerama.uz/1502/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="👶Детские",CARTOONITO
+https://iptv.prosto.tv/id325/video.m3u8?secret=0h67fdob&21yo=0
+
+#EXTINF:-1 group-title="👶Детские",CARTOON NETWORK
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/3227c06e-333b-4b1b-b657-3e3ab99ebd06-width200-quality90.jpeg", Cartoon Classics
+http://88.218.242.237:8001/Cartoon_Classics
+
+#EXTINF:-1group-title="👶Детские",Cartoon Classics (vpn)
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://iptvx.one/picons/ryzhy.png", Рыжий
+https://s06.watcher.uz/133/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjcwMTc3LCJsb2dpbiI6InR2LTI3MDE3NyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNjUwMjgzMDI3fQ.LadLj4b6plIxTGCWntQQqsQGZ3R9EsvwhaXQd1sur2g%3A15
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://can-of-worms.co.uk/7069-large_default/tom-and-jerry-wooden-coaster.jpg" tvg-id="no_epg_mult" , Tom & Jerry TV
+https://rpn3.bozztv.com/dvrfl07/giatv-208314/playlist.m3u8
+
+#EXTINF:-1 group-title="👶Детские", Капитан Фантастика
+https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="👶Детские",TIJI
+https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="smaylik-tv",Смайл  	
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://epg.iptvx.one/picons/detkinoint-tviksel.png", Детское кино International
+http://195.209.212.23:8081/hls/Detskoe_Kino_int/playlist.m3u8
+
+#EXTINF:-1 group-title="👶Детские", Gulli Girl
+https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="👶Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Карусель
+#EXTVLCOPT:http-user-agent=KizugTV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+#EXTINF:-1 group-title="👶Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl2", Карусель (+2)
+#EXTVLCOPT:http-user-agent=KizugTV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_2/variant.m3u8
+#EXTINF:-1 group-title="👶Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl4", Карусель (+4)
+#EXTVLCOPT:http-user-agent=KizugTV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_4/variant.m3u8
+
+#EXTINF:-1 group-title="👶Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl7", Карусель (+7)
+#EXTVLCOPT:http-user-agent=KizugTV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_7/variant.m3u8
+
+#EXTINF:-1 group-title="👶Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl8", Карусель (+8)
+#EXTVLCOPT:http-user-agent=KizugTV
+http://s14553.cdn.ngenix.net/hls/CH_R01_KARUSEL_SLIN/variant.m3u8?version=2
+
+#EXTINF:-1  group-title="👶Детские" tvg-id="v-gostiax-u-skazki" ,В гостях у сказки 
+https://s06.watcher.uz/135/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MTg1MTUwLCJsb2dpbiI6InR2LTE4NTE1MCIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNzgwNjk3NTc4fQ.bXNxmt2iOlX4qQ8TitFHFzmB2Kxh7DkhMjEQXb-aEgc%3A8
+#EXTINF:-1  group-title="👶Детские"  tvg-id="tiji" ,Tiji
+https://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8?token=test
+#EXTINF:-1  group-title="👶Детские"  tvg-id="jimjam" ,JimJam
+
+#EXTINF:-1 group-title="👶Детские", Nick Jr
+http://91.205.196.7:8000/play/a01q
+#EXTINF:-1 group-title="👶Детские", Nickelodeon
+https://stream2.cinerama.uz/1032/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1  group-title="👶Детские" tvg-id="da-vinci" ,Da Vinci
+https://s7.iptv-24.net/1231/index.m3u8
+
+#EXTINF:-1 group-title="👶Детские", СТС Kids HD
+http://45.146.165.179:8080/hls.php?c=px02102
+
+#EXTINF:-1 group-title="👶Детские", Тооку
+http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+
+#EXTINF:-1 group-title="👶Детские", Солнце
+http://stream-msk-08.ott.tricolor.tv/dtv/id253_MSKSG-PVR-1--Disney/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="👶Детские",Мама
+http://stream-msk-11.ott.tricolor.tv/dtv/id519_MSKSG-PVR-1--Mama/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="👶Детские", 2x2
+https://stream-msk-20.ott.tricolor.tv/dtv/id975_MSKSG-PVR-1--2x2/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1  group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://grizly.club/uploads/posts/2023-01/1674668760_grizly-club-p-mamontenok-klipart-7.png", Мамонтёнок
+https://venera.movify.tv/MamontRu/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1  group-title="👶Детские" tvg-logo="https://www.cableman.ru/sites/default/files/pingvin_lolo_obychnyy_0_0.png", Пингвин
+https://venera.movify.tv/PingvinRu/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="👶Детские", Мульт HD
+https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="👶Детские", Лёва
+https://tinyurl.com/teh55yef/15098/index.m3u8
+
+#EXTINF:-1 group-title="👶Детские", Уникум
+https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="👶Детские", Детский мир
+http://66.90.110.10:8080/hLLE1IbR3f/index.m3u8?token=CNVkbIWpdNQAUXGC
+
+#EXTINF:-1 group-title="👶Детские", Ani
+http://185.46.16.239:8000/Ani
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://i.amediateka.tech/trim/640x320/_stor_/cms/content-contentasset/2/15/c57ef3526c50f0e14285183664949215-298383-6b6e217aaa074b9db1f0987e2f0b5d1d.png", Бригада Багз Банни
+https://rpn3.bozztv.com/dvrfl07/ushba-t6/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://i.postimg.cc/BvqS8HVV/1.png", Чип и Дейл
+http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://i.postimg.cc/RCgvJhdQ/image.png", СоюзМультфильм
+http://194.26.229.213/souzmultfilm/index.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/960px-Big_buck_bunny_poster_big.jpg",BIGS BUGS BUNNY
+https://video1.getstreamhosting.com:1936/8006/8006/playlist.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwasG09brFBqG1iPgM4K_0sZozlENZI67eQ&s", Mr.Bean Cartoon
+https://bl.rutube.ru/livestream/0e9e44725d5d5ab7ee92c10b40215419/index.m3u8?s=Mc7fgOzI6ZPVFjFNmO4mtw&e=2065265033&scheme=https
+
+#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/92/Ketnet_Jr._Logo.png", Ketnet Junior
+https://virtch.vrtcdn.be/v1/channel/KETNET_JUNIOR_PROD_HLS/ketnet_junior_prod_hls-hls.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="http://de1.plist.link/plepg/img/channels/425.png?69c29495ba3b1",Чижик
+http://de1.plist.link:3355/FGfpnUmovVu5425/index.m3u8?token=5IbUTue09FDrDb-w2uQumgxCIblVbXTzlGUQG08PUR4KECO7MFQ8c1N6qA7AB-5d.tg6457680141
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png", Mr. Bean (vpn)
+https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="http://img.prosto.tv/storage/channel/logo/ch00317.png" tvg-id="no_epg_mult",МультStream (vpn)
+http://iptv.prosto.tv:7000/ch320/video.m3u8?secret=4hhbmi16
+
+#EXTINF:-1 group-title="👶Детские",DUCK TV
+https://s1.iptv-24.net/1271/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="👶Детские" tvg-logo="https://i.pinimg.com/1200x/2d/46/75/2d4675dede1bc9125dc36ec8528e5103.jpg" tvg-id="no_epg_mult",Tom And Jerry (vpn)
+https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
+
+
+
+
+
+
+
+
 
 
 
