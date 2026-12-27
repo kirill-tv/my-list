@@ -1068,145 +1068,142 @@ https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/mono.ts.m3u8?filter.tracks=v2v1v3v4
 
 
 
-
-
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-138" tvg-logo="http://ru1.plist.link/plepg/img/channels/138.png?6a84511689405" tvg-name="KHL Prime HD" tvg-rec="3" timeshift="3", KHL Prime HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-138" tvg-logo="http://ru1.plist.link/plepg/img/channels/138.png?6a84511689405" tvg-name="KHL Prime HD" tvg-rec="3" timeshift="3", KHL Prime HD
 http://ru1.plist.link:3355/RNaoWLSkV5b6138/index.m3u8?token=ktSlluyLH7abBHsNCf4k10r1H6W1oOA4wozW3K7Vq_IvPm_cc__BwUArILoG_ZYe.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-logo="http://ru1.plist.link/plepg/img/channels/34.png?6a84511689405" tvg-name="Кхл HD" tvg-rec="2" timeshift="2",KHL HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-logo="http://ru1.plist.link/plepg/img/channels/34.png?6a84511689405" tvg-name="Кхл HD" tvg-rec="2" timeshift="2",KHL HD
 http://ru1.plist.link:3355/RNaoWLSkV5b0034/index.m3u8?token=ktSlluyLH7abBHsNCf4k1_9GswedXhRs4Zy19pzWvdMQosyTXxm5f3511zKoOoaF.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-37" tvg-logo="http://ru1.plist.link/plepg/img/channels/37.png?6a84511689405" tvg-name="БОКС ТВ HD" tvg-rec="0" timeshift="0", БОКС ТВ HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-37" tvg-logo="http://ru1.plist.link/plepg/img/channels/37.png?6a84511689405" tvg-name="БОКС ТВ HD" tvg-rec="0" timeshift="0", БОКС ТВ HD
 http://ru1.plist.link:3355/RNaoWLSkV5b1037/index.m3u8?token=ktSlluyLH7abBHsNCf4k11RxRRLnoLiTklutmdchWxNXCVazMm6jTWULgAYIOahQ.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-39" tvg-logo="http://ru1.plist.link/plepg/img/channels/39.png?6a84511689405" tvg-name="Eurosport 1 HD" tvg-rec="3" timeshift="3", Eurosport 1 HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-39" tvg-logo="http://ru1.plist.link/plepg/img/channels/39.png?6a84511689405" tvg-name="Eurosport 1 HD" tvg-rec="3" timeshift="3", Eurosport 1 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b9039/index.m3u8?token=ktSlluyLH7abBHsNCf4k13Fct6y0OdzVbLKKPerF4SHKNSyHSgpUWx8uUNv8SmYy.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-71" tvg-logo="http://ru1.plist.link/plepg/img/channels/71.png?6a84511689405" tvg-name="Eurosport 2 HD" tvg-rec="3" timeshift="3", Eurosport 2 HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-71" tvg-logo="http://ru1.plist.link/plepg/img/channels/71.png?6a84511689405" tvg-name="Eurosport 2 HD" tvg-rec="3" timeshift="3", Eurosport 2 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b6071/index.m3u8?token=ktSlluyLH7abBHsNCf4k12hmfo778-3gMfQe8h50Hh52jd9xzGTRtSUDYeoxysHf.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-48" tvg-logo="http://ru1.plist.link/plepg/img/channels/48.png?6a84511689405" tvg-name="Точка отрыва" tvg-rec="2" timeshift="2", Точка отрыва
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-48" tvg-logo="http://ru1.plist.link/plepg/img/channels/48.png?6a84511689405" tvg-name="Точка отрыва" tvg-rec="2" timeshift="2", Точка отрыва
 http://ru1.plist.link:3355/RNaoWLSkV5b3048/index.m3u8?token=ktSlluyLH7abBHsNCf4k1zACgcSVRvDoaHo8RKZkqQL8SF--mxRloHz1mEA33ypU.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-57" tvg-logo="http://ru1.plist.link/plepg/img/channels/57.png?6a84511689405" tvg-name="Матч! HD" tvg-rec="3" timeshift="3", Матч! hd
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-57" tvg-logo="http://ru1.plist.link/plepg/img/channels/57.png?6a84511689405" tvg-name="Матч! HD" tvg-rec="3" timeshift="3", Матч! hd
 http://ru1.plist.link:3355/RNaoWLSkV5b7057/index.m3u8?token=ktSlluyLH7abBHsNCf4k11b-htg2DVgJeHgM8URkKCD7p4maHEG6xpBtPdY2sMYi.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-609" tvg-logo="http://ru1.plist.link/plepg/img/channels/609.png?6a84511689405" tvg-name="Матч! HD (Дубль)" tvg-rec="0" timeshift="0", Матч! HD (Дубль)
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-609" tvg-logo="http://ru1.plist.link/plepg/img/channels/609.png?6a84511689405" tvg-name="Матч! HD (Дубль)" tvg-rec="0" timeshift="0", Матч! HD (Дубль)
 http://ru1.plist.link:3355/RNaoWLSkV5b0609/index.m3u8?token=ktSlluyLH7abBHsNCf4k1zaE6O9U3LG9VfJ_X4d8fcp6qgov_WJa44eot8RJ0wB0.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-135" tvg-logo="http://ru1.plist.link/plepg/img/channels/135.png?6a84511689405" tvg-name="Матч! Премьер HD" tvg-rec="2" timeshift="2", Матч! Премьер HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-135" tvg-logo="http://ru1.plist.link/plepg/img/channels/135.png?6a84511689405" tvg-name="Матч! Премьер HD" tvg-rec="2" timeshift="2", Матч! Премьер HD
 http://ru1.plist.link:3355/RNaoWLSkV5b9135/index.m3u8?token=ktSlluyLH7abBHsNCf4k14Hir7aQkJfbB8eDp-foFBZLTO2tmerMMpLQaYEwAN6J.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-698" tvg-logo="http://ru1.plist.link/plepg/img/channels/698.png?6a84511689405" tvg-name="Матч! Премьер HD (Дубль)" tvg-rec="0" timeshift="0", Матч! Премьер HD (Дубль)
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-698" tvg-logo="http://ru1.plist.link/plepg/img/channels/698.png?6a84511689405" tvg-name="Матч! Премьер HD (Дубль)" tvg-rec="0" timeshift="0", Матч! Премьер HD (Дубль)
 http://ru1.plist.link:3355/RNaoWLSkV5b8698/index.m3u8?token=ktSlluyLH7abBHsNCf4k19g5RqCobrVLyCQ5UpLwFUS5DpFV9i63Uj5IXtdfP_MH.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-56" tvg-logo="http://ru1.plist.link/plepg/img/channels/56.png?6a84511689405" tvg-name="Матч! Игра HD" tvg-rec="3" timeshift="3", Матч! Игра HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-56" tvg-logo="http://ru1.plist.link/plepg/img/channels/56.png?6a84511689405" tvg-name="Матч! Игра HD" tvg-rec="3" timeshift="3", Матч! Игра HD
 http://ru1.plist.link:3355/RNaoWLSkV5b5056/index.m3u8?token=ktSlluyLH7abBHsNCf4k14pUfk8i__viyxP6yVUpAUzfWn9QSvcPx976kFsFtMHs.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-55" tvg-logo="http://ru1.plist.link/plepg/img/channels/55.png?6a84511689405" tvg-name="Матч! Арена HD" tvg-rec="3" timeshift="3", Матч! Арена HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-55" tvg-logo="http://ru1.plist.link/plepg/img/channels/55.png?6a84511689405" tvg-name="Матч! Арена HD" tvg-rec="3" timeshift="3", Матч! Арена HD
 http://ru1.plist.link:3355/RNaoWLSkV5b9055/index.m3u8?token=ktSlluyLH7abBHsNCf4k1wckViOU2KhWa5eZQ1Fs3hlsEVy-Bjdo-XntUTV52bDq.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-2121" tvg-logo="http://ru1.plist.link/plepg/img/channels/2121.png?6a84511689405" tvg-name="Setanta Sports 1 HD" tvg-rec="3" timeshift="3", Setanta Sports 1 HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-2121" tvg-logo="http://ru1.plist.link/plepg/img/channels/2121.png?6a84511689405" tvg-name="Setanta Sports 1 HD" tvg-rec="3" timeshift="3", Setanta Sports 1 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b12121/index.m3u8?token=ktSlluyLH7abBHsNCf4k16IXCJCZEYE8WtHb9ZgP7M93SigBZ9sHTwG2VYKXVW6J.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-471" tvg-logo="http://ru1.plist.link/plepg/img/channels/471.png?6a84511689405" tvg-name="Матч! Страна HD" tvg-rec="3" timeshift="3", Матч! Страна HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-471" tvg-logo="http://ru1.plist.link/plepg/img/channels/471.png?6a84511689405" tvg-name="Матч! Страна HD" tvg-rec="3" timeshift="3", Матч! Страна HD
 http://ru1.plist.link:3355/RNaoWLSkV5b0471/index.m3u8?token=ktSlluyLH7abBHsNCf4k1yicHDQl_YAjrLkM7cQX9w4CLF8KHjjXkBg83SF8h4ae.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-36" tvg-logo="http://ru1.plist.link/plepg/img/channels/36.png?6a84511689405" tvg-name="Матч! Боец HD" tvg-rec="3" timeshift="3", Матч! Боец HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-36" tvg-logo="http://ru1.plist.link/plepg/img/channels/36.png?6a84511689405" tvg-name="Матч! Боец HD" tvg-rec="3" timeshift="3", Матч! Боец HD
 http://ru1.plist.link:3355/RNaoWLSkV5b6036/index.m3u8?token=ktSlluyLH7abBHsNCf4k1_h-4nDquinpDueLvG1LglPH9wqfI0rrTk2lX7eMHy8J.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-567" tvg-logo="http://ru1.plist.link/plepg/img/channels/567.png?6a84511689405" tvg-name="Мир Баскетбола" tvg-rec="3" timeshift="3", Мир Баскетбола
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-567" tvg-logo="http://ru1.plist.link/plepg/img/channels/567.png?6a84511689405" tvg-name="Мир Баскетбола" tvg-rec="3" timeshift="3", Мир Баскетбола
 http://ru1.plist.link:3355/RNaoWLSkV5b2567/index.m3u8?token=ktSlluyLH7abBHsNCf4k19gveXyVOP2OMn-tIQ7SXdupgseeHvdYUyLFFE1xgb6G.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-61" tvg-logo="http://ru1.plist.link/plepg/img/channels/61.png?6a84511689405" tvg-name="Матч! Футбол 1 HD" tvg-rec="2" timeshift="2", Матч! Футбол 1 HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-61" tvg-logo="http://ru1.plist.link/plepg/img/channels/61.png?6a84511689405" tvg-name="Матч! Футбол 1 HD" tvg-rec="2" timeshift="2", Матч! Футбол 1 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b0061/index.m3u8?token=ktSlluyLH7abBHsNCf4k1wwx34cKsOXsrsJTzh6_feL-jkddK1K1J9_KFTGTbqD6.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-62" tvg-logo="http://ru1.plist.link/plepg/img/channels/62.png?6a84511689405" tvg-name="Матч! Футбол 2 HD" tvg-rec="2" timeshift="2", Матч! Футбол 2 HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-62" tvg-logo="http://ru1.plist.link/plepg/img/channels/62.png?6a84511689405" tvg-name="Матч! Футбол 2 HD" tvg-rec="2" timeshift="2", Матч! Футбол 2 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b7062/index.m3u8?token=ktSlluyLH7abBHsNCf4k15JQaR68JpWhpAIbLyJcTGQ8x_eXWSXxVZvvpMhs4-FS.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-63" tvg-logo="http://ru1.plist.link/plepg/img/channels/63.png?6a84511689405" tvg-name="Матч! Футбол 3 HD" tvg-rec="2" timeshift="2", Матч! Футбол 3 HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-63" tvg-logo="http://ru1.plist.link/plepg/img/channels/63.png?6a84511689405" tvg-name="Матч! Футбол 3 HD" tvg-rec="2" timeshift="2", Матч! Футбол 3 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b1063/index.m3u8?token=ktSlluyLH7abBHsNCf4k1-omsBiE-Y7VGeB7HuLdaujvc0iI9RMGqaXhd3jrfYnN.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-1702" tvg-logo="http://ru1.plist.link/plepg/img/channels/1702.png?6a84511689405" tvg-name="Футбол HD" tvg-rec="0" timeshift="0", Футбол HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-1702" tvg-logo="http://ru1.plist.link/plepg/img/channels/1702.png?6a84511689405" tvg-name="Футбол HD" tvg-rec="0" timeshift="0", Футбол HD
 http://ru1.plist.link:3355/RNaoWLSkV5b71702/index.m3u8?token=ktSlluyLH7abBHsNCf4k18QgOUaGIYEw7dzl9xuy9aoCEYAlyASNFv0KKzwWQHl5.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-1993" tvg-logo="http://ru1.plist.link/plepg/img/channels/1993.png?6a84511689405" tvg-name="Setanta Sports 1 HD Baltic" tvg-rec="0" timeshift="0", Setanta Sports 1 HD Baltic
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-1993" tvg-logo="http://ru1.plist.link/plepg/img/channels/1993.png?6a84511689405" tvg-name="Setanta Sports 1 HD Baltic" tvg-rec="0" timeshift="0", Setanta Sports 1 HD Baltic
 http://ru1.plist.link:3355/RNaoWLSkV5b31993/index.m3u8?token=ktSlluyLH7abBHsNCf4k15lUakAR2qk86wQWkDO70ZhDb563OFcj_OTsSn0QHqT4.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-477" tvg-logo="http://ru1.plist.link/plepg/img/channels/477.png?6a84511689405" tvg-name="Setanta Sports 2 HD Baltic" tvg-rec="0" timeshift="0", Setanta Sports 2 HD Baltic
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-477" tvg-logo="http://ru1.plist.link/plepg/img/channels/477.png?6a84511689405" tvg-name="Setanta Sports 2 HD Baltic" tvg-rec="0" timeshift="0", Setanta Sports 2 HD Baltic
 http://ru1.plist.link:3355/RNaoWLSkV5b3477/index.m3u8?token=ktSlluyLH7abBHsNCf4k13b25e6pjAzXbwUohRMsI8UeDZ-dwHJv3Ti6LPZkWxpw.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-475" tvg-logo="http://ru1.plist.link/plepg/img/channels/475.png?6a84511689405" tvg-name="Viju+ Sport HD" tvg-rec="3" timeshift="3", Viju+ Sport HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-475" tvg-logo="http://ru1.plist.link/plepg/img/channels/475.png?6a84511689405" tvg-name="Viju+ Sport HD" tvg-rec="3" timeshift="3", Viju+ Sport HD
 http://ru1.plist.link:3355/RNaoWLSkV5b9475/index.m3u8?token=ktSlluyLH7abBHsNCf4k1wVoH7BablWViMOA0keeGxhIsNqxwNK0LwSClrplIHjh.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-662" tvg-logo="http://ru1.plist.link/plepg/img/channels/662.png?6a84511689405" tvg-name="Старт HD" tvg-rec="3" timeshift="3", Старт HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-662" tvg-logo="http://ru1.plist.link/plepg/img/channels/662.png?6a84511689405" tvg-name="Старт HD" tvg-rec="3" timeshift="3", Старт HD
 http://ru1.plist.link:3355/RNaoWLSkV5b9662/index.m3u8?token=ktSlluyLH7abBHsNCf4k12GsEHBmtWbY06z90xW1B2D6p1RkBarK3ck7Re-cdIYU.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-2502" tvg-logo="http://ru1.plist.link/plepg/img/channels/2502.png?6a84511689405" tvg-name="Старт Триумф HD" tvg-rec="3" timeshift="3", Старт Триумф HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-2502" tvg-logo="http://ru1.plist.link/plepg/img/channels/2502.png?6a84511689405" tvg-name="Старт Триумф HD" tvg-rec="3" timeshift="3", Старт Триумф HD
 http://ru1.plist.link:3355/RNaoWLSkV5b72502/index.m3u8?token=ktSlluyLH7abBHsNCf4k1-zo-CPy_T9OaccqCqcTROBqJueBhRv_fexoOYsewTAS.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-526" tvg-logo="http://ru1.plist.link/plepg/img/channels/526.png?6a84511689405" tvg-name="MMA-TV" tvg-rec="3" timeshift="3", MMA-TV
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-526" tvg-logo="http://ru1.plist.link/plepg/img/channels/526.png?6a84511689405" tvg-name="MMA-TV" tvg-rec="3" timeshift="3", MMA-TV
 http://ru1.plist.link:3355/RNaoWLSkV5b7526/index.m3u8?token=ktSlluyLH7abBHsNCf4k13zv68iiZpOHmc4s0CwWaTqiL83_mbt6AosV67b00fHP.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20068" tvg-logo="http://ru1.plist.link/plepg/img/channels/20068.png?6a84511689405" tvg-name="Удар HD" tvg-rec="0" timeshift="0", Удар HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20068" tvg-logo="http://ru1.plist.link/plepg/img/channels/20068.png?6a84511689405" tvg-name="Удар HD" tvg-rec="0" timeshift="0", Удар HD
 http://ru1.plist.link:3355/RNaoWLSkV5b820068/index.m3u8?token=ktSlluyLH7abBHsNCf4k18GStlFKbEmaSY3CoFdGmOIKcngdmnZO5KUbP795Spuh.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20069" tvg-logo="http://ru1.plist.link/plepg/img/channels/20069.png?6a84511689405" tvg-name="Okko Прайм Спорт" tvg-rec="2" timeshift="2", Okko Прайм Спорт
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20069" tvg-logo="http://ru1.plist.link/plepg/img/channels/20069.png?6a84511689405" tvg-name="Okko Прайм Спорт" tvg-rec="2" timeshift="2", Okko Прайм Спорт
 http://ru1.plist.link:3355/RNaoWLSkV5b220069/index.m3u8?token=ktSlluyLH7abBHsNCf4k10hvxfawIUDWI6sIppCq7aF81fDmvEHLsHtdV7r_wVl7.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20053" tvg-logo="http://ru1.plist.link/plepg/img/channels/20053.png?6a84511689405" tvg-name="Okko Спорт" tvg-rec="3" timeshift="3", Okko Спорт
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20053" tvg-logo="http://ru1.plist.link/plepg/img/channels/20053.png?6a84511689405" tvg-name="Okko Спорт" tvg-rec="3" timeshift="3", Okko Спорт
 http://ru1.plist.link:3355/RNaoWLSkV5b420053/index.m3u8?token=ktSlluyLH7abBHsNCf4k1zV-4ANrPW2nKjz-MVvTYd_Y1R7mcS5FUwuYmQ_TU-zv.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20054" tvg-logo="http://ru1.plist.link/plepg/img/channels/20054.png?6a84511689405" tvg-name="Okko Футбол" tvg-rec="3" timeshift="3", Okko Футбол
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20054" tvg-logo="http://ru1.plist.link/plepg/img/channels/20054.png?6a84511689405" tvg-name="Okko Футбол" tvg-rec="3" timeshift="3", Okko Футбол
 http://ru1.plist.link:3355/RNaoWLSkV5b120054/index.m3u8?token=ktSlluyLH7abBHsNCf4k1530l-fUrcq4xgqAxGImWs3s9tA0PiG4lgefE1SV3Kxe.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3001" tvg-logo="http://ru1.plist.link/plepg/img/channels/3001.png?6a84511689405" tvg-name="OKKO Спорт 1" tvg-rec="0" timeshift="0", OKKO Спорт 1
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3001" tvg-logo="http://ru1.plist.link/plepg/img/channels/3001.png?6a84511689405" tvg-name="OKKO Спорт 1" tvg-rec="0" timeshift="0", OKKO Спорт 1
 http://ru1.plist.link:3355/RNaoWLSkV5b63001/index.m3u8?token=ktSlluyLH7abBHsNCf4k17BGcn45MQwwMVs1YNyKoWU17_FEeH40z1oBAebxddhU.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3002" tvg-logo="http://ru1.plist.link/plepg/img/channels/3002.png?6a84511689405" tvg-name="OKKO Спорт 2" tvg-rec="0" timeshift="0", OKKO Спорт 2
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3002" tvg-logo="http://ru1.plist.link/plepg/img/channels/3002.png?6a84511689405" tvg-name="OKKO Спорт 2" tvg-rec="0" timeshift="0", OKKO Спорт 2
 http://ru1.plist.link:3355/RNaoWLSkV5b83002/index.m3u8?token=ktSlluyLH7abBHsNCf4k14-Kzk-NP-DEqlj2CWRPP_UY6vATWq_Smb_EKD3e7gEv.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3004" tvg-logo="http://ru1.plist.link/plepg/img/channels/3004.png?6a84511689405" tvg-name="OKKO Спорт 4" tvg-rec="0" timeshift="0", OKKO Спорт 3
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3004" tvg-logo="http://ru1.plist.link/plepg/img/channels/3004.png?6a84511689405" tvg-name="OKKO Спорт 4" tvg-rec="0" timeshift="0", OKKO Спорт 3
 http://ru1.plist.link:3355/RNaoWLSkV5b53004/index.m3u8?token=ktSlluyLH7abBHsNCf4k18ovTAxEc_n4Fg6pXTp5o2IEl5mi6eLGGMpg-xKSoIJ-.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20064" tvg-logo="http://ru1.plist.link/plepg/img/channels/20064.png?6a84511689405" tvg-name="Мяч HD" tvg-rec="0" timeshift="0", Мяч HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20064" tvg-logo="http://ru1.plist.link/plepg/img/channels/20064.png?6a84511689405" tvg-name="Мяч HD" tvg-rec="0" timeshift="0", Мяч HD
 http://ru1.plist.link:3355/RNaoWLSkV5b320064/index.m3u8?token=ktSlluyLH7abBHsNCf4k19id7GYuUxhKS72eyRM79UarD1sWPjG0Olg-UwQz3G7P.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20063" tvg-logo="http://ru1.plist.link/plepg/img/channels/20063.png?6a84511689405" tvg-name="Хоккей HD" tvg-rec="3" timeshift="3", Хоккей HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20063" tvg-logo="http://ru1.plist.link/plepg/img/channels/20063.png?6a84511689405" tvg-name="Хоккей HD" tvg-rec="3" timeshift="3", Хоккей HD
 http://ru1.plist.link:3355/RNaoWLSkV5b020063/index.m3u8?token=ktSlluyLH7abBHsNCf4k10bhKoSEm6gMyydHHQjYlUNz5DXjHxYqqLoI1DMd23qk.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20065" tvg-logo="http://ru1.plist.link/plepg/img/channels/20065.png?6a84511689405" tvg-name="Волейбол HD" tvg-rec="0" timeshift="0", Волейбол HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20065" tvg-logo="http://ru1.plist.link/plepg/img/channels/20065.png?6a84511689405" tvg-name="Волейбол HD" tvg-rec="0" timeshift="0", Волейбол HD
 http://ru1.plist.link:3355/RNaoWLSkV5b620065/index.m3u8?token=ktSlluyLH7abBHsNCf4k19P8Tdbxe_1nQ9NrDEu_qq60wVfSB13oXKzUAi9A0Zt2.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20066" tvg-logo="http://ru1.plist.link/plepg/img/channels/20066.png?6a84511689405" tvg-name="Спорт HD" tvg-rec="0" timeshift="0", Спорт HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20066" tvg-logo="http://ru1.plist.link/plepg/img/channels/20066.png?6a84511689405" tvg-name="Спорт HD" tvg-rec="0" timeshift="0", Спорт HD
 http://ru1.plist.link:3355/RNaoWLSkV5b920066/index.m3u8?token=ktSlluyLH7abBHsNCf4k1xH-qGpTzWBd3S5gZyJ5TgU774TwT4lHtQSQZhQBVbZe.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-474" tvg-logo="http://ru1.plist.link/plepg/img/channels/474.png?6a84511689405" tvg-name="KZ | Qazsport HD" tvg-rec="0" timeshift="0", KZ | Qazsport HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-474" tvg-logo="http://ru1.plist.link/plepg/img/channels/474.png?6a84511689405" tvg-name="KZ | Qazsport HD" tvg-rec="0" timeshift="0", KZ | Qazsport HD
 http://ru1.plist.link:3355/RNaoWLSkV5b0474/index.m3u8?token=ktSlluyLH7abBHsNCf4k15Zd2lIgmc2p1XsaSdo3CQZnOBidjewWXUyZVjJ5Z-VG.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20071" tvg-logo="http://ru1.plist.link/plepg/img/channels/20071.png?6a84511689405" tvg-name="KZ | Setanta Sports HD" tvg-rec="3" timeshift="3", KZ | Setanta Sports HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20071" tvg-logo="http://ru1.plist.link/plepg/img/channels/20071.png?6a84511689405" tvg-name="KZ | Setanta Sports HD" tvg-rec="3" timeshift="3", KZ | Setanta Sports HD
 http://ru1.plist.link:3355/RNaoWLSkV5b020071/index.m3u8?token=ktSlluyLH7abBHsNCf4k15fUksgfhtvPijAIvKQ3wlZxLr_Dg-f11ZsV4FQ33iWw.zmeich
-#EXTINF:-1 группа-title="*⚽️ Спорт" tvg-id="chnl-20072" tvg-logo="http://ru1.plist.link/plepg/img/channels/20072.png?6a84511689405 " tvg-name="KZ | Setanta Sports 1 HD" tvg-rec="3" timeshift="3", KZ | Setanta Sports 1 HD
+#EXTINF:-1 группа-title="⚽️ Спорт" tvg-id="chnl-20072" tvg-logo="http://ru1.plist.link/plepg/img/channels/20072.png?6a84511689405 " tvg-name="KZ | Setanta Sports 1 HD" tvg-rec="3" timeshift="3", KZ | Setanta Sports 1 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b220072/index.m3u8?token=ktSlluyLH7abBHsNCf4k18fx5YjcbGrynDFVbIAnxNdcm3iHkZb07e1Wg5yal8r8.zmeich
-#EXTINF:-1 группа-title="*⚽️ Спорт" tvg-id="chnl-20073" tvg-logo="http://ru1.plist.link/plepg/img/channels/20073.png?6a84511689405 " tvg-name="KZ | Setanta Sports 2 HD" tvg-rec="3" timeshift="3", KZ | Setanta Sports 2 HD
+#EXTINF:-1 группа-title="⚽️ Спорт" tvg-id="chnl-20073" tvg-logo="http://ru1.plist.link/plepg/img/channels/20073.png?6a84511689405 " tvg-name="KZ | Setanta Sports 2 HD" tvg-rec="3" timeshift="3", KZ | Setanta Sports 2 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b920073/index.m3u8?token=ktSlluyLH7abBHsNCf4k1-RVJmC8aSJWGYetqhj1krlgkyjIUg0OAi7uinnFApz9.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20074" tvg-logo="http://ru1.plist.link/plepg/img/channels/20074.png?6a84511689405" tvg-name="Sport+ HD KZ" tvg-rec="3" timeshift="3", Sport+ HD KZ
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20074" tvg-logo="http://ru1.plist.link/plepg/img/channels/20074.png?6a84511689405" tvg-name="Sport+ HD KZ" tvg-rec="3" timeshift="3", Sport+ HD KZ
 http://ru1.plist.link:3355/RNaoWLSkV5b420074/index.m3u8?token=ktSlluyLH7abBHsNCf4k12jF_Yc2IZbu5lsl4PnyTGW5DPPTqUY6Ngr7FywR0q7Q.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20075" tvg-logo="http://ru1.plist.link/plepg/img/channels/20075.png?6a84511689405" tvg-name="KZ | Q Sport League HD" tvg-rec="3" timeshift="3", KZ | Q Sport League HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20075" tvg-logo="http://ru1.plist.link/plepg/img/channels/20075.png?6a84511689405" tvg-name="KZ | Q Sport League HD" tvg-rec="3" timeshift="3", KZ | Q Sport League HD
 http://ru1.plist.link:3355/RNaoWLSkV5b220075/index.m3u8?token=ktSlluyLH7abBHsNCf4k139WrsJg_LOf3EkShTHnxqlAUwQBubFz4V-gLou1ZSEf.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20076" tvg-logo="http://ru1.plist.link/plepg/img/channels/20076.png?6a84511689405" tvg-name="KZ | Q Sport Arena HD" tvg-rec="3" timeshift="3", KZ | Q Sport Arena HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20076" tvg-logo="http://ru1.plist.link/plepg/img/channels/20076.png?6a84511689405" tvg-name="KZ | Q Sport Arena HD" tvg-rec="3" timeshift="3", KZ | Q Sport Arena HD
 http://ru1.plist.link:3355/RNaoWLSkV5b520076/index.m3u8?token=ktSlluyLH7abBHsNCf4k1yGTZonRrsnvMcsPPKBxVIPBzHok8VMy2u5iwb048Irn.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3203" tvg-logo="http://ru1.plist.link/plepg/img/channels/3203.png?6a84511689405" tvg-name="Триколор Спорт 3" tvg-rec="0" timeshift="0", Триколор Спорт
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3203" tvg-logo="http://ru1.plist.link/plepg/img/channels/3203.png?6a84511689405" tvg-name="Триколор Спорт 3" tvg-rec="0" timeshift="0", Триколор Спорт
 http://ru1.plist.link:3355/RNaoWLSkV5b03203/index.m3u8?token=ktSlluyLH7abBHsNCf4k14bT1ra50eN4haakPA79ahUpyEfSsmsLId7OxttVZ27C.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-2699" tvg-logo="http://ru1.plist.link/plepg/img/channels/2699.png?6a84511689405" tvg-name="Старт Баскет" tvg-rec="0" timeshift="0", Старт Баскет
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-2699" tvg-logo="http://ru1.plist.link/plepg/img/channels/2699.png?6a84511689405" tvg-name="Старт Баскет" tvg-rec="0" timeshift="0", Старт Баскет
 http://ru1.plist.link:3355/RNaoWLSkV5b82699/index.m3u8?token=ktSlluyLH7abBHsNCf4k19k6psId1y_JfIi-gWg7B9j_8OJ-mtuF_vDH3_MlBUPv.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-2782" tvg-logo="http://ru1.plist.link/plepg/img/channels/2782.png?6a84511689405" tvg-name="Fight Club HD" tvg-rec="0" timeshift="0", Fight Club HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-2782" tvg-logo="http://ru1.plist.link/plepg/img/channels/2782.png?6a84511689405" tvg-name="Fight Club HD" tvg-rec="0" timeshift="0", Fight Club HD
 http://ru1.plist.link:3355/RNaoWLSkV5b42782/index.m3u8?token=ktSlluyLH7abBHsNCf4k16jmS_nSpE-f8Z07aMnigLrdr7SRGFk3f1cCF15dUmbP.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="match-arena" tvg-logo="http://ru1.plist.link/plepg/img/channels/3302.png?6a84511689405" tvg-name="Матч ТВ трансляции 02" tvg-rec="0" timeshift="0",МАТЧ! АРЕНА
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="match-arena" tvg-logo="http://ru1.plist.link/plepg/img/channels/3302.png?6a84511689405" tvg-name="Матч ТВ трансляции 02" tvg-rec="0" timeshift="0",МАТЧ! АРЕНА
 http://ru1.plist.link:3355/RNaoWLSkV5b73302/index.m3u8?token=ktSlluyLH7abBHsNCf4k12cx3Q7iPv6m06tleEcVM7xpsqC71IwWKwHJy8vowG2r.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="match-igra" tvg-logo="http://ru1.plist.link/plepg/img/channels/3303.png?6a84511689405" tvg-name="Матч ТВ трансляции 03" tvg-rec="0" timeshift="0",МАТЧ! ИГРА
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="match-igra" tvg-logo="http://ru1.plist.link/plepg/img/channels/3303.png?6a84511689405" tvg-name="Матч ТВ трансляции 03" tvg-rec="0" timeshift="0",МАТЧ! ИГРА
 http://ru1.plist.link:3355/RNaoWLSkV5b93303/index.m3u8?token=ktSlluyLH7abBHsNCf4k1wRiz5toJMrW6trShqIAiy9nhRZkjljewgTDfUve5tOk.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20030" tvg-logo="http://ru1.plist.link/plepg/img/channels/20030.png?6a84511689405" tvg-name="MAX Sport 1 HD" tvg-rec="0" timeshift="0", MAX Sport 1 HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20030" tvg-logo="http://ru1.plist.link/plepg/img/channels/20030.png?6a84511689405" tvg-name="MAX Sport 1 HD" tvg-rec="0" timeshift="0", MAX Sport 1 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b820030/index.m3u8?token=ktSlluyLH7abBHsNCf4k18rOxfKaEnYvQfQevGHa8YVWGMGd6Fv8p6LLR0QAuY-t.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20031" tvg-logo="http://ru1.plist.link/plepg/img/channels/20031.png?6a84511689405" tvg-name="MAX Sport 2 HD" tvg-rec="0" timeshift="0", MAX Sport 2 HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20031" tvg-logo="http://ru1.plist.link/plepg/img/channels/20031.png?6a84511689405" tvg-name="MAX Sport 2 HD" tvg-rec="0" timeshift="0", MAX Sport 2 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b020031/index.m3u8?token=ktSlluyLH7abBHsNCf4k14hb_jfjMYB0Yp4fRNoor6bqscm6CtuYHB4zfJHodLwO.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20077" tvg-logo="http://ru1.plist.link/plepg/img/channels/20077.png?6a84511689405" tvg-name="MAX Sport 3 HD" tvg-rec="0" timeshift="0", MAX Sport 3 HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20077" tvg-logo="http://ru1.plist.link/plepg/img/channels/20077.png?6a84511689405" tvg-name="MAX Sport 3 HD" tvg-rec="0" timeshift="0", MAX Sport 3 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b420077/index.m3u8?token=ktSlluyLH7abBHsNCf4k16LIzkjVHj3pzL9gQGThNlpKFy-KXMfNKr36Slfz-2Qw.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-20043" tvg-logo="http://ru1.plist.link/plepg/img/channels/20043.png?6a84511689405" tvg-name="MAX Sport 4 HD" tvg-rec="0" timeshift="0", MAX Sport 4 HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-20043" tvg-logo="http://ru1.plist.link/plepg/img/channels/20043.png?6a84511689405" tvg-name="MAX Sport 4 HD" tvg-rec="0" timeshift="0", MAX Sport 4 HD
 http://ru1.plist.link:3355/RNaoWLSkV5b220043/index.m3u8?token=ktSlluyLH7abBHsNCf4k14spucS-WV7oaESNAkXVBZznihHUeSI3gEUPYA3Uvd5_.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/MUTV.png" ,MUTV SD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/MUTV.png" ,MUTV SD
 http://line.tivi-one.net:80/play/live.php?mac=A0:BB:3E:75:52:64&stream=1312835&extension=ts&play_token=N1ao5zB3QW
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-logo="http://picon.tivi-ott.net:25461/picon/ITALY/Eurosport_1_Logo_2015.png" ,EUROSPORT 1 HD IT
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-logo="http://picon.tivi-ott.net:25461/picon/ITALY/Eurosport_1_Logo_2015.png" ,EUROSPORT 1 HD IT
 http://line.tivi-one.net:80/play/live.php?mac=A0:BB:3E:75:52:64&stream=177964&extension=ts&play_token=OMJ335CKJh
-#EXTINF:-1 group-title="*⚽️ Спорт" ,ONEPLAY1-kolo cz
+#EXTINF:-1 group-title="⚽️ Спорт" ,ONEPLAY1-kolo cz
 http://45.129.141.180:9981/stream/channelid/177253733?profile=iptv.org.ua
-#EXTINF:-1 group-title="*⚽️ Спорт" ,ONEPLAY2-kolo cz
+#EXTINF:-1 group-title="⚽️ Спорт" ,ONEPLAY2-kolo cz
 http://45.129.141.180:9981/stream/channelid/1716506983?profile=iptv.org.ua
-#EXTINF:-1 group-title="*⚽️ Спорт" , ONEPLAY3-kolo cz
+#EXTINF:-1 group-title="⚽️ Спорт" , ONEPLAY3-kolo cz
 http://45.129.141.180:9981/stream/channelid/1597775099?profile=iptv.org.ua
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="sky-sports-cricket" ,Sky Sports Cricket HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="sky-sports-cricket" ,Sky Sports Cricket HD
 http://amiko.kazaktelekom.com/iptv/75LBH2GAEC367T/9258/index.m3u8
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3005" tvg-logo="http://ru1.plist.link/plepg/img/channels/3005.png?6a84511689405" tvg-name="OKKO Спорт 5" tvg-rec="0" timeshift="0", OKKO Спорт 5
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3005" tvg-logo="http://ru1.plist.link/plepg/img/channels/3005.png?6a84511689405" tvg-name="OKKO Спорт 5" tvg-rec="0" timeshift="0", OKKO Спорт 5
 http://ru1.plist.link:3355/RNaoWLSkV5b43005/index.m3u8?token=ktSlluyLH7abBHsNCf4k14RoTQy7APy5cR_wcEjB8E2E0mLkkpwm4ZDaRtyZ7A-O.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3006" tvg-logo="http://ru1.plist.link/plepg/img/channels/3006.png?6a84511689405" tvg-name="OKKO Спорт 6" tvg-rec="0" timeshift="0", OKKO Спорт 6
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3006" tvg-logo="http://ru1.plist.link/plepg/img/channels/3006.png?6a84511689405" tvg-name="OKKO Спорт 6" tvg-rec="0" timeshift="0", OKKO Спорт 6
 http://ru1.plist.link:3355/RNaoWLSkV5b53006/index.m3u8?token=ktSlluyLH7abBHsNCf4k1zTHmAS-Kc104-bFNElkPBkUPlX8yrFztQ4E3LBr0RDE.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3007" tvg-logo="http://ru1.plist.link/plepg/img/channels/3007.png?6a84511689405" tvg-name="OKKO Спорт 7" tvg-rec="0" timeshift="0", OKKO Спорт 7
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3007" tvg-logo="http://ru1.plist.link/plepg/img/channels/3007.png?6a84511689405" tvg-name="OKKO Спорт 7" tvg-rec="0" timeshift="0", OKKO Спорт 7
 http://ru1.plist.link:3355/RNaoWLSkV5b53007/index.m3u8?token=ktSlluyLH7abBHsNCf4k18z916gX6hN62eP1xXD9gH-wDNlI8pmArzmN5QKNDbEh.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3008" tvg-logo="http://ru1.plist.link/plepg/img/channels/3008.png?6a84511689405" tvg-name="OKKO Спорт 8" tvg-rec="0" timeshift="0", OKKO Спорт 8
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3008" tvg-logo="http://ru1.plist.link/plepg/img/channels/3008.png?6a84511689405" tvg-name="OKKO Спорт 8" tvg-rec="0" timeshift="0", OKKO Спорт 8
 http://ru1.plist.link:3355/RNaoWLSkV5b93008/index.m3u8?token=ktSlluyLH7abBHsNCf4k17KuM_xoNNIHHrkCckckUlgOxzl9NoSplFHCsO8cyFL0.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3009" tvg-logo="http://ru1.plist.link/plepg/img/channels/3009.png?6a84511689405" tvg-name="OKKO Спорт 9" tvg-rec="0" timeshift="0", OKKO Спорт 9
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3009" tvg-logo="http://ru1.plist.link/plepg/img/channels/3009.png?6a84511689405" tvg-name="OKKO Спорт 9" tvg-rec="0" timeshift="0", OKKO Спорт 9
 http://ru1.plist.link:3355/RNaoWLSkV5b83009/index.m3u8?token=ktSlluyLH7abBHsNCf4k12KUtwxsIjH2aMJOyCOmU22y3lSd5kM-6mgD3SySZZUd.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3010" tvg-logo="http://ru1.plist.link/plepg/img/channels/3010.png?6a84511689405" tvg-name="OKKO Спорт 10" tvg-rec="0" timeshift="0", OKKO Спорт 10
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3010" tvg-logo="http://ru1.plist.link/plepg/img/channels/3010.png?6a84511689405" tvg-name="OKKO Спорт 10" tvg-rec="0" timeshift="0", OKKO Спорт 10
 http://ru1.plist.link:3355/RNaoWLSkV5b23010/index.m3u8?token=ktSlluyLH7abBHsNCf4k1xzXdCMsAxcNIc1JoniLofl4h3-CL-AQ9btJEwng4zVK.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3011" tvg-logo="http://ru1.plist.link/plepg/img/channels/3011.png?6a84511689405" tvg-name="OKKO Спорт 11" tvg-rec="0" timeshift="0", OKKO Спорт 11
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3011" tvg-logo="http://ru1.plist.link/plepg/img/channels/3011.png?6a84511689405" tvg-name="OKKO Спорт 11" tvg-rec="0" timeshift="0", OKKO Спорт 11
 http://ru1.plist.link:3355/RNaoWLSkV5b93011/index.m3u8?token=ktSlluyLH7abBHsNCf4k16r-1QsQoB4aj84dSc-_A-OljDDILfj7EPEJM72yHg4f.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-3305" tvg-logo="http://ru1.plist.link/plepg/img/channels/3305.png?6a84511689405" tvg-name="Матч ТВ трансляции 05" tvg-rec="0" timeshift="0", Матч Боец
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-3305" tvg-logo="http://ru1.plist.link/plepg/img/channels/3305.png?6a84511689405" tvg-name="Матч ТВ трансляции 05" tvg-rec="0" timeshift="0", Матч Боец
 http://ru1.plist.link:3355/RNaoWLSkV5b73305/index.m3u8?token=ktSlluyLH7abBHsNCf4k1794LVvyi0laqCwIiFR5chqHm2iTZvcAL2UUSJSnQUNP.zmeich
-#EXTINF:-1 group-title="*⚽️ Спорт" tvg-id="chnl-2889" tvg-logo="http://ru1.plist.link/plepg/img/channels/2889.png?6a845116896dd" tvg-name="DE | Magenta Sport HD" tvg-rec="0" timeshift="0", DE | Magenta Sport HD
+#EXTINF:-1 group-title="⚽️ Спорт" tvg-id="chnl-2889" tvg-logo="http://ru1.plist.link/plepg/img/channels/2889.png?6a845116896dd" tvg-name="DE | Magenta Sport HD" tvg-rec="0" timeshift="0", DE | Magenta Sport HD
 http://ru1.plist.link:3355/RNaoWLSkV5b02889/index.m3u8?token=3tDMIRqp8Y0bDIoD2JqhGPxwGg4KUX4F4fsCGQey38EAil2zg3nvzvPBDRzgRNYX.zmeich
-
 
 
 
