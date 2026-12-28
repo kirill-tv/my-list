@@ -2167,7 +2167,6 @@ https://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8?version=2
 #EXTGRP:🗺️ Региональные
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-vlg-penza-htlive.cdn.ngenix.net/hls/CH_R01_EXPRESS/variant.m3u8?version=2
-#EXTINF:-1 tvg-id="super" tvg-name="СУББОТА!" tvg-logo="https://iptvx.one/picons/subbota.png" group-title="👀 РАЗНОЕ", СУББОТА!
 
 
 #EXTINF:-1 tvg-name="Сочи - Пляж Мамайка" group-title="📷 WEB КАМЕРЫ", Сочи - Пляж Мамайка
@@ -2752,16 +2751,6 @@ http://moobl.ru/iptv/Za_tv.m3u8
 #EXTINF:-1  tvg-name="ОПЛОТ" tvg-logo="https://i.ibb.co/PNLJ1yf/oplotdnr.png" group-title="🗺️ РЕГИОНАЛЬНЫЕ", ОПЛОТ
 #EXTGRP:🗺️ Региональные
 http://moobl.ru/iptv/Oplot_1_hd.m3u8
-#EXTINF:-1 tvg-id="6744" tvg-name="Общественная Служба Новостей" tvg-logo="http://epg.it999.ru/img/6744.png" group-title="👀 РАЗНОЕ", Общественная Служба Новостей
-#EXTGRP:👀 Разное
-https://osnmedia.servicecdn.ru/streams/17603_88089/1080n/index.m3u8
-#EXTINF:-1 tvg-id="extreme-sports" tvg-name="EXTREME SPORTS" tvg-logo="https://iptvx.one/picons/extreme-sports.png" group-title="🏅 СПОРТ", EXTREME SPORT (Torrent TV)
-#EXTINF:-1 tvg-id="bolshoj-efir" tvg-name="Большой эфир" tvg-logo="https://iptvx.one/picons/bolshoj-efir.png" group-title="👀 РАЗНОЕ", БОЛЬШОЙ ЭФИР
-#EXTGRP:👀 Разное
-https://sgw.ottgoods.ru/streamingGateway/GetLivePlayList?source=ChannelLIVE.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
-#EXTINF:-1 tvg-id="era" tvg-name="Эра" tvg-logo="https://epg.iptvx.one/picons/era.png" group-title="👀 РАЗНОЕ", ЭРА
-#EXTGRP:👀 Разное
-https://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=Channel_LIVE3.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI0NjIxOTAwODYwMjk2MyIsImV4cCI6MTc5ODg0MjU2MSwiaHdpZCI6IjRjYzRkODliOGI2ODIxZTZhZGM5NDdiZGRlMmRkMmQ2MDM3MjYzMTM3ODFhODk2Nzc4MGNjMDI2YzRhZmE0ZDUiLCJsYXN0X3JlcV9kYXRlIjoxNzk4MjM3NzYxLCJzZXNzaW9uX2lkIjoiZjM3MjIxYWMyN2VlYzg4YWQ4NDQzMWY0NmNiMTAwYmUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.HuZWXSjphtbJ05A3i0EAEfmVl8av8xjesGQn8SLsLhA
 #EXTINF:-1 tvg-name="Южная Каролина Мертл-Бич Пляж" group-title="📷 WEB КАМЕРЫ", Южная Каролина Мертл-Бич Пляж
 #EXTGRP:📷 Web Камеры
 https://5ab0d1d85f91f.streamlock.net/fuel/boardwalk_1.stream/chunklist_w609308605.m3u8
