@@ -6312,7 +6312,7 @@ http://tv.bcumedia.pro/453a3ffac536a166c85fd74293815c48/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/21b8d789cea1590fbd59be2780d/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Travel Channel HD" group-title="🧠 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/ed625f1c8febce412dacce850787f60f.png?d=1761815508" catchup-days="0",Travel Channel HD
 http://tv.bcumedia.pro/ed625f1c8febce412dacce850787f60f/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Travelxp HD" group-title="Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/20ab227c198379a248ec0aea67e3fdb2.png?d=1790168448" catchup-days="0",Travelxp HD
+#EXTINF:-1 tvg-id="Travelxp HD" group-title="🧠 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/20ab227c198379a248ec0aea67e3fdb2.png?d=1790168448" catchup-days="0",Travelxp HD
 http://tv.bcumedia.pro/20ab227c198379a248ec0aea67e3fdb2/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Viasat Explore HD" group-title="🧠 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/a3139d3fec9779c4eaec764348e51f29.png?d=1792063883" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/a3139d3fec9779c4eaec764348e51f29/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Viasat Explore HD
 http://tv.bcumedia.pro/a3139d3fec9779c4eaec764348e51f29/video.m3u8?token=z68cdxrqxk
@@ -7677,15 +7677,15 @@ http://tv.bcumedia.pro/63748286881a1603377a9c7557022272/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/af804a7d605406ff7a4a46f8df7d712a/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Шёлк HD (18+)" group-title="18+" tvg-logo="https://bcumedia.pro/storage/images/channels/e9b4bbab5d60907a4efb6ec867d8b4f6.png?d=1791889218" catchup-days="0",Шёлк HD (18+)
 http://tv.bcumedia.pro/e9b4bbab5d60907a4efb6ec867d8b4f6/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="100% Горького HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/2c9842fe449f7813aa538871241e642d.png?d=1795620104" catchup-days="0",100% Горького HD
+#EXTINF:-1 tvg-id="100% Горького HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/2c9842fe449f7813aa538871241e642d.png?d=1795620104" catchup-days="0",100% Горького HD
 http://tv.bcumedia.pro/2c9842fe449f7813aa538871241e642d/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="100 Детское HD" group-title="Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/b7d335de3f7731a3ab40944d8ac5eccc.png?d=1792065683" catchup-days="0",100% Детское HD
 http://tv.bcumedia.pro/b7d335de3f7731a3ab40944d8ac5eccc/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="100 Классика HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/996bb595a19e16cbf831a3c46ef6c4c8.png?d=1792068078" catchup-days="0",100% Классика HD
+#EXTINF:-1 tvg-id="100 Классика HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/996bb595a19e16cbf831a3c46ef6c4c8.png?d=1792068078" catchup-days="0",100% Классика HD
 http://tv.bcumedia.pro/996bb595a19e16cbf831a3c46ef6c4c8/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="100 Любовь HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/d92622474dc37a82b488ab240c7ea7df.png?d=1792068676" catchup-days="0",100% Любовь HD
+#EXTINF:-1 tvg-id="100 Любовь HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/d92622474dc37a82b488ab240c7ea7df.png?d=1792068676" catchup-days="0",100% Любовь HD
 http://tv.bcumedia.pro/d92622474dc37a82b488ab240c7ea7df/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="100 Мужское HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/15009b7ba989b21dacbdb3230391ee7f.png?d=1792072283" catchup-days="0",100% Мужское HD
+#EXTINF:-1 tvg-id="100 Мужское HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/15009b7ba989b21dacbdb3230391ee7f.png?d=1792072283" catchup-days="0",100% Мужское HD
 http://tv.bcumedia.pro/15009b7ba989b21dacbdb3230391ee7f/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="100 Праздник HD" group-title="Развлекательные" tvg-logo="https://bcumedia.pro/storage/images/channels/ea08000298521f0da8aee66aefadd948.png?d=1792243821" catchup-days="0",100% Праздник HD
 http://tv.bcumedia.pro/ea08000298521f0da8aee66aefadd948/video.m3u8?token=z68cdxrqxk
@@ -7707,13 +7707,13 @@ http://tv.bcumedia.pro/5030d7ed1bde58a3374e32ed9800ec7d/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/36869cec4efb93d3659819a4ea869482/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="4Fun TV HD" group-title="Музыкальные" tvg-logo="https://bcumedia.pro/storage/images/channels/6cd92a731d926f6d0161e2a8e662d020.png?d=1795522248" catchup-days="0",4Fun TV HD
 http://tv.bcumedia.pro/6cd92a731d926f6d0161e2a8e662d020/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="4Y Baltic" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/977fb970158bd19f93ba5dd0ba68e49e.png?d=1792063273" catchup-days="0",4Y Baltic
+#EXTINF:-1 tvg-id="4Y Baltic" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/977fb970158bd19f93ba5dd0ba68e49e.png?d=1792063273" catchup-days="0",4Y Baltic
 http://tv.bcumedia.pro/977fb970158bd19f93ba5dd0ba68e49e/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="5Sport Max HD" group-title="Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/7c7a1efdff6ab755703987c6b7527109.png?d=1792065079" catchup-days="0",5Sport Max HD
 http://tv.bcumedia.pro/7c7a1efdff6ab755703987c6b7527109/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="8TV Latvia HD" group-title="Развлекательные" tvg-logo="https://bcumedia.pro/storage/images/channels/5ce2a426d888ef37ccbb2c73a699a01b.png?d=1792063273" catchup-days="0",8TV Latvia HD
 http://tv.bcumedia.pro/5ce2a426d888ef37ccbb2c73a699a01b/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="A1" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/d70c1c6f3956d4eda3151486c7bac6c5.png?d=1792067470" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/d70c1c6f3956d4eda3151486c7bac6c5/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",A1 HD
+#EXTINF:-1 tvg-id="A1" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/d70c1c6f3956d4eda3151486c7bac6c5.png?d=1792067470" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/d70c1c6f3956d4eda3151486c7bac6c5/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",A1 HD
 http://tv.bcumedia.pro/d70c1c6f3956d4eda3151486c7bac6c5/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Adriatic Sport 1 HD" group-title="Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/b9762d87efd20982d24a0b668e168bed.png?d=1792273873" catchup-days="0",Adriatic Sport 1 HD
 http://tv.bcumedia.pro/b9762d87efd20982d24a0b668e168bed/video.m3u8?token=z68cdxrqxk
@@ -7917,9 +7917,9 @@ http://tv.bcumedia.pro/daf58ee75d18d6b6b994bbd011a73e1c/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/dd76bc2957b595776e6cd8ec82f6f416/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="BCUMedia Premium 4K HDR" group-title="BCU" tvg-logo="https://bcumedia.pro/storage/images/channels/5a71b86ec1fdfe875a59f4e5d02d62d4.png?d=1755712215" catchup-days="0",BCUMedia Premium 4K HDR
 http://tv.bcumedia.pro/5a71b86ec1fdfe875a59f4e5d02d62d4/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BeeTV Movies HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/85f432bf24de38d1aa787bc205346156.png?d=1792570529" catchup-days="0",BeeTV Movies HD
+#EXTINF:-1 tvg-id="BeeTV Movies HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/85f432bf24de38d1aa787bc205346156.png?d=1792570529" catchup-days="0",BeeTV Movies HD
 http://tv.bcumedia.pro/85f432bf24de38d1aa787bc205346156/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="BeeTV Series HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/edaef2063ead122a49e91b62d605bbdb.png?d=1792570541" catchup-days="0",BeeTV Series HD
+#EXTINF:-1 tvg-id="BeeTV Series HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/edaef2063ead122a49e91b62d605bbdb.png?d=1792570541" catchup-days="0",BeeTV Series HD
 http://tv.bcumedia.pro/edaef2063ead122a49e91b62d605bbdb/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="BeeTV Sport HD" group-title="Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/6d0d9fd1a9c80cb99b6d4778cd708e88.png?d=1792570551" catchup-days="0",BeeTV Sport HD
 http://tv.bcumedia.pro/6d0d9fd1a9c80cb99b6d4778cd708e88/video.m3u8?token=z68cdxrqxk
@@ -8089,9 +8089,9 @@ http://tv.bcumedia.pro/29541c218528222f657d2afafd0d1b0c/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/1fb4040650d19959d22016c227f58607/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Duck TV Plus HD" group-title="Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/f472f4e8582818cfe371309aa3a91a1c.png?d=1768820533" catchup-days="0",Duck TV Plus HD
 http://tv.bcumedia.pro/f472f4e8582818cfe371309aa3a91a1c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Duo Drama HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/725701892e2dc4929921fa6727f969db.png?d=1797577968" catchup-days="0",Duo Drama HD
+#EXTINF:-1 tvg-id="Duo Drama HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/725701892e2dc4929921fa6727f969db.png?d=1797577968" catchup-days="0",Duo Drama HD
 http://tv.bcumedia.pro/725701892e2dc4929921fa6727f969db/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Duo ONE HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/e741ca6ae44c383f430db3bdf2abed6f.png?d=1797423055" catchup-days="0",Duo ONE HD
+#EXTINF:-1 tvg-id="Duo ONE HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/e741ca6ae44c383f430db3bdf2abed6f.png?d=1797423055" catchup-days="0",Duo ONE HD
 http://tv.bcumedia.pro/e741ca6ae44c383f430db3bdf2abed6f/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Dusk HD (18+)" group-title="18+" tvg-logo="https://bcumedia.pro/storage/images/channels/6b23bcd817f35857062f1be24144045e.png?d=1792062676" catchup-days="0",Dusk HD (18+)
 http://tv.bcumedia.pro/6b23bcd817f35857062f1be24144045e/video.m3u8?token=z68cdxrqxk
@@ -8141,7 +8141,7 @@ http://tv.bcumedia.pro/b098f5a55df3253c49001abe381951a6/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/262b331e1e9e571c733f757dec3bcf11/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="FightKlub Poland HD" group-title="Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/29333e6929b9b9e3c491dc0092c94491.png?d=1795359060" catchup-days="0",FightKlub Poland HD
 http://tv.bcumedia.pro/29333e6929b9b9e3c491dc0092c94491/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="FilmBox+ Festival HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/4a2a1204d7d6c66545b93b1024ac4184.png?d=1796833262" catchup-days="0",FilmBox+ Festival HD
+#EXTINF:-1 tvg-id="FilmBox+ Festival HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/4a2a1204d7d6c66545b93b1024ac4184.png?d=1796833262" catchup-days="0",FilmBox+ Festival HD
 http://tv.bcumedia.pro/4a2a1204d7d6c66545b93b1024ac4184/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="FOX Sports 1 Mexico HD" group-title="Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/a3fa9941ed1e8be004f0988cf8730825.png?d=1792064484" catchup-days="0",FOX Sports 1 Mexico HD
 http://tv.bcumedia.pro/a3fa9941ed1e8be004f0988cf8730825/video.m3u8?token=z68cdxrqxk
@@ -8197,11 +8197,11 @@ http://tv.bcumedia.pro/2f6b5a8b7394e7aacdc7c3afb956c523/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/8b614aac792945c4ee0ff33961802764/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="KidZone Mini HD" group-title="Детские" tvg-logo="https://bcumedia.pro/storage/images/channels/0b0ae50ff061c13026f2629c98fcad2d.png?d=1797340853" catchup-days="0",KidZone Mini HD
 http://tv.bcumedia.pro/0b0ae50ff061c13026f2629c98fcad2d/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Kino Plus HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/30d62c69fad0b2bd048ed1aa03ad8ff8.png?d=1792570668" catchup-days="0",Kino Plus HD
+#EXTINF:-1 tvg-id="Kino Plus HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/30d62c69fad0b2bd048ed1aa03ad8ff8.png?d=1792570668" catchup-days="0",Kino Plus HD
 http://tv.bcumedia.pro/30d62c69fad0b2bd048ed1aa03ad8ff8/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="KinoJam 3" group-title="Кино и сериалы" catchup-days="0",KinoJam 3 HD
+#EXTINF:-1 tvg-id="KinoJam 3" group-title="🎬 Кино и сериалы" catchup-days="0",KinoJam 3 HD
 http://tv.bcumedia.pro/1796d738591ea597e25e04adfd6972d0/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Kinosweet HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/b15d11b7d70e7355b175410928db31f4.png?d=1736006414" catchup-days="0",Kinosweet HD
+#EXTINF:-1 tvg-id="Kinosweet HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/b15d11b7d70e7355b175410928db31f4.png?d=1736006414" catchup-days="0",Kinosweet HD
 http://tv.bcumedia.pro/b15d11b7d70e7355b175410928db31f4/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Kiss TV Romania HD" group-title="Музыкальные" tvg-logo="https://bcumedia.pro/storage/images/channels/408c0e2ea806b0f3f4ffaa04211ba167.png?d=1792064484" catchup-days="0",Kiss TV Romania HD
 http://tv.bcumedia.pro/408c0e2ea806b0f3f4ffaa04211ba167/video.m3u8?token=z68cdxrqxk
@@ -8303,7 +8303,7 @@ http://tv.bcumedia.pro/7811ae925cccaf8b0bf17d08844c6c8b/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/a3f20a8ffda769b7ec90b04116c60dee/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Ocko Star HD" group-title="Музыкальные" tvg-logo="https://bcumedia.pro/storage/images/channels/7dfeb99691ad75e48e7088b87b10c539.png?d=1739287515" catchup-days="0",Ocko Star HD
 http://tv.bcumedia.pro/7dfeb99691ad75e48e7088b87b10c539/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="OKKO TV HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/5e0ee1530f54585862081f125afea121.png?d=1792066879" catchup-days="0",OKKO TV HD
+#EXTINF:-1 tvg-id="OKKO TV HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/5e0ee1530f54585862081f125afea121.png?d=1792066879" catchup-days="0",OKKO TV HD
 http://tv.bcumedia.pro/5e0ee1530f54585862081f125afea121/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="OKKO Прайм Спорт HD" group-title="Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/296891718d62c82bf77955ace07fa3ce.png?d=1792273873" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/296891718d62c82bf77955ace07fa3ce/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",OKKO Прайм Спорт HD
 http://tv.bcumedia.pro/296891718d62c82bf77955ace07fa3ce/video.m3u8?token=z68cdxrqxk
@@ -8397,7 +8397,7 @@ http://tv.bcumedia.pro/3a5397e52ca7f063647195a8fc47fd82/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/a1fbd447eec0661933af4ee7c2eb0e66/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Rutube TV HD" group-title="Развлекательные" tvg-logo="https://bcumedia.pro/storage/images/channels/097fbd1de122f07267df446becea2b67.png?d=1787820037" catchup-days="0",Rutube TV HD
 http://tv.bcumedia.pro/097fbd1de122f07267df446becea2b67/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Saga TV" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/5cd373a0a6bd462f2754ebcb08b07422.png?d=1792068676" catchup-days="0",Saga TV HD
+#EXTINF:-1 tvg-id="Saga TV" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/5cd373a0a6bd462f2754ebcb08b07422.png?d=1792068676" catchup-days="0",Saga TV HD
 http://tv.bcumedia.pro/5cd373a0a6bd462f2754ebcb08b07422/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Setanta Sports 1 Georgia HD" group-title="Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/e4759e0f67c70f930a0b9b8774238c4d.png?d=1778164876" catchup-days="0",Setanta Sports 1 Georgia HD
 http://tv.bcumedia.pro/e4759e0f67c70f930a0b9b8774238c4d/video.m3u8?token=z68cdxrqxk
@@ -8523,7 +8523,7 @@ http://tv.bcumedia.pro/5b96ee246d212f74d96d1cb4f3de693e/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/86a3684316e430a6d3749b75261fc82c/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Sportdigital Edge HD" group-title="Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/058d87fb56f5462481d77ff3f60ba951.png?d=1792571503" catchup-days="0",Sportdigital Edge HD
 http://tv.bcumedia.pro/058d87fb56f5462481d77ff3f60ba951/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Star Family Russia HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/365574897ba8006d40f49d047c52efe5.png?d=1792067470" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/365574897ba8006d40f49d047c52efe5/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Star Family Russia HD
+#EXTINF:-1 tvg-id="Star Family Russia HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/365574897ba8006d40f49d047c52efe5.png?d=1792067470" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/365574897ba8006d40f49d047c52efe5/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Star Family Russia HD
 http://tv.bcumedia.pro/365574897ba8006d40f49d047c52efe5/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Stars TV HD" group-title="Музыкальные" tvg-logo="https://bcumedia.pro/storage/images/channels/6c417c69496b927aae91c77a912916db.png?d=1797765057" catchup-days="0",Stars TV HD
 http://tv.bcumedia.pro/6c417c69496b927aae91c77a912916db/video.m3u8?token=z68cdxrqxk
@@ -8589,7 +8589,7 @@ http://tv.bcumedia.pro/cb0a0e9172899d0a7751fb452604beb6/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/57ecc8308a1da2e09df086e786c5dde0/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="TV 999 HD" group-title="Развлекательные" tvg-logo="https://bcumedia.pro/storage/images/channels/d55734b850fcc09303dc3a115e78655c.png?d=1785687637" catchup-days="0",TV 999 HD
 http://tv.bcumedia.pro/d55734b850fcc09303dc3a115e78655c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="TV1000 Romantica HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/6cafdec72bb76d989094570fdb742ed6.png?d=1792067470" catchup-days="0",TV1000 Romantica HD
+#EXTINF:-1 tvg-id="TV1000 Romantica HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/6cafdec72bb76d989094570fdb742ed6.png?d=1792067470" catchup-days="0",TV1000 Romantica HD
 http://tv.bcumedia.pro/6cafdec72bb76d989094570fdb742ed6/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="TV4 Fotbol HD" group-title="Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/1593cb21d95d75a7f5131f34be1be53a.png?d=1797580772" catchup-days="0",TV4 Fotbol HD
 http://tv.bcumedia.pro/1593cb21d95d75a7f5131f34be1be53a/video.m3u8?token=z68cdxrqxk
@@ -8619,9 +8619,9 @@ http://tv.bcumedia.pro/8d40344a6ce0132b2a6a1a201887ca32/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/35203e05ae404bac703d7e3e218def26/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="VHS-ка Детский" group-title="Детские" catchup-days="0",VHS-ка Детский HD
 http://tv.bcumedia.pro/88f649efb06bab45c9710b5032eed2cb/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="VHS-ка Русское кино" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/979feadd6d86add75b4bb4aa60d8f346.png?d=1790525440" catchup-days="0",VHS-ка Русское кино 4K
+#EXTINF:-1 tvg-id="VHS-ка Русское кино" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/979feadd6d86add75b4bb4aa60d8f346.png?d=1790525440" catchup-days="0",VHS-ка Русское кино 4K
 http://tv.bcumedia.pro/979feadd6d86add75b4bb4aa60d8f346/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="VHS-ка Сериал HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/05649864d96b3d6ea9a3123db1422de1.png?d=1792066879" catchup-days="0",VHS-ка Сериал HD
+#EXTINF:-1 tvg-id="VHS-ка Сериал HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/05649864d96b3d6ea9a3123db1422de1.png?d=1792066879" catchup-days="0",VHS-ка Сериал HD
 http://tv.bcumedia.pro/05649864d96b3d6ea9a3123db1422de1/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Viaplay 1 Urheilu HD" group-title="Спорт" tvg-logo="https://bcumedia.pro/storage/images/channels/d390d2cb27676b40e22497f7deea2094.png?d=1779735832" catchup-days="0",Viaplay 1 Urheilu HD
 http://tv.bcumedia.pro/d390d2cb27676b40e22497f7deea2094/video.m3u8?token=z68cdxrqxk
@@ -8663,7 +8663,7 @@ http://tv.bcumedia.pro/35a615c83319b094b6fe6d3d67ec4ea0/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/b5ff0d2dbe849698a0592c6e7f6271ff/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Бобёр" group-title="Развлекательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b16b50552ce75f0aac27310d92701bbe.png?d=1794399055" catchup-days="0",Бобёр HD
 http://tv.bcumedia.pro/b16b50552ce75f0aac27310d92701bbe/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Боевики HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/6d876d621aaec2e3cb93945931a13d1f.png?d=1787816433" catchup-days="0",Боевики HD
+#EXTINF:-1 tvg-id="Боевики HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/6d876d621aaec2e3cb93945931a13d1f.png?d=1787816433" catchup-days="0",Боевики HD
 http://tv.bcumedia.pro/6d876d621aaec2e3cb93945931a13d1f/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Большой эфир HD" group-title="Развлекательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b413c8bc252c422d8dee849969d2715c.png?d=1787814044" catchup-days="0",Большой эфир HD
 http://tv.bcumedia.pro/b413c8bc252c422d8dee849969d2715c/video.m3u8?token=z68cdxrqxk
@@ -8679,13 +8679,13 @@ http://tv.bcumedia.pro/fc8c98161bee4c82f1da8454296c0d7c/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/4444f81dd178024de2fa85c5e60dad77/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Время" group-title="🧠 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/1f4807b8fea613c5e2efcf37b39e38a7.png?d=1795612562" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/1f4807b8fea613c5e2efcf37b39e38a7/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Время HD
 http://tv.bcumedia.pro/1f4807b8fea613c5e2efcf37b39e38a7/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Госфильмофонд. Машина времени" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/bfa4afc45ea4037b9690775d8bd53be8.png?d=1792273873" catchup-days="0",Госфильмофонд. Машина времени HD
+#EXTINF:-1 tvg-id="Госфильмофонд. Машина времени" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/bfa4afc45ea4037b9690775d8bd53be8.png?d=1792273873" catchup-days="0",Госфильмофонд. Машина времени HD
 http://tv.bcumedia.pro/bfa4afc45ea4037b9690775d8bd53be8/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Дом кино" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/bc38f1b12b351883b11b59705799c852.png?d=1792065683" catchup-days="0",Дом кино HD
 http://tv.bcumedia.pro/bc38f1b12b351883b11b59705799c852/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Домашний Int." group-title="Развлекательные" tvg-logo="https://bcumedia.pro/storage/images/channels/3810b318c40bb4aca5821980bdc3dd22.png?d=1785690031" catchup-days="0",Домашний Int.
 http://tv.bcumedia.pro/3810b318c40bb4aca5821980bdc3dd22/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Душевное HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/14fdbabb5a009b294254281ea9551b0d.png?d=1795360861" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/14fdbabb5a009b294254281ea9551b0d/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Душевное HD
+#EXTINF:-1 tvg-id="Душевное HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/14fdbabb5a009b294254281ea9551b0d.png?d=1795360861" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/14fdbabb5a009b294254281ea9551b0d/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Душевное HD
 http://tv.bcumedia.pro/14fdbabb5a009b294254281ea9551b0d/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Еда HD" group-title="🧠 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b83278474ae64c632376651b442f05ae.png?d=1792072284" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b83278474ae64c632376651b442f05ae/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Еда HD
 http://tv.bcumedia.pro/b83278474ae64c632376651b442f05ae/video.m3u8?token=z68cdxrqxk
