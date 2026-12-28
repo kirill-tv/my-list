@@ -2028,461 +2028,6 @@ https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
 
 
 
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-fakty.png",Смотрим 100% Факты
-https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://katinklev.ru/wp-content/uploads/2025/07/klev_logo-1.png" tvg-id="no_epg", Астраханский Клёв!
-https://live-mirror-18.ott.tricolor.tv/dtv/id1014_MSKSG-PVR-1--Kinozal26_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://kino-static.tricolor.ru/media/v2/c7b1aaa8-c7fc-4caa-9537-ff42d385bfbb" tvg-id="no_epg", ЖИЗНЬ В ДЕРЕВНЕ
-https://stream-msk-19.ottgoods.ru/dtv/id1066_MSKSG-PVR-1--Kinozal_13/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 tvg-id="bobior" group-title="⚡Познавательные", Бобёр
-https://stream-msk-10.ott.tricolor.tv:443/dtv/id162_MSKSG-PVR-1--Bober/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 tvg-id="zagorodny" group-title="⚡Познавательные", Загородный
-http://stream-msk-04.ott.tricolor.tv/dtv/id155_MSKSG-PVR-1--Zagorod_TV/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="zagorodny-int", Загородный Int HD
-https://stream-msk-06.ott.tricolor.tv:443/dtv/id615_MSKSG-PVR-1--Zagorodniy_int_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные", РАТНИК HD
-https://stream-msk-18.ott.tricolor.tv/dtv/id1068_MSKSG-PVR-1--Ratnik_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="ЗНАНИЕ ТВ",ЗНАНИЕ ТВ HD
-https://stream-msk-10.ott.tricolor.tv/dtv/id908_MSKSG-PVR-1--Kinozal_9/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные",ЗНАНИЕ ТВ
-https://stream-msk-10.ott.tricolor.tv/dtv/id908_MSKSG-PVR-1--Kinozal_9/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="eda", Еда
-http://stream-msk-01.ott.tricolor.tv/dtv/id380_MSKSG-PVR-1--Eda/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/2/20/Joy_Cook.png/revision/latest/scale-to-width/360?cb=20201215151532&path-prefix=ru", Joy Cookᴴᴰ
-http://stitch.teletarget.ru/vintera/joycook/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="eda-hd", FoodTime
-http://stream-msk-04.ott.tricolor.tv/dtv/id170_MSKSG-PVR-1--HD_Eda/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="kuxnia-tv", КУХНЯ ТВ
-https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="kuxnia-tv", КУХНЯ
-https://s1.iptv-24.net/1236/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные",Kulinar TV Show
-https://api.alpaca.t62a.com/hls/9110/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные",Joy cook
-https://stitch.teletarget.ru/peerstv/joycook/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3ODU1OTc1NjAsImlhdCI6MTc4NTUxMTE2MCwiY2lkIjo2LCJ1aWQiOjEwNzI5NjE3ODMsInJlZyI6ZmFsc2UsImlwIjo2MzQxMjMwMTQsImFkdWx0IjpmYWxzZX0.211efclKzqg4kUp9tgCIRpNjpgYCiqSRb7xrYMriIPo
-
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://1tourtv.ru/wp-content/uploads/2026/01/photo_2026-01-20_16-57-44-kopiya.png" tvg-id="no_epg", Первый Туристический Канал HD (VPN)
-http://91.186.196.185/hls/hotels/stream.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные",The Explorers HD
-http://88.218.242.237:8001/The_Explorers_HD
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="Ep!c", Epic
-https://tinyurl.com/4tfv9tup/2054/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Усадьба
-http://line.krishkaz.com:80/peterwanke/5F92DC/1478620
-
-#EXTINF:-1 group-title="⚡Познавательные", Пёс и ко
-http://88.218.242.237:8001/pes-i-ko
-
-#EXTINF:-1 group-title="⚡Познавательные",Наша тема
-
-
-#EXTINF:-1 group-title="⚡Познавательные",Московское образование
-
-
-#EXTINF:-1 tvg-id="zagorodnaya-zhizn" group-title="⚡Познавательные", Загородная Жизнь
-https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://static.tildacdn.net/tild6563-6331-4239-b637-636534616138/1_.jpg",Первый медецинский
-https://rq3qltxnbx1.a.trbcdn.net/livemaster/8hwxnq4s0v_efir0_tcode1080p/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", МУЖСКОЙ
-https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Дикий Охота и Рыбалка
-https://s1.iptv-24.net/1230/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные",RTG TV
-http://178.124.153.123:44400/rtg
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="neizvestnaya-planeta", Неизвестная планета HD
-http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Неизвестная Планета
-https://stitch.teletarget.ru/vintera/neplaneta/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Big Planet
-
-
-#EXTINF:-1 group-title="⚡Познавательные", Открытый мир
-https://v4.proofix.ru/0mir/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Curiosity
-https://cdn-01.bonus-tv.ru/curiositystream/tracks-a1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные",Ключ
-
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="kongresstv", Конгресс ТВ HD
-http://live-3.otcnet.ru/congresstv/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="prodvizhenie", Продвижение
-https://stream-msk-13.ott.tricolor.tv/dtv/id897_MSKSG-PVR-1--Prodvizhenie/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://ntvplus.tv/files/image/83/82/23/qj1.png", Магнат ТВ
-https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="neizvestnaya-rosia" tvg-logo="https://iptvx.one/picons/neizvestnaya-rosia.png", Неизвестная Россия
-https://stream-msk-15.ott.tricolor.tv/dtv/id923_MSKSG-PVR-1--UnknownRussia/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/LPqySGk.png",ЖИВИ!
-https://stream8.cinerama.uz/1419/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Живи активно HD
-http://stream-msk-06.ott.tricolor.tv/dtv/id836_MSKSG-PVR-1--Zhivi_aktivno/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные", Тонус ТВ
-http://stream-msk-05.ott.tricolor.tv/dtv/id686_MSKSG-PVR-1--Tonus/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="zdorovoe-tv", Здоровое ТВ
-
-#EXTINF:-1 group-title="⚡Познавательные"  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEzfx-DgPMb59X5kQGH6MBu35uVIRwrtMqtQ&s", Союзный
-https://stream-msk-15.ottgoods.ru/dtv/id1086_MSKSG-PVR-1--Soyuzniy_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные", АРТ
-http://89.104.114.24:8080/art/index.m3u8?token=test
-
-#EXTINF:-1 group-title="⚡Познавательные", АРТ
-http://185.23.80.23:8080/ART/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Silk Way
-https://live-mirror-19.ott.tricolor.tv/dtv/id969_MSKSG-PVR-1--Silk_Way_HD/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные", SilkWay Prime
-https://stream-msk-19.ott.tricolor.tv/dtv/id1069_MSKSG-PVR-1--SilkWay_Prime_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 tvg-id="myy" tvg-logo="https://iptvx.one/picons/myy.png" group-title="⚡Познавательные", МЫ
-https://live-mirror-18.ott.tricolor.tv/dtv/id990_MSKSG-PVR-1--We_HD/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 tvg-id="era" tvg-logo="http://i121.fastpic.org/big/2023/0516/82/abf0c600f233693a715cae61eefa2582.png" group-title="⚡Познавательные", Эра
-http://stream-msk-05.ott.tricolor.tv/dtv/id630_MSKSG-PVR-1--Channel_LIVE3/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные", Зал суда
-http://stream-msk-11.ott.tricolor.tv/dtv/id699_MSKSG-PVR-1--Zal_suda/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные", Авто 24
-http://mfe02.cliptv.az/dash/Avto_Plus_SDngbg23480d.ism/playlist.mpd
-
-#EXTINF:-1 group-title="⚡Познавательные", Авто плюс
-http://185.161.224.211/dash/Avto_Plus_SDngbg23480d.ism/playlist.mpd
-
-#EXTINF:-1 group-title="⚡Познавательные", Драйв
-http://185.46.16.239:8000/Drayv
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="360-podmoskovie", 360 ru
-https://stream-msk-16.ott.tricolor.tv/dtv/id941_MSKSG-PVR-1--Telekanal_360_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="travel-adventure", Travel+Adventure
-https://live-mirror-19.ott.tricolor.tv/dtv/id1019_MSKSG-PVR-1--TravelplusAdventure_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные", TRAVEL channel
-https://river-3-378.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/El8vpKEkAPPJHC_v-DfSFg/1797157823/4196566bc9c3b7b854074ad1a9a2db36/1080p_stream.m3u8
-
-
-#EXTINF:-1 group-title="⚡Познавательные", Мир вокруг
-http://stream-msk-07.ott.tricolor.tv/dtv/id616_MSKSG-PVR-1--Mir_vokrug_HD/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные", Живая Планета
-https://stream-msk-05.ott.tricolor.tv:443/dtv/id267_MSKSG-PVR-1--Zhivaya_Planeta/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные", Телепутешествия
-https://stream-msk-04.ott.tricolor.tv:443/dtv/id154_MSKSG-PVR-1--Telepyt/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="Приключения", Приключения HD
-http://stream-msk-04.ott.tricolor.tv/dtv/id158_MSKSG-PVR-1--HD_Teletr/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные", Глазами туриста HD
-
-#EXTINF:-1 group-title="⚡Познавательные", Зал 24 (По горам - по полям)
-https://live-mirror-18.ott.tricolor.tv/dtv/id1012_MSKSG-PVR-1--Kinozal24_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="CGTN-Русский", CGTN русский
-http://stream-msk-05.ott.tricolor.tv/dtv/id656_MSKSG-PVR-1--CGTN_Rus/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="CGTN-Русский", CGTN русский HD
-https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="VIJU HISTORY", 
-http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="VIJU HISTORY", VIJU HISTORY
-http://45.146.165.179:8080/hls.php?c=154ee137
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="VIJU HISTORY", viju History
-https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/tracks-v1a1a2l1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные",HISTORY
-http://de1.plist.link:3355/FGfpnUmovVu9432/index.m3u8?token=7LO7cdTWNP71bg9jr81xWIcIeDIRjs7-FRjL82eGiO2g2J1Q-sG4kmAavfgcPpi-.tg6457680141
-
-#EXTINF:-1 group-title="⚡Познавательные",HISTORY 2
-http://95.67.12.81:10620
-
-#EXTINF:-1 group-title="⚡Познавательные",HISTORY 2
-http://de1.plist.link:3355/FGfpnUmovVu6433/index.m3u8?token=7LO7cdTWNP71bg9jr81xWBd3uAU156q-kHzRzNpA9fapNeeanzMDCtwXz3pkOa4N.tg6457680141
-
-#EXTINF:-1 group-title="⚡Познавательные", Viju Nature
-https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/tracks-v1a1a2l1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Viju Nature
-http://45.146.165.179:8080/hls.php?c=50f71006
-
-#EXTINF:-1 group-title="⚡Познавательные", Viju Nature HD
-http://de1.plist.link:3355/FGfpnUmovVu8012/index.m3u8?token=oYHLnks0X_7VBji5gzX9LZW4Zm8mIQZllkSLlfaKrWNuDXYtdgUmV86XDJJHL_-p.tg6457680141
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://epg.iptvx.one/picons/viasat-explore.png",viju Explore HD
-https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные",Viju+ Planet HD
-https://tinyurl.com/25zsro3a
-
-#EXTINF:-1 group-title="⚡Познавательные",Viju+ Planet
-http://45.146.165.179:8080/hls.php?c=n425cc263
-
-#EXTINF:-1 group-title="⚡Познавательные",Аква ТВ HD
-http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные",ZooПарк
-http://178.134.1.158:8081/zoopark/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", CURIOSITY STREAM HD
-http://de1.plist.link:3355/FGfpnUmovVu02795/index.m3u8?token=7LO7cdTWNP71bg9jr81xWM6whPrJ0Lh0zltCvUKveWvSyV0xdNxl8P4aP5dd5ga2.tg6457680141
-
-#EXTINF:-1 group-title="⚡Познавательные",Terra Incognita
-http://stitch.teletarget.ru/vintera/terra/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://epg.iptvx.one/picons/terra-inkognita.png",Terra Inkognita HD
-http://178.124.153.123:44400/terra
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/ZxUjCpF.png",Terra HD
-http://de1.plist.link:3355/FGfpnUmovVu210005/index.m3u8?token=7LO7cdTWNP71bg9jr81xWIWAXp7CFK4jjC3yTEZRuiZrj6D8BW4Bb3cljIThqf9E.tg6457680141
-
-#EXTINF:-1 group-title="⚡Познавательные", Техно 24
-http://stream-msk-03.ott.tricolor.tv/dtv/id283_MSKSG-PVR-1--Tehno24/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные",TLC HD
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031913&extension=ts&play_token=qLdtpzSnif
-
-#EXTINF:-1 group-title="⚡Познавательные",TLC
-https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=zt8mwMb_91hEPnheOrmrYA&e=2088544021&scheme=https
-
-#EXTINF:-1 tvg-name="National Geographic HD",National Geographic HD
-https://river-3-329.rtbcdn.ru/stream/genetta-406.ntv.rutube.ru/dkoe75TaG47CzcZVfy6gEQ/1797157710/2619fc295c16585ef018041d88f14db0/1080p_stream.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные",NAT GEO WILD
-http://45.146.165.179:8080/hls.php?c=px02225
-
-#EXTINF:-1 group-title="⚡Познавательные",NAT GEO WILD
-http://tv.fm7.pp.ru/p9/7fec12a3178f6ba7efb5a453c/video.m3u8?token=7bsegsmudc
-
-#EXTINF:-1 group-title="⚡Познавательные",ID Xtra
-https://river-3-330.rtbcdn.ru/stream/genetta-404.ntv.rutube.ru/h3raQ2OhvvzULWuPfOIEMA/1797157431/a91d58870b9a0d23b2309d020ac4b354/1080p_stream.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",National Geographic Wild
-http://hls127.freeott.top:8080/Nat_Geo_Wild_SD/video.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="discovery-channel", Discovery Channel HD
-https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=MqmnuycCqQR4ht1hdo8u1A&e=2095765951&scheme=https
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="http://only4.tv/ch/801.png", Animal Planet HD
-https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=oze30Q2MFL1ipF1AyWna7g&e=2088589582&scheme=https
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="http://only4.tv/ch/801.png", Animal Planet
-https://stream8.cinerama.uz/1043/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="voprosy-i-otvety" tvg-logo="https://www.cableman.ru/sites/default/files/voprosy_i_otvety.png",Вопросы и ответы
-http://stream8.cinerama.uz/1429/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Поехали!
-https://stream-msk-05.ott.tricolor.tv:443/dtv/id367_MSKSG-PVR-1--Poehali/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="http://epg.one/img/2456.png", Кто есть кто
-http://45.146.165.179:8080/hls.php?c=n4cba22f9
-
-#EXTINF:-1 group-title="⚡Познавательные", Моя Планета HD
-http://stream-msk-04.ott.tricolor.tv/dtv/id623_MSKSG-PVR-1--Moya_Planeta_HD/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/ISJzQGP.png", Домашние животные
-https://s1.iptv-24.net/1426/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="morskoy", Моя стихия
-https://stream-msk-16.ott.tricolor.tv/dtv/id930_MSKSG-PVR-1--MyStihiya/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 tvg-id="eureka-hd" group-title="⚡Познавательные",Первый Космический HD
-http://stream-msk-03.ott.tricolor.tv/dtv/id159_MSKSG-PVR-1--HD_Eureka/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="nano-hd", Nano HD
-https://stream-msk-13.ott.tricolor.tv/dtv/id671_MSKSG-PVR-1--Nano_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные", Живая природа HD
-https://stream8.cinerama.uz/1411/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", 365 ДНЕЙ
-https://stream8.cinerama.uz/1242/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="ocean-tv", Ocean TV
-https://stream-msk-09.ott.tricolor.tv/dtv/id872_MSKSG-PVR-1--OCEAN_TV/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 tvg-id="pervy-vegetariansky" group-title="⚡Познавательные", Первый вегетарианский
-http://45.146.165.179:8080/hls.php?c=n1a1d83b3
-
-#EXTINF:-1 group-title="⚡Познавательные", Оружие
-https://stream-msk-08.ott.tricolor.tv:443/dtv/id369_MSKSG-PVR-1--Oruzhie/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="arsenaltv", Арсенал HD
-https://stream-msk-03.ott.tricolor.tv:443/dtv/id634_MSKSG-PVR-1--Arsenal_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="centralnoye-tv" , ЦТВ
-https://stream-msk-11.ott.tricolor.tv/dtv/id654_MSKSG-PVR-1--Centralnoe_TV/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные", Дикая рыбалка HD
-http://45.146.165.179:8080/hls.php?c=nf805e6c
-
-#EXTINF:-1 group-title="⚡Познавательные", ДИКАЯ ОХОТА HD
-http://45.146.165.179:8080/hls.php?c=n451d7c8d
-
-#EXTINF:-1 group-title="⚡Познавательные", ДИКАЯ ОХОТА HD
-http://de1.plist.link:3355/FGfpnUmovVu5449/index.m3u8?token=oYHLnks0X_7VBji5gzX9LbAgH9IaHd7spKi2VyVO1DRHnl00JeGd75e7pIsXfPf6.tg6457680141
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="oxota-i-rybalka", Охота и рыбалка
-http://45.146.165.179:8080/hls.php?c=n2085baab
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="oxota-i-rybalka", РЫБАЛКА И ОХОТА HD
-
-
-#EXTINF:-1 group-title="⚡Познавательные", Дикий
-http://hls127.freeott.top:8080/Dikiy/video.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="Охотник и рыболов HD", Охотник и рыболов HD
-http://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=HD_Oh_Rbl.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="Охотник и Рыболов Int ", Охотник и рыболов International
-https://stream-msk-14.ott.tricolor.tv:443/dtv/id614_MSKSG-PVR-1--Ohotnik_i_ryb_int_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные", Рыболов
-https://stream-msk-13.ott.tricolor.tv/dtv/id665_MSKSG-PVR-1--Rybalov/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="nasha-tema" tvg logo"https://epgx.site/p/nasha-tema.png", Наша тема HD
-https://stream-msk-04.ott.tricolor.tv/dtv/id590_MSKSG-PVR-1--Nasha_Tema/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные", В мире животных HD
-https://stream-msk-04.ott.tricolor.tv/dtv/id160_MSKSG-PVR-1--HD_Anim_Fam/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 tvg-id="lapki-live" group-title="⚡Познавательные", Лапки Live
-https://stream-msk-14.ott.tricolor.tv/dtv/id926_MSKSG-PVR-1--LapkiLive/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные", История
-http://stream-msk-04.ott.tricolor.tv/dtv/id259_MSKSG-PVR-1--Istoriya/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg", 555 Hunt Fishing TV
-http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg", 555 Hunt Fishing TV HD
-http://193.169.178.29:8081/podsekaiTV/chanelHD1080/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Точка отрыва
-https://flussonic.mkpnet.ru/tv-025f6f42ae5bcfc6/video.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Galaxy TV
-
-
-#EXTINF:-1 group-title="⚡Познавательные", Красная линия
-https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="nauka-20" group-title="⚡Познавательные", Наука 2.0 HD
-http://stream-msk-10.ott.tricolor.tv/dtv/id653_MSKSG-PVR-1--Nauka_HD/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 tvg-id="zootv" group-title="⚡Познавательные", Зоо ТВ
-https://stream-msk-04.ott.tricolor.tv:443/dtv/id152_MSKSG-PVR-1--Zoo_TV/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="teatr", Театр
-http://45.146.165.179:8080/hls.php?c=32ca7f8c
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="rus-hualiang-tv", Китай ТВ HD
-
-
-#EXTINF:-1 group-title="⚡Познавательные", Большая Азия
-http://stream-msk-05.ott.tricolor.tv/dtv/id690_MSKSG-PVR-1--Big_Asia/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="doktor", Доктор
-https://stream-msk-14.ott.tricolor.tv/dtv/id936_MSKSG-PVR-1--Doktor_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="HD Life", Точка.рф
-https://s1.iptv-24.net/1222/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", 5 Minute Crafts (VPN)
-https://tinyurl.com/mrx4kref?.m3u8
-#EXTINF:-1 group-title="⚡Познавательные", 5 Minute Crafts (VPN)
-https://soul-5mincrafteng-rakuten.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", BBC Earth (VPN)
-https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Wired 2 Fish (VPN)
-https://linear-80.frequency.stream/dist/plex/80/hls/master/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", BBC Top Gear (VPN)
-https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", Waterbear (VPN)
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01415-waterbearnetwor-waterbear-samsungnl/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlXy1NYRPkPxhVPPQbdNBS8u9c-UzbtqZXiA&s", CraftsyTV
-https://linear-492.frequency.stream/dist/xumo/492/hls/master/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy0pUPcDReE0yy0vx8EAuGOlFT8a92tdXOYg&s", Nature Time
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00090-blueantllc-lovenatureau-fetchtvau/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg", Real Wild
-https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg", Hell's Kitchen
-https://itv-hellskitchen-rakuten.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", infast tv
-https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungau/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg",Samnaun TV
-http://streaming12.huberwebmedia.at/LiveApp/streams/livestream.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg",ANIMAUX
-http://151.80.18.177:8080/Animaux/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/YhFFxlE.png" tvg-id="no_epg",bon appétit
-https://bonappetit-samsung.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/B45qcQX.png" tvg-id="no_epg",Jordan Kitchen
-https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/xP7Ehn8.png" tvg-id="no_epg",Tastemade
-https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/xP7Ehn8.png" tvg-id="no_epg",Tastemade
-https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/playlist/rakutenAA-tm-intl-aus-rakuten-eu/playlist.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg",Fun Roads
-http://104.143.4.5:2080/funroads.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/044/619/869/small/digital-illustration-of-a-male-journalist-with-a-camera-on-a-tripod-poised-for-reporting-png.png", Vlog Style 4K
-https://rpn3.bozztv.com/dvrfl07/ushba47/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://static.vecteezy.com/system/resources/previews/055/610/963/non_2x/quantum-computing-icon-featuring-complex-particles-digital-art-technology-landscape-vibrant-environment-free-png.png", Tehno Art
-https://rpn3.bozztv.com/dvrfl07/ushba49/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/seven-logo-svg-vector.svg", 7SR
-https://rpn3.bozztv.com/dvrfl07/ushba48/index.m3u8
-
-#EXTINF:-1 group-title="⚡Познавательные", #КтоКуда
-
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbIadMIkuVUBMTs-QOPX3jCKqWymAX9Aa__aENlce8Fh3X5CnDo6JYONs&s=10", Обучалка 1
-https://rpn3.bozztv.com/dvrfl07/ushba74/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://www.dropbox.com/scl/fi/eg7pb0yhhnnytbg6jvdnv/MusScool_KizugTV.png?rlkey=unrmp6wc109r2a3rhsi8xakvq&st=61nx3djx&dl=1", Обучалка 2
-https://rpn3.bozztv.com/dvrfl07/ushba95/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREmUk9A_WFQFRJuF8iwl9tIq40sxJFnHazHqNiHPE3m0HeB4kefPntZ8TY&s=10",Village Cooking Channel
-https://rpn3.bozztv.com/dvrfl07/ushba-t10/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/15a9pG9.png" tvg-id="no_epg",Chef Champion
-https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
 
 
 http://127.0.0.1:6878/ace/getstream?id=6c76dccd15ff935fb1442223529d1aecc8f515d8
@@ -8859,6 +8404,468 @@ http://tv.bcumedia.pro/bd15dfb2d62339b9039cc00ade0f3d47/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/43bd5208a980ea3b3dc85527cda23b9c/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="ЯСНАе TV HD" group-title="Беларусь" tvg-logo="https://bcumedia.pro/storage/images/channels/91088f7996cc3cba305dd8b99373adda.png?d=1785690633" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/91088f7996cc3cba305dd8b99373adda/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",ЯСНАе TV HD
 http://tv.bcumedia.pro/91088f7996cc3cba305dd8b99373adda/video.m3u8?token=z68cdxrqxk
+
+
+
+
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-fakty.png",Смотрим 100% Факты
+https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://katinklev.ru/wp-content/uploads/2025/07/klev_logo-1.png" tvg-id="no_epg", Астраханский Клёв!
+https://live-mirror-18.ott.tricolor.tv/dtv/id1014_MSKSG-PVR-1--Kinozal26_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://kino-static.tricolor.ru/media/v2/c7b1aaa8-c7fc-4caa-9537-ff42d385bfbb" tvg-id="no_epg", ЖИЗНЬ В ДЕРЕВНЕ
+https://stream-msk-19.ottgoods.ru/dtv/id1066_MSKSG-PVR-1--Kinozal_13/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 tvg-id="bobior" group-title="⚡Познавательные", Бобёр
+https://stream-msk-10.ott.tricolor.tv:443/dtv/id162_MSKSG-PVR-1--Bober/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 tvg-id="zagorodny" group-title="⚡Познавательные", Загородный
+http://stream-msk-04.ott.tricolor.tv/dtv/id155_MSKSG-PVR-1--Zagorod_TV/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="zagorodny-int", Загородный Int HD
+https://stream-msk-06.ott.tricolor.tv:443/dtv/id615_MSKSG-PVR-1--Zagorodniy_int_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные", РАТНИК HD
+https://stream-msk-18.ott.tricolor.tv/dtv/id1068_MSKSG-PVR-1--Ratnik_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="ЗНАНИЕ ТВ",ЗНАНИЕ ТВ HD
+https://stream-msk-10.ott.tricolor.tv/dtv/id908_MSKSG-PVR-1--Kinozal_9/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные",ЗНАНИЕ ТВ
+https://stream-msk-10.ott.tricolor.tv/dtv/id908_MSKSG-PVR-1--Kinozal_9/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="eda", Еда
+http://stream-msk-01.ott.tricolor.tv/dtv/id380_MSKSG-PVR-1--Eda/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://static.wikia.nocookie.net/tvpedia/images/2/20/Joy_Cook.png/revision/latest/scale-to-width/360?cb=20201215151532&path-prefix=ru", Joy Cookᴴᴰ
+http://stitch.teletarget.ru/vintera/joycook/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="eda-hd", FoodTime
+http://stream-msk-04.ott.tricolor.tv/dtv/id170_MSKSG-PVR-1--HD_Eda/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="kuxnia-tv", КУХНЯ ТВ
+https://stream8.cinerama.uz/1236/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="kuxnia-tv", КУХНЯ
+https://s1.iptv-24.net/1236/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные",Kulinar TV Show
+https://api.alpaca.t62a.com/hls/9110/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные",Joy cook
+https://stitch.teletarget.ru/peerstv/joycook/index.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJhY2Nlc3MiLCJleHAiOjE3ODU1OTc1NjAsImlhdCI6MTc4NTUxMTE2MCwiY2lkIjo2LCJ1aWQiOjEwNzI5NjE3ODMsInJlZyI6ZmFsc2UsImlwIjo2MzQxMjMwMTQsImFkdWx0IjpmYWxzZX0.211efclKzqg4kUp9tgCIRpNjpgYCiqSRb7xrYMriIPo
+
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://1tourtv.ru/wp-content/uploads/2026/01/photo_2026-01-20_16-57-44-kopiya.png" tvg-id="no_epg", Первый Туристический Канал HD (VPN)
+http://91.186.196.185/hls/hotels/stream.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные",The Explorers HD
+http://88.218.242.237:8001/The_Explorers_HD
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="Ep!c", Epic
+https://tinyurl.com/4tfv9tup/2054/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Усадьба
+http://line.krishkaz.com:80/peterwanke/5F92DC/1478620
+
+#EXTINF:-1 group-title="⚡Познавательные", Пёс и ко
+http://88.218.242.237:8001/pes-i-ko
+
+#EXTINF:-1 group-title="⚡Познавательные",Наша тема
+
+
+#EXTINF:-1 group-title="⚡Познавательные",Московское образование
+
+
+#EXTINF:-1 tvg-id="zagorodnaya-zhizn" group-title="⚡Познавательные", Загородная Жизнь
+https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://static.tildacdn.net/tild6563-6331-4239-b637-636534616138/1_.jpg",Первый медецинский
+https://rq3qltxnbx1.a.trbcdn.net/livemaster/8hwxnq4s0v_efir0_tcode1080p/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", МУЖСКОЙ
+https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Дикий Охота и Рыбалка
+https://s1.iptv-24.net/1230/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные",RTG TV
+http://178.124.153.123:44400/rtg
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="neizvestnaya-planeta", Неизвестная планета HD
+http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Неизвестная Планета
+https://stitch.teletarget.ru/vintera/neplaneta/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Big Planet
+
+
+#EXTINF:-1 group-title="⚡Познавательные", Открытый мир
+https://v4.proofix.ru/0mir/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Curiosity
+https://cdn-01.bonus-tv.ru/curiositystream/tracks-a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные",Ключ
+
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="kongresstv", Конгресс ТВ HD
+http://live-3.otcnet.ru/congresstv/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="prodvizhenie", Продвижение
+https://stream-msk-13.ott.tricolor.tv/dtv/id897_MSKSG-PVR-1--Prodvizhenie/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://ntvplus.tv/files/image/83/82/23/qj1.png", Магнат ТВ
+https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="neizvestnaya-rosia" tvg-logo="https://iptvx.one/picons/neizvestnaya-rosia.png", Неизвестная Россия
+https://stream-msk-15.ott.tricolor.tv/dtv/id923_MSKSG-PVR-1--UnknownRussia/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/LPqySGk.png",ЖИВИ!
+https://stream8.cinerama.uz/1419/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Живи активно HD
+http://stream-msk-06.ott.tricolor.tv/dtv/id836_MSKSG-PVR-1--Zhivi_aktivno/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные", Тонус ТВ
+http://stream-msk-05.ott.tricolor.tv/dtv/id686_MSKSG-PVR-1--Tonus/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="zdorovoe-tv", Здоровое ТВ
+
+#EXTINF:-1 group-title="⚡Познавательные"  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEzfx-DgPMb59X5kQGH6MBu35uVIRwrtMqtQ&s", Союзный
+https://stream-msk-15.ottgoods.ru/dtv/id1086_MSKSG-PVR-1--Soyuzniy_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные", АРТ
+http://89.104.114.24:8080/art/index.m3u8?token=test
+
+#EXTINF:-1 group-title="⚡Познавательные", АРТ
+http://185.23.80.23:8080/ART/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Silk Way
+https://live-mirror-19.ott.tricolor.tv/dtv/id969_MSKSG-PVR-1--Silk_Way_HD/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные", SilkWay Prime
+https://stream-msk-19.ott.tricolor.tv/dtv/id1069_MSKSG-PVR-1--SilkWay_Prime_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 tvg-id="myy" tvg-logo="https://iptvx.one/picons/myy.png" group-title="⚡Познавательные", МЫ
+https://live-mirror-18.ott.tricolor.tv/dtv/id990_MSKSG-PVR-1--We_HD/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 tvg-id="era" tvg-logo="http://i121.fastpic.org/big/2023/0516/82/abf0c600f233693a715cae61eefa2582.png" group-title="⚡Познавательные", Эра
+http://stream-msk-05.ott.tricolor.tv/dtv/id630_MSKSG-PVR-1--Channel_LIVE3/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные", Зал суда
+http://stream-msk-11.ott.tricolor.tv/dtv/id699_MSKSG-PVR-1--Zal_suda/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные", Авто 24
+http://mfe02.cliptv.az/dash/Avto_Plus_SDngbg23480d.ism/playlist.mpd
+
+#EXTINF:-1 group-title="⚡Познавательные", Авто плюс
+http://185.161.224.211/dash/Avto_Plus_SDngbg23480d.ism/playlist.mpd
+
+#EXTINF:-1 group-title="⚡Познавательные", Драйв
+http://185.46.16.239:8000/Drayv
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="360-podmoskovie", 360 ru
+https://stream-msk-16.ott.tricolor.tv/dtv/id941_MSKSG-PVR-1--Telekanal_360_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="travel-adventure", Travel+Adventure
+https://live-mirror-19.ott.tricolor.tv/dtv/id1019_MSKSG-PVR-1--TravelplusAdventure_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные", TRAVEL channel
+https://river-3-378.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/El8vpKEkAPPJHC_v-DfSFg/1797157823/4196566bc9c3b7b854074ad1a9a2db36/1080p_stream.m3u8
+
+
+#EXTINF:-1 group-title="⚡Познавательные", Мир вокруг
+http://stream-msk-07.ott.tricolor.tv/dtv/id616_MSKSG-PVR-1--Mir_vokrug_HD/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные", Живая Планета
+https://stream-msk-05.ott.tricolor.tv:443/dtv/id267_MSKSG-PVR-1--Zhivaya_Planeta/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные", Телепутешествия
+https://stream-msk-04.ott.tricolor.tv:443/dtv/id154_MSKSG-PVR-1--Telepyt/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="Приключения", Приключения HD
+http://stream-msk-04.ott.tricolor.tv/dtv/id158_MSKSG-PVR-1--HD_Teletr/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные", Глазами туриста HD
+
+#EXTINF:-1 group-title="⚡Познавательные", Зал 24 (По горам - по полям)
+https://live-mirror-18.ott.tricolor.tv/dtv/id1012_MSKSG-PVR-1--Kinozal24_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="CGTN-Русский", CGTN русский
+http://stream-msk-05.ott.tricolor.tv/dtv/id656_MSKSG-PVR-1--CGTN_Rus/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="CGTN-Русский", CGTN русский HD
+https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="VIJU HISTORY", 
+http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="VIJU HISTORY", VIJU HISTORY
+http://45.146.165.179:8080/hls.php?c=154ee137
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="VIJU HISTORY", viju History
+https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/tracks-v1a1a2l1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные",HISTORY
+http://de1.plist.link:3355/FGfpnUmovVu9432/index.m3u8?token=7LO7cdTWNP71bg9jr81xWIcIeDIRjs7-FRjL82eGiO2g2J1Q-sG4kmAavfgcPpi-.tg6457680141
+
+#EXTINF:-1 group-title="⚡Познавательные",HISTORY 2
+http://95.67.12.81:10620
+
+#EXTINF:-1 group-title="⚡Познавательные",HISTORY 2
+http://de1.plist.link:3355/FGfpnUmovVu6433/index.m3u8?token=7LO7cdTWNP71bg9jr81xWBd3uAU156q-kHzRzNpA9fapNeeanzMDCtwXz3pkOa4N.tg6457680141
+
+#EXTINF:-1 group-title="⚡Познавательные", Viju Nature
+https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/tracks-v1a1a2l1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Viju Nature
+http://45.146.165.179:8080/hls.php?c=50f71006
+
+#EXTINF:-1 group-title="⚡Познавательные", Viju Nature HD
+http://de1.plist.link:3355/FGfpnUmovVu8012/index.m3u8?token=oYHLnks0X_7VBji5gzX9LZW4Zm8mIQZllkSLlfaKrWNuDXYtdgUmV86XDJJHL_-p.tg6457680141
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://epg.iptvx.one/picons/viasat-explore.png",viju Explore HD
+https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные",Viju+ Planet HD
+https://tinyurl.com/25zsro3a
+
+#EXTINF:-1 group-title="⚡Познавательные",Viju+ Planet
+http://45.146.165.179:8080/hls.php?c=n425cc263
+
+#EXTINF:-1 group-title="⚡Познавательные",Аква ТВ HD
+http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные",ZooПарк
+http://178.134.1.158:8081/zoopark/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", CURIOSITY STREAM HD
+http://de1.plist.link:3355/FGfpnUmovVu02795/index.m3u8?token=7LO7cdTWNP71bg9jr81xWM6whPrJ0Lh0zltCvUKveWvSyV0xdNxl8P4aP5dd5ga2.tg6457680141
+
+#EXTINF:-1 group-title="⚡Познавательные",Terra Incognita
+http://stitch.teletarget.ru/vintera/terra/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://epg.iptvx.one/picons/terra-inkognita.png",Terra Inkognita HD
+http://178.124.153.123:44400/terra
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/ZxUjCpF.png",Terra HD
+http://de1.plist.link:3355/FGfpnUmovVu210005/index.m3u8?token=7LO7cdTWNP71bg9jr81xWIWAXp7CFK4jjC3yTEZRuiZrj6D8BW4Bb3cljIThqf9E.tg6457680141
+
+#EXTINF:-1 group-title="⚡Познавательные", Техно 24
+http://stream-msk-03.ott.tricolor.tv/dtv/id283_MSKSG-PVR-1--Tehno24/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные",TLC HD
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:F0:AA:B5&stream=1031913&extension=ts&play_token=qLdtpzSnif
+
+#EXTINF:-1 group-title="⚡Познавательные",TLC
+https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=zt8mwMb_91hEPnheOrmrYA&e=2088544021&scheme=https
+
+#EXTINF:-1 tvg-name="National Geographic HD",National Geographic HD
+https://river-3-329.rtbcdn.ru/stream/genetta-406.ntv.rutube.ru/dkoe75TaG47CzcZVfy6gEQ/1797157710/2619fc295c16585ef018041d88f14db0/1080p_stream.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные",NAT GEO WILD
+http://45.146.165.179:8080/hls.php?c=px02225
+
+#EXTINF:-1 group-title="⚡Познавательные",NAT GEO WILD
+http://tv.fm7.pp.ru/p9/7fec12a3178f6ba7efb5a453c/video.m3u8?token=7bsegsmudc
+
+#EXTINF:-1 group-title="⚡Познавательные",ID Xtra
+https://river-3-330.rtbcdn.ru/stream/genetta-404.ntv.rutube.ru/h3raQ2OhvvzULWuPfOIEMA/1797157431/a91d58870b9a0d23b2309d020ac4b354/1080p_stream.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",National Geographic Wild
+http://hls127.freeott.top:8080/Nat_Geo_Wild_SD/video.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="discovery-channel", Discovery Channel HD
+https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=MqmnuycCqQR4ht1hdo8u1A&e=2095765951&scheme=https
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="http://only4.tv/ch/801.png", Animal Planet HD
+https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=oze30Q2MFL1ipF1AyWna7g&e=2088589582&scheme=https
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="http://only4.tv/ch/801.png", Animal Planet
+https://stream8.cinerama.uz/1043/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="voprosy-i-otvety" tvg-logo="https://www.cableman.ru/sites/default/files/voprosy_i_otvety.png",Вопросы и ответы
+http://stream8.cinerama.uz/1429/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Поехали!
+https://stream-msk-05.ott.tricolor.tv:443/dtv/id367_MSKSG-PVR-1--Poehali/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="http://epg.one/img/2456.png", Кто есть кто
+http://45.146.165.179:8080/hls.php?c=n4cba22f9
+
+#EXTINF:-1 group-title="⚡Познавательные", Моя Планета HD
+http://stream-msk-04.ott.tricolor.tv/dtv/id623_MSKSG-PVR-1--Moya_Planeta_HD/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/ISJzQGP.png", Домашние животные
+https://s1.iptv-24.net/1426/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="morskoy", Моя стихия
+https://stream-msk-16.ott.tricolor.tv/dtv/id930_MSKSG-PVR-1--MyStihiya/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 tvg-id="eureka-hd" group-title="⚡Познавательные",Первый Космический HD
+http://stream-msk-03.ott.tricolor.tv/dtv/id159_MSKSG-PVR-1--HD_Eureka/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="nano-hd", Nano HD
+https://stream-msk-13.ott.tricolor.tv/dtv/id671_MSKSG-PVR-1--Nano_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные", Живая природа HD
+https://stream8.cinerama.uz/1411/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", 365 ДНЕЙ
+https://stream8.cinerama.uz/1242/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="ocean-tv", Ocean TV
+https://stream-msk-09.ott.tricolor.tv/dtv/id872_MSKSG-PVR-1--OCEAN_TV/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 tvg-id="pervy-vegetariansky" group-title="⚡Познавательные", Первый вегетарианский
+http://45.146.165.179:8080/hls.php?c=n1a1d83b3
+
+#EXTINF:-1 group-title="⚡Познавательные", Оружие
+https://stream-msk-08.ott.tricolor.tv:443/dtv/id369_MSKSG-PVR-1--Oruzhie/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="arsenaltv", Арсенал HD
+https://stream-msk-03.ott.tricolor.tv:443/dtv/id634_MSKSG-PVR-1--Arsenal_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="centralnoye-tv" , ЦТВ
+https://stream-msk-11.ott.tricolor.tv/dtv/id654_MSKSG-PVR-1--Centralnoe_TV/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные", Дикая рыбалка HD
+http://45.146.165.179:8080/hls.php?c=nf805e6c
+
+#EXTINF:-1 group-title="⚡Познавательные", ДИКАЯ ОХОТА HD
+http://45.146.165.179:8080/hls.php?c=n451d7c8d
+
+#EXTINF:-1 group-title="⚡Познавательные", ДИКАЯ ОХОТА HD
+http://de1.plist.link:3355/FGfpnUmovVu5449/index.m3u8?token=oYHLnks0X_7VBji5gzX9LbAgH9IaHd7spKi2VyVO1DRHnl00JeGd75e7pIsXfPf6.tg6457680141
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="oxota-i-rybalka", Охота и рыбалка
+http://45.146.165.179:8080/hls.php?c=n2085baab
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="oxota-i-rybalka", РЫБАЛКА И ОХОТА HD
+
+
+#EXTINF:-1 group-title="⚡Познавательные", Дикий
+http://hls127.freeott.top:8080/Dikiy/video.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="Охотник и рыболов HD", Охотник и рыболов HD
+http://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=HD_Oh_Rbl.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="Охотник и Рыболов Int ", Охотник и рыболов International
+https://stream-msk-14.ott.tricolor.tv:443/dtv/id614_MSKSG-PVR-1--Ohotnik_i_ryb_int_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные", Рыболов
+https://stream-msk-13.ott.tricolor.tv/dtv/id665_MSKSG-PVR-1--Rybalov/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="nasha-tema" tvg logo"https://epgx.site/p/nasha-tema.png", Наша тема HD
+https://stream-msk-04.ott.tricolor.tv/dtv/id590_MSKSG-PVR-1--Nasha_Tema/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные", В мире животных HD
+https://stream-msk-04.ott.tricolor.tv/dtv/id160_MSKSG-PVR-1--HD_Anim_Fam/02/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 tvg-id="lapki-live" group-title="⚡Познавательные", Лапки Live
+https://stream-msk-14.ott.tricolor.tv/dtv/id926_MSKSG-PVR-1--LapkiLive/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные", История
+http://stream-msk-04.ott.tricolor.tv/dtv/id259_MSKSG-PVR-1--Istoriya/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg", 555 Hunt Fishing TV
+http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg", 555 Hunt Fishing TV HD
+http://193.169.178.29:8081/podsekaiTV/chanelHD1080/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Точка отрыва
+https://flussonic.mkpnet.ru/tv-025f6f42ae5bcfc6/video.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Galaxy TV
+
+
+#EXTINF:-1 group-title="⚡Познавательные", Красная линия
+https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="nauka-20" group-title="⚡Познавательные", Наука 2.0 HD
+http://stream-msk-10.ott.tricolor.tv/dtv/id653_MSKSG-PVR-1--Nauka_HD/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 tvg-id="zootv" group-title="⚡Познавательные", Зоо ТВ
+https://stream-msk-04.ott.tricolor.tv:443/dtv/id152_MSKSG-PVR-1--Zoo_TV/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="teatr", Театр
+http://45.146.165.179:8080/hls.php?c=32ca7f8c
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="rus-hualiang-tv", Китай ТВ HD
+
+
+#EXTINF:-1 group-title="⚡Познавательные", Большая Азия
+http://stream-msk-05.ott.tricolor.tv/dtv/id690_MSKSG-PVR-1--Big_Asia/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="doktor", Доктор
+https://stream-msk-14.ott.tricolor.tv/dtv/id936_MSKSG-PVR-1--Doktor_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="HD Life", Точка.рф
+https://s1.iptv-24.net/1222/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", 5 Minute Crafts (VPN)
+https://tinyurl.com/mrx4kref?.m3u8
+#EXTINF:-1 group-title="⚡Познавательные", 5 Minute Crafts (VPN)
+https://soul-5mincrafteng-rakuten.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", BBC Earth (VPN)
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Wired 2 Fish (VPN)
+https://linear-80.frequency.stream/dist/plex/80/hls/master/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", BBC Top Gear (VPN)
+https://amg00793-amg00793c5-xumo-us-2664.playouts.now.amagi.tv/bbcstudios-bbctopgear8min-all/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", Waterbear (VPN)
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01415-waterbearnetwor-waterbear-samsungnl/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlXy1NYRPkPxhVPPQbdNBS8u9c-UzbtqZXiA&s", CraftsyTV
+https://linear-492.frequency.stream/dist/xumo/492/hls/master/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy0pUPcDReE0yy0vx8EAuGOlFT8a92tdXOYg&s", Nature Time
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00090-blueantllc-lovenatureau-fetchtvau/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg", Real Wild
+https://lds-realwild-rakuten.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg", Hell's Kitchen
+https://itv-hellskitchen-rakuten.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", infast tv
+https://amg00861-terninternation-lifestyle-samsungau-kdlyy.amagi.tv/playlist/amg00861-terninternation-lifestyle-samsungau/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg",Samnaun TV
+http://streaming12.huberwebmedia.at/LiveApp/streams/livestream.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg",ANIMAUX
+http://151.80.18.177:8080/Animaux/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/YhFFxlE.png" tvg-id="no_epg",bon appétit
+https://bonappetit-samsung.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/B45qcQX.png" tvg-id="no_epg",Jordan Kitchen
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/xP7Ehn8.png" tvg-id="no_epg",Tastemade
+https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/xP7Ehn8.png" tvg-id="no_epg",Tastemade
+https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/playlist/rakutenAA-tm-intl-aus-rakuten-eu/playlist.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg",Fun Roads
+http://104.143.4.5:2080/funroads.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/044/619/869/small/digital-illustration-of-a-male-journalist-with-a-camera-on-a-tripod-poised-for-reporting-png.png", Vlog Style 4K
+https://rpn3.bozztv.com/dvrfl07/ushba47/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://static.vecteezy.com/system/resources/previews/055/610/963/non_2x/quantum-computing-icon-featuring-complex-particles-digital-art-technology-landscape-vibrant-environment-free-png.png", Tehno Art
+https://rpn3.bozztv.com/dvrfl07/ushba49/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/seven-logo-svg-vector.svg", 7SR
+https://rpn3.bozztv.com/dvrfl07/ushba48/index.m3u8
+
+#EXTINF:-1 group-title="⚡Познавательные", #КтоКуда
+
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbIadMIkuVUBMTs-QOPX3jCKqWymAX9Aa__aENlce8Fh3X5CnDo6JYONs&s=10", Обучалка 1
+https://rpn3.bozztv.com/dvrfl07/ushba74/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://www.dropbox.com/scl/fi/eg7pb0yhhnnytbg6jvdnv/MusScool_KizugTV.png?rlkey=unrmp6wc109r2a3rhsi8xakvq&st=61nx3djx&dl=1", Обучалка 2
+https://rpn3.bozztv.com/dvrfl07/ushba95/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="⚡Познавательные" tvg-id="no_epg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREmUk9A_WFQFRJuF8iwl9tIq40sxJFnHazHqNiHPE3m0HeB4kefPntZ8TY&s=10",Village Cooking Channel
+https://rpn3.bozztv.com/dvrfl07/ushba-t10/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="⚡Познавательные" tvg-logo="https://i.imgur.com/15a9pG9.png" tvg-id="no_epg",Chef Champion
+https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
+
+
 
 #EXTINF:-1 group-title="Детские фильмы и сказки👶",Варвара-краса длинная коса (1969)
 https://o3.anwap.be/ohls/1YdJpvW5Izj2kMh3IiYw2g/1698545567/Varvara-krasa_dlinnaya_kosa-20882_(anwap.org).m3u8
