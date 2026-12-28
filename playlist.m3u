@@ -6463,379 +6463,379 @@ https://tinyurl.com/26keya2m
 #EXTINF:-1 group-title="⚽️ Sport" tvg-logo="http://ru1.plist.link/plepg/img/channels/2489.png?6a8f48aaec520",Polsat Sport 3 HD
 https://tinyurl.com/2d8u9tku
 
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал
+#EXTINF:-1 group-title="📡 Эфирные",Первый канал
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Россия 1
+#EXTINF:-1 group-title="📡 Эфирные",Россия 1
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",НТВ
+#EXTINF:-1 group-title="📡 Эфирные",НТВ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Матч!
+#EXTINF:-1 group-title="📡 Эфирные",Матч!
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-id="moskva-24",Москва 24
+#EXTINF:-1 group-title="📡 Эфирные" tvg-id="moskva-24",Москва 24
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_MOSKOV24/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-id="doverie",Москва. Доверие
+#EXTINF:-1 group-title="📡 Эфирные" tvg-id="doverie",Москва. Доверие
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Мир
+#EXTINF:-1 group-title="📡 Эфирные",Мир
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Домашний
+#EXTINF:-1 group-title="📡 Эфирные",Домашний
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Звезда
+#EXTINF:-1 group-title="📡 Эфирные",Звезда
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Ю
+#EXTINF:-1 group-title="📡 Эфирные",Ю
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Че!
+#EXTINF:-1 group-title="📡 Эфирные",Че!
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТНТ4
+#EXTINF:-1 group-title="📡 Эфирные",ТНТ4
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТНТ
+#EXTINF:-1 group-title="📡 Эфирные",ТНТ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТВ3
+#EXTINF:-1 group-title="📡 Эфирные",ТВ3
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТВ Центр
+#EXTINF:-1 group-title="📡 Эфирные",ТВ Центр
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Суббота!
+#EXTINF:-1 group-title="📡 Эфирные",Суббота!
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-id="sankt-peterburg",Санкт-Петербург
+#EXTINF:-1 group-title="📡 Эфирные" tvg-id="sankt-peterburg",Санкт-Петербург
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",СТС Love
+#EXTINF:-1 group-title="📡 Эфирные",СТС Love
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",СТС
+#EXTINF:-1 group-title="📡 Эфирные",СТС
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Россия К
+#EXTINF:-1 group-title="📡 Эфирные",Россия К
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Россия 24
+#EXTINF:-1 group-title="📡 Эфирные",Россия 24
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",РЕН ТВ
+#EXTINF:-1 group-title="📡 Эфирные",РЕН ТВ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Пятница
+#EXTINF:-1 group-title="📡 Эфирные",Пятница
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ОТР
+#EXTINF:-1 group-title="📡 Эфирные",ОТР
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Муз ТВ
+#EXTINF:-1 group-title="📡 Эфирные",Муз ТВ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Известия
+#EXTINF:-1 group-title="📡 Эфирные",Известия
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-id="lot-47",Лен ТВ 24
+#EXTINF:-1 group-title="📡 Эфирные" tvg-id="lot-47",Лен ТВ 24
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_LENTVSD/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",2x2
+#EXTINF:-1 group-title="📡 Эфирные",2x2
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",2x2 (+2)
+#EXTINF:-1 group-title="📡 Эфирные",2x2 (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",2x2 (+4)
+#EXTINF:-1 group-title="📡 Эфирные",2x2 (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",2x2 (+7)
+#EXTINF:-1 group-title="📡 Эфирные",2x2 (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Домашний +2
+#EXTINF:-1 group-title="📡 Эфирные",Домашний +2
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Домашний +4
+#EXTINF:-1 group-title="📡 Эфирные",Домашний +4
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Домашний +7
+#EXTINF:-1 group-title="📡 Эфирные",Домашний +7
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Звезда (+2)
+#EXTINF:-1 group-title="📡 Эфирные",Звезда (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Звезда (+4)
+#EXTINF:-1 group-title="📡 Эфирные",Звезда (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Звезда (+7)
+#EXTINF:-1 group-title="📡 Эфирные",Звезда (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",МУЗ ТВ (+2)
+#EXTINF:-1 group-title="📡 Эфирные",МУЗ ТВ (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",МУЗ ТВ (+4)
+#EXTINF:-1 group-title="📡 Эфирные",МУЗ ТВ (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",МУЗ ТВ (+7)
+#EXTINF:-1 group-title="📡 Эфирные",МУЗ ТВ (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Мир +2
+#EXTINF:-1 group-title="📡 Эфирные",Мир +2
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Мир +4
+#EXTINF:-1 group-title="📡 Эфирные",Мир +4
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Мир +7
+#EXTINF:-1 group-title="📡 Эфирные",Мир +7
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://iptvx.one/icn/ntv-white.png",НТВ (+1)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://iptvx.one/icn/ntv-white.png",НТВ (+1)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_NTV/variant.m3u8?version=2
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",НТВ (+2)
+#EXTINF:-1 group-title="📡 Эфирные",НТВ (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",НТВ (+4)
+#EXTINF:-1 group-title="📡 Эфирные",НТВ (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",НТВ (+7)
+#EXTINF:-1 group-title="📡 Эфирные",НТВ (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://toplogos.ru/images/logo-otr.png",ОТР (+2)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://toplogos.ru/images/logo-otr.png",ОТР (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-ural-krg-htlive.cdn.ngenix.net/hls/CH_R01_OTR_RTRS_KURG/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://toplogos.ru/images/logo-otr.png",ОТР (+4)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://toplogos.ru/images/logo-otr.png",ОТР (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_OTR_ABKN/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал
+#EXTINF:-1 group-title="📡 Эфирные",Первый канал
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_NN_1TV/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал (+8)
+#EXTINF:-1 group-title="📡 Эфирные",Первый канал (+8)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_8/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал +1
+#EXTINF:-1 group-title="📡 Эфирные",Первый канал +1
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_1TV/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал +2
+#EXTINF:-1 group-title="📡 Эфирные",Первый канал +2
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал +3
+#EXTINF:-1 group-title="📡 Эфирные",Первый канал +3
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R03_OTT_SIB_OMSK_1TV_OMSKOBL/variant.m3u8?version=2
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал +4
+#EXTINF:-1 group-title="📡 Эфирные",Первый канал +4
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал +5
+#EXTINF:-1 group-title="📡 Эфирные",Первый канал +5
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_5/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал +6
+#EXTINF:-1 group-title="📡 Эфирные",Первый канал +6
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_6/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Пятница! (+2)
+#EXTINF:-1 group-title="📡 Эфирные",Пятница! (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Пятница! (+4)
+#EXTINF:-1 group-title="📡 Эфирные",Пятница! (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Пятница! +7
+#EXTINF:-1 group-title="📡 Эфирные",Пятница! +7
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Пятый канал
+#EXTINF:-1 group-title="📡 Эфирные",Пятый канал
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Пятый канал (+2)
+#EXTINF:-1 group-title="📡 Эфирные",Пятый канал (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Пятый канал +4
+#EXTINF:-1 group-title="📡 Эфирные",Пятый канал +4
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Пятый канал +7
+#EXTINF:-1 group-title="📡 Эфирные",Пятый канал +7
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",РБК ТВ
+#EXTINF:-1 group-title="📡 Эфирные",РБК ТВ
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://online.video.rbc.ru/online/rbctv_576p/index.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Рен ТВ (+2)
+#EXTINF:-1 group-title="📡 Эфирные",Рен ТВ (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Рен ТВ (+4)
+#EXTINF:-1 group-title="📡 Эфирные",Рен ТВ (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://i.pinimg.com/474x/75/1b/72/751b72e2e83385ca05a158ab6ef9a72d.jpg",Рен ТВ +7
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://i.pinimg.com/474x/75/1b/72/751b72e2e83385ca05a158ab6ef9a72d.jpg",Рен ТВ +7
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Россия 1 (+1)
+#EXTINF:-1 group-title="📡 Эфирные",Россия 1 (+1)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R04_OTT_VLG_SARATOV_ROSSIA1/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://iptvx.one/picons/rossia1-pl2.png",Россия 1 (+2)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://iptvx.one/picons/rossia1-pl2.png",Россия 1 (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Россия 1 (+3)
+#EXTINF:-1 group-title="📡 Эфирные",Россия 1 (+3)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_OMSK_ROSSIA1_OMSKOBL/variant.m3u8?version=2
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/6-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%A2%D0%A0.svg/330px-6-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%A2%D0%A0.svg.png",Россия 1 (+4)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/6-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%A2%D0%A0.svg/330px-6-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%A2%D0%A0.svg.png",Россия 1 (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/6-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%A2%D0%A0.svg/330px-6-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%A2%D0%A0.svg.png",Россия 1 (+6)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/6-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%A2%D0%A0.svg/330px-6-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%A2%D0%A0.svg.png",Россия 1 (+6)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-sib-chita-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA1_ZK/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/7-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F.svg/2560px-7-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F.svg.png",Россия 1 (+9)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/7-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F.svg/2560px-7-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F.svg.png",Россия 1 (+9)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://s14131.cdn.ngenix.net/hls/CH_R41_OTT_DV_KAM_ROSSIA1/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/7-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F.svg/2560px-7-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F.svg.png",Россия 1 (+5)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/7-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F.svg/2560px-7-%D0%B9_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F.svg.png",Россия 1 (+5)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_UUDE_ROSSIA1_ULAN/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Россия К +2
+#EXTINF:-1 group-title="📡 Эфирные",Россия К +2
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Россия К +4
+#EXTINF:-1 group-title="📡 Эфирные",Россия К +4
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Россия К +7
+#EXTINF:-1 group-title="📡 Эфирные",Россия К +7
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",СТС (+2)
+#EXTINF:-1 group-title="📡 Эфирные",СТС (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",СТС (+4)
+#EXTINF:-1 group-title="📡 Эфирные",СТС (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",СТС (+7)
+#EXTINF:-1 group-title="📡 Эфирные",СТС (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",СТС Love (+2)
+#EXTINF:-1 group-title="📡 Эфирные",СТС Love (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",СТС Love (+4)
+#EXTINF:-1 group-title="📡 Эфирные",СТС Love (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Спас
+#EXTINF:-1 group-title="📡 Эфирные",Спас
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Суббота! (+2)
+#EXTINF:-1 group-title="📡 Эфирные",Суббота! (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Суббота! (+4)
+#EXTINF:-1 group-title="📡 Эфирные",Суббота! (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Суббота! (+7)
+#EXTINF:-1 group-title="📡 Эфирные",Суббота! (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТВ 3 (+7)
+#EXTINF:-1 group-title="📡 Эфирные",ТВ 3 (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТВ Центр +2
+#EXTINF:-1 group-title="📡 Эфирные",ТВ Центр +2
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТВ Центр +4
+#EXTINF:-1 group-title="📡 Эфирные",ТВ Центр +4
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТВ Центр +7
+#EXTINF:-1 group-title="📡 Эфирные",ТВ Центр +7
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТВ3 (+2)
+#EXTINF:-1 group-title="📡 Эфирные",ТВ3 (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТВ3 (+4)
+#EXTINF:-1 group-title="📡 Эфирные",ТВ3 (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТНТ (+2)
+#EXTINF:-1 group-title="📡 Эфирные",ТНТ (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТНТ (+4)
+#EXTINF:-1 group-title="📡 Эфирные",ТНТ (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТНТ (+7)
+#EXTINF:-1 group-title="📡 Эфирные",ТНТ (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТНТ4 (+2)
+#EXTINF:-1 group-title="📡 Эфирные",ТНТ4 (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТНТ4 (+4)
+#EXTINF:-1 group-title="📡 Эфирные",ТНТ4 (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",ТНТ4 (+7)
+#EXTINF:-1 group-title="📡 Эфирные",ТНТ4 (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Че! (+2)
+#EXTINF:-1 group-title="📡 Эфирные",Че! (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Че! (+4)
+#EXTINF:-1 group-title="📡 Эфирные",Че! (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Че! (+7)
+#EXTINF:-1 group-title="📡 Эфирные",Че! (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Ю +2
+#EXTINF:-1 group-title="📡 Эфирные",Ю +2
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_U_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Ю +4
+#EXTINF:-1 group-title="📡 Эфирные",Ю +4
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Ю +7
+#EXTINF:-1 group-title="📡 Эфирные",Ю +7
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Домашний +2
+#EXTINF:-1 group-title="📡 Эфирные",Домашний +2
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Домашний +4
+#EXTINF:-1 group-title="📡 Эфирные",Домашний +4
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Домашний +7
+#EXTINF:-1 group-title="📡 Эфирные",Домашний +7
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",НТВ (+1)
+#EXTINF:-1 group-title="📡 Эфирные",НТВ (+1)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_NTV/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал (-1)
+#EXTINF:-1 group-title="📡 Эфирные",Первый канал (-1)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R03_1TV_KLNG/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Первый канал (+2)
+#EXTINF:-1 group-title="📡 Эфирные",Первый канал (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (-1)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (-1)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-nw-klgr-htlive.cdn.ngenix.net/hls/CH_R04_OTT_NW_KLGR_ROSSIA1/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (+1)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (+1)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R04_OTT_VLG_SARATOV_ROSSIA1/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (+2)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (+3)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (+3)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_OMSK_ROSSIA1_OMSKOBL/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (+4)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (+5)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png",Россия 1 (+5)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_UUDE_ROSSIA1_ULAN/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="http://kusa.k-itv.ru/wp-content/uploads/2016/08/sts2_love.jpg",СТС Love (+2)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="http://kusa.k-itv.ru/wp-content/uploads/2016/08/sts2_love.jpg",СТС Love (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="http://kusa.k-itv.ru/wp-content/uploads/2016/08/sts2_love.jpg",СТС Love (+4)
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="http://kusa.k-itv.ru/wp-content/uploads/2016/08/sts2_love.jpg",СТС Love (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Супер (+2)
+#EXTINF:-1 group-title="📡 Эфирные",Супер (+2)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Супер (+4)
+#EXTINF:-1 group-title="📡 Эфирные",Супер (+4)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺",Супер (+7)
+#EXTINF:-1 group-title="📡 Эфирные",Супер (+7)
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_7/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://iptvx.one/picons/tvcentr-pl2.png",ТВ Центр +2
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://iptvx.one/picons/tvcentr-pl2.png",ТВ Центр +2
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_2/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://iptvx.one/picons/tvcentr-pl4.png",ТВ Центр +4
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://iptvx.one/picons/tvcentr-pl4.png",ТВ Центр +4
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_4/variant.m3u8
-#EXTINF:-1 group-title="1- Федеральные 🇷🇺 🇷🇺 🇷🇺" tvg-logo="https://iptvx.one/picons/tvcentr-pl7.png",ТВ Центр +7
+#EXTINF:-1 group-title="📡 Эфирные" tvg-logo="https://iptvx.one/picons/tvcentr-pl7.png",ТВ Центр +7
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_7/variant.m3u8
 
