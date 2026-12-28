@@ -6010,7 +6010,7 @@ http://tv.bcumedia.pro/f1ce0b00de0691d3f8108a5f1674bde9/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/a745cc266d5be5240267cfee33c2f42d/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="FX Life" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/a6e9e474c03904bd77d13bfec33aa472.png?d=1797255063" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/a6e9e474c03904bd77d13bfec33aa472/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",FX Life HD
 http://tv.bcumedia.pro/a6e9e474c03904bd77d13bfec33aa472/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Go3 Films HD" group-title="Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/20d748d08708f7d8362d4cb4361a714c.png?d=1797337867" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/20d748d08708f7d8362d4cb4361a714c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Go3 Films HD
+#EXTINF:-1 tvg-id="Go3 Films HD" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/20d748d08708f7d8362d4cb4361a714c.png?d=1797337867" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/20d748d08708f7d8362d4cb4361a714c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Go3 Films HD
 http://tv.bcumedia.pro/20d748d08708f7d8362d4cb4361a714c/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Hollywood" group-title="🎬 Кино и сериалы" tvg-logo="https://bcumedia.pro/storage/images/channels/7e9cfe0cd6709c5c62bb2ba820c6501d.png?d=1726812021" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/7e9cfe0cd6709c5c62bb2ba820c6501d/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Hollywood
 http://tv.bcumedia.pro/7e9cfe0cd6709c5c62bb2ba820c6501d/video.m3u8?token=z68cdxrqxk
@@ -6384,7 +6384,7 @@ http://tv.bcumedia.pro/0847d13a08602614bb6b7822e5e1cb38/video.m3u8?token=z68cdxr
 http://tv.bcumedia.pro/0b52cbe5ac8b84d060f9f8ab32625945/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Наука HD" group-title="🧠 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/fb7f0d9c3a8021ccb97dd8b6b4a6d9c2.png?d=1792084881" catchup-days="0",Наука HD
 http://tv.bcumedia.pro/fb7f0d9c3a8021ccb97dd8b6b4a6d9c2/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Наша Сибирь 4K" group-title="Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/95486cc811340f8fed6c541a8894b769.png?d=1793974265" catchup-days="0",Наша Сибирь 4K
+#EXTINF:-1 tvg-id="Наша Сибирь 4K" group-title="🧠 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/95486cc811340f8fed6c541a8894b769.png?d=1793974265" catchup-days="0",Наша Сибирь 4K
 http://tv.bcumedia.pro/95486cc811340f8fed6c541a8894b769/video.m3u8?token=z68cdxrqxk
 #EXTINF:-1 tvg-id="Наша Сибирь HD" group-title="🧠 Познавательные" tvg-logo="https://bcumedia.pro/storage/images/channels/b2c1f2109d9a7f657e7b33deebb7b261.png?d=1792243820" catchup-days="0",Наша Сибирь HD
 http://tv.bcumedia.pro/b2c1f2109d9a7f657e7b33deebb7b261/video.m3u8?token=z68cdxrqxk
