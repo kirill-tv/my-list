@@ -12000,6 +12000,8 @@ http://217.114.43.113:8080/channel/n1beac000/index.m3u8?q=18335474e221f538071bcd
 
 
 
+
+
 #EXTM3U url-tvg="http://epg.iptvcinema.ru/epg.gz" refresh="3600"
 #EXTINF:0  tvg-id="NEXTBlaze"  tvg-name="NEXT Blaze" tvg-logo="https://iptvcinema.ru/channels/next_blaze.png",NEXT Blaze
 #EXTGRP:NEXT Media
@@ -13393,24 +13395,6 @@ http://cdn.iptvcinema.ru/lb1/pyos/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0P
 #EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="НТВ Скорая помощь" tvg-logo="https://iptvcinema.ru/channels/ntvskorayapomosh.png",НТВ Скорая помощь
 #EXTGRP:Другие Кинозалы
 http://cdn.iptvcinema.ru/lb1/skorayapomosh/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0   tvg-name="Смотрим 100% Детское" tvg-logo="https://iptvcinema.ru/channels/100detskoe.png",Смотрим 100% Детское
-#EXTGRP:Другие Кинозалы
-http://cdn.iptvcinema.ru/lb0/100_detskoe/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0   tvg-name="Смотрим 100% Классика" tvg-logo="https://iptvcinema.ru/channels/100classica.png",Смотрим 100% Классика
-#EXTGRP:Другие Кинозалы
-http://cdn.iptvcinema.ru/lb0/100_classic/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0   tvg-name="Смотрим 100% Любовь" tvg-logo="https://iptvcinema.ru/channels/100love.png",Смотрим 100% Любовь
-#EXTGRP:Другие Кинозалы
-http://cdn.iptvcinema.ru/lb0/100_love/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0   tvg-name="Смотрим 100% Мужское" tvg-logo="https://iptvcinema.ru/channels/100muzhskoe.png",Смотрим 100% Мужское
-#EXTGRP:Другие Кинозалы
-http://cdn.iptvcinema.ru/lb0/100_muzhskoe/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0   tvg-name="Смотрим 100% Праздник" tvg-logo="https://iptvcinema.ru/channels/100prazdnik.png",Смотрим 100% Праздник
-#EXTGRP:Другие Кинозалы
-http://cdn.iptvcinema.ru/lb0/100_prazdnik/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-#EXTINF:0   tvg-name="Смотрим 100% Факты" tvg-logo="https://iptvcinema.ru/channels/100facts.png",Смотрим 100% Факты
-#EXTGRP:Другие Кинозалы
-http://cdn.iptvcinema.ru/lb0/100_facts/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
 #EXTINF:0  tvg-id="cps-drama"  tvg-name="CPS Drama" tvg-logo="https://iptvcinema.ru/channels/cpsdrama.png",CPS Drama
 #EXTGRP:CPS
 http://cdn.iptvcinema.ru/cps_drama/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
@@ -14822,7 +14806,49 @@ http://cdn.iptvcinema.ru/lb0/cineman_cartoons_short/index.m3u8?token=Vm9samFuaW5
 #EXTGRP:CineMan
 http://cdn.iptvcinema.ru/lb0/cineman_voennieseriali/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
 #EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Просто Мария" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Просто Мария
-
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_prostomaria/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Хороший доктор" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Хороший доктор
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_gooddoctor/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Агенты Щ.И.Т." tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Агенты Щ.И.Т.
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_agent/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Викинги" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Викинги
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_vikings/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Комедия" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Комедия
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_comedy/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Гуфи и его команда" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Гуфи и его команда
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_guf/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Ретро комедии. Европа" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Ретро комедии. Европа
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_retroeu/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Ретро комедии. Америка" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Ретро комедии. Америка
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_retrousa/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Рабыня Изаура" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Рабыня Изаура
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_izaura/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Мировая классика" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Мировая классика
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_world/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Люди и животные" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Люди и животные
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_lyudi/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Топ Гир" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Топ Гир
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_topgear/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Между молотом и наковальней" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Между молотом и наковальней
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_molot/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Спартак" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Спартак
+#EXTGRP:Infinity
+http://cdn.iptvcinema.ru/lb0/inf_spartak/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Infinity: Клон" tvg-logo="https://iptvcinema.ru/channels/inf.png",Infinity: Клон
+#EXTGRP:Infinity
 http://cdn.iptvcinema.ru/lb0/inf_clone/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
 #EXTINF:0  tvg-id="kernel_timon_i_pumba"  tvg-name="Kernel TV Тимон и Пумба" tvg-logo="https://iptvcinema.ru/channels/kerneltimon.png",Kernel TV Тимон и Пумба
 #EXTGRP:Kernel TV
@@ -15485,10 +15511,6 @@ http://cdn.iptvcinema.ru/beetv_movies/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1Y
 #EXTGRP:VF
 http://cdn.iptvcinema.ru/lb0/vf_adventure/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
 #EXTINF:0  tvg-id="vf-anime"  tvg-name="VF Anime" tvg-logo="https://iptvcinema.ru/channels/vf-anime.png",VF Anime
-
-
-
-
 #EXTGRP:VF
 http://cdn.iptvcinema.ru/lb0/vf_anime/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
 #EXTINF:0  tvg-id="vf-arthouse"  tvg-name="VF Art house" tvg-logo="https://iptvcinema.ru/channels/vf-arthouse.png",VF Art house
@@ -16424,10 +16446,54 @@ http://cdn.iptvcinema.ru/cinex_serialy/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1
 #EXTINF:0  tvg-id="cinex-serial-ru"  tvg-name="CINEX Сериалы Россия" tvg-logo="https://iptvcinema.ru/channels/cinex_serialy_ru.png",CINEX Сериалы Россия
 #EXTGRP:CINEX
 http://cdn.iptvcinema.ru/cinex_serialy_ru/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
-
-
-
-
+#EXTINF:0  tvg-id="cinex-melodrama"  tvg-name="CINEX Мелодрама" tvg-logo="https://iptvcinema.ru/channels/cinex_melodrama.png",CINEX Мелодрама
+#EXTGRP:CINEX
+http://cdn.iptvcinema.ru/cinex_melodrama/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="cinex-sitkomy"  tvg-name="CINEX Ситкомы" tvg-logo="https://iptvcinema.ru/channels/cinex_sitkomy.png",CINEX Ситкомы
+#EXTGRP:CINEX
+http://cdn.iptvcinema.ru/cinex_sitkomy/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="cinex-serial-tr"  tvg-name="CINEX Турецкие сериалы" tvg-logo="https://iptvcinema.ru/channels/cinex_serialy_tr.png",CINEX Турецкие сериалы
+#EXTGRP:CINEX
+http://cdn.iptvcinema.ru/cinex_serialy_tr/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="cinex-hity-90-00"  tvg-name="CINEX Хиты 90-х и 2000-х" tvg-logo="https://iptvcinema.ru/channels/cinex_hity_90_00.png",CINEX Хиты 90-х и 2000-х
+#EXTGRP:CINEX
+http://cdn.iptvcinema.ru/cinex_hity_90_00/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="cinex-hbo"  tvg-name="CINEX HBO" tvg-logo="https://iptvcinema.ru/channels/cinex_hbo.png",CINEX HBO
+#EXTGRP:CINEX
+http://cdn.iptvcinema.ru/cinex_hbo/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="no_epg_cinema"  tvg-name="Christmas HD" tvg-logo="https://iptvcinema.ru/channels/pg_christmas.png",Christmas HD
+#EXTGRP:Premiere Group
+http://cdn.iptvcinema.ru/pg_christmas/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0   tvg-name="Смотрим 100% Детское" tvg-logo="https://iptvcinema.ru/channels/100detskoe.png",Смотрим 100% Детское
+#EXTGRP:Другие Кинозалы
+http://cdn.iptvcinema.ru/lb0/100_detskoe/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0   tvg-name="Смотрим 100% Классика" tvg-logo="https://iptvcinema.ru/channels/100classica.png",Смотрим 100% Классика
+#EXTGRP:Другие Кинозалы
+http://cdn.iptvcinema.ru/lb0/100_classic/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0   tvg-name="Смотрим 100% Любовь" tvg-logo="https://iptvcinema.ru/channels/100love.png",Смотрим 100% Любовь
+#EXTGRP:Другие Кинозалы
+http://cdn.iptvcinema.ru/lb0/100_love/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0   tvg-name="Смотрим 100% Мужское" tvg-logo="https://iptvcinema.ru/channels/100muzhskoe.png",Смотрим 100% Мужское
+#EXTGRP:Другие Кинозалы
+http://cdn.iptvcinema.ru/lb0/100_muzhskoe/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0   tvg-name="Смотрим 100% Праздник" tvg-logo="https://iptvcinema.ru/channels/100prazdnik.png",Смотрим 100% Праздник
+#EXTGRP:Другие Кинозалы
+http://cdn.iptvcinema.ru/lb0/100_prazdnik/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0   tvg-name="Смотрим 100% Факты" tvg-logo="https://iptvcinema.ru/channels/100facts.png",Смотрим 100% Факты
+#EXTGRP:Другие Кинозалы
+http://cdn.iptvcinema.ru/lb0/100_facts/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="smotrim-100-serial"  tvg-name="Смотрим 100% Сериал" tvg-logo="https://iptvcinema.ru/channels/100serial.png",Смотрим 100% Сериал
+#EXTGRP:Другие Кинозалы
+http://cdn.iptvcinema.ru/lb0/100_serial/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="smotrim-100-gorkogo"  tvg-name="Смотрим 100% Горького" tvg-logo="https://iptvcinema.ru/channels/100gorkovo.png",Смотрим 100% Горького
+#EXTGRP:Другие Кинозалы
+http://cdn.iptvcinema.ru/lb0/100_gorkogo/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="smotrim-100-k-odnomu"  tvg-name="Смотрим 100% К одному" tvg-logo="https://iptvcinema.ru/channels/100kodnomu.png",Смотрим 100% К одному
+#EXTGRP:Другие Кинозалы
+http://cdn.iptvcinema.ru/lb0/100_k_odnomu/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
+#EXTINF:0  tvg-id="smotrim-100-talkshow"  tvg-name="Смотрим 100% Ток-шоу" tvg-logo="https://iptvcinema.ru/channels/100tokshow.png",Смотрим 100% Ток-шоу
+#EXTGRP:Другие Кинозалы
+http://cdn.iptvcinema.ru/lb0/100_tok_show/index.m3u8?token=Vm9samFuaW58fFZtOXNhbUZ1YVc0PQ%3D%3D
 
 
 
