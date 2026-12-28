@@ -28681,3 +28681,375 @@ https://alpha.tv.online.tm/legacyhls/ch007_720/index.m3u8
 #EXTINF:-1 tvg-name="Yaslyk TV" group-title="🇹🇲 ТУРКМЕНИСТАН", Yaslyk TV
 #EXTGRP:🇹🇲 ТУРКМЕНИСТАН
 https://alpha.tv.online.tm/legacyhls/ch002_720/index.m3u8
+
+
+
+#EXTM3U
+#EXTINF:0 tvg-id="ch127" tvg-name="ch127" tvg-logo="http://hls.gd/images/chIcons/127.png" group-title="1. News/Новости" timeshift="3",RT HD
+http://ru3.hls.gd/ch127/mono.m3u8?token=gasanov.v2_nfw2iKhRsza7akNM2z9tdTsssAT1-Ng8XAdngkU-R_RSuQb5F_UjeNLQcDHWVnh-EgLQdVxZJuw
+#EXTINF:0 tvg-id="ch2117" tvg-name="ch2117" tvg-logo="http://hls.gd/images/chIcons/2117.png" group-title="1. News/Новости" timeshift="3",CNBC HD
+http://ru3.hls.gd/ch2117/mono.m3u8?token=gasanov.v2_RdfdBHGJCqloTqYsFhRWddonFgm6Q-96LdGJuATs-fDeKZ4eCNasShwXwzZZrT1dcSRKiM5JUdLl
+#EXTINF:0 tvg-id="ch498" tvg-name="ch498" tvg-logo="http://hls.gd/images/chIcons/498.png" group-title="1. News/Новости" timeshift="3",EuroNews
+http://ru3.hls.gd/ch498/mono.m3u8?token=gasanov.v2_NUR--vm4IhzmeVUA6AYJG9st8B1gUKO1cKuTogmoC9GQYZwS068BRSGKzYQZn7yUjR2UfiwKppM
+#EXTINF:0 tvg-id="ch499" tvg-name="ch499" tvg-logo="http://hls.gd/images/chIcons/499.png" group-title="1. News/Новости" timeshift="3",BBC World News Europe
+http://ru3.hls.gd/ch499/mono.m3u8?token=gasanov.v2_oz7NC9jFuItdYvLoXSMY8Nhwk6Q0w3frR3P2Rfb6lrHuIas48hwzKf1EgAfCPhNHgsPIJswQyJo
+#EXTINF:0 tvg-id="ch500" tvg-name="ch500" tvg-logo="http://hls.gd/images/chIcons/500.png" group-title="1. News/Новости" timeshift="3",CNN
+http://ru3.hls.gd/ch500/mono.m3u8?token=gasanov.v2_qxQsdWYOcXthGehFgwHhx5JlVv0vlk36j3Ibid5daTZelBn7KSsaFrKzwg-J0YmWQwhzUyh_MNM
+#EXTINF:0 tvg-id="ch2093" tvg-name="ch2093" tvg-logo="http://hls.gd/images/chIcons/2093.png" group-title="1. News/Новости" timeshift="3",FOX News HD
+http://ru3.hls.gd/ch2093/mono.m3u8?token=gasanov.v2_w934Q9pztC1uBXCpfmHGgnzlzxmSJ85oOJaUt_i1gpBuPa8_5fFpnFtu2ins4OMPqGKzh1MWeZv_
+#EXTINF:0 tvg-id="ch3319" tvg-name="ch3319" tvg-logo="http://hls.gd/images/chIcons/3319.png" group-title="1. News/Новости" timeshift="3",CGTN HD
+http://ru3.hls.gd/ch3319/mono.m3u8?token=gasanov.v2_V5tDwCto6q0JvUqxJUuWwQD9NngYnvjJPUUzmpSPN90Jubv8ZhJsHdnpkOVUUAITHdQbdcK_Glrb
+#EXTINF:0 tvg-id="ch1943" tvg-name="ch1943" tvg-logo="http://hls.gd/images/chIcons/1943.png" group-title="1. News/Новости" timeshift="0",Asharq News
+http://ru3.hls.gd/ch1943/mono.m3u8?token=gasanov.v2_t7dbPxe0AigWcpwKLgdyuBehm_T8n1W3NXP9zHLuhtpjbRPrRTWmSFv1g-UfWH2tykbJzw4RFgBN
+#EXTINF:0 tvg-id="ch1944" tvg-name="ch1944" tvg-logo="http://hls.gd/images/chIcons/1944.png" group-title="1. News/Новости" timeshift="0",France 24 EN
+http://ru3.hls.gd/ch1944/mono.m3u8?token=gasanov.v2_gxBuTBjIdosXr3GtplgcDhlgeegWEpa24Q-p8DdF7d0pEvGr09CiueV-BCTevseJI3PD8cR6RgLq
+#EXTINF:0 tvg-id="ch1945" tvg-name="ch1945" tvg-logo="http://hls.gd/images/chIcons/1945.png" group-title="1. News/Новости" timeshift="0",Al Jazeera
+http://ru3.hls.gd/ch1945/mono.m3u8?token=gasanov.v2_ZvYOPo2gkKFpTfDvOKqIvBWQkyNivOROi9ljhUFO9T-KzSfOmmkPmTCPoHVrx5y9nALP-ISTg_DH
+#EXTINF:0 tvg-id="ch1917" tvg-name="ch1917" tvg-logo="http://hls.gd/images/chIcons/1917.png" group-title="1. News/Новости" timeshift="3",Bloomberg TV
+http://ru3.hls.gd/ch1917/mono.m3u8?token=gasanov.v2_AR-yvB01S_DXEwMolTW76gNH3N79r4OaQTBnvglYCOSn-2-tGNPhlngEZrzadBLRlsAP0b0ajooo
+#EXTINF:0 tvg-id="ch1530" tvg-name="ch1530" tvg-logo="http://hls.gd/images/chIcons/1530.png" group-title="2. Azerbaijan" timeshift="7",AZ: ATV
+http://ru3.hls.gd/ch1530/mono.m3u8?token=gasanov.v2_K-yjiZFGg9gKyOIGrAD_bDhxwpIaxhCyOvTf45-_zjcVNEUBcPIei5rbp6OBtl-IL6qi_HHj9v0X
+#EXTINF:0 tvg-id="ch1696" tvg-name="ch1696" tvg-logo="http://hls.gd/images/chIcons/1696.png" group-title="2. Azerbaijan" timeshift="0",AZ: ATV Sinema
+http://ru3.hls.gd/ch1696/mono.m3u8?token=gasanov.v2_HJ54CVvUlSZZCqK_sTwqj5mUkhWDFIJOpZ7znBWXerciBQH5M4B_rAvVvT7M0AxNAiunW8bj-zMM
+#EXTINF:0 tvg-id="ch1541" tvg-name="ch1541" tvg-logo="http://hls.gd/images/chIcons/1541.png" group-title="2. Azerbaijan" timeshift="0",AZ: ARB TV
+http://ru3.hls.gd/ch1541/mono.m3u8?token=gasanov.v2_hVdgPkzpK6tbYzSTCp8EmF1rj3ipCdHd-4TbiGHhnCODXGgGz-NsV9a4g6N00EeoQvKSZM8_sQ5E
+#EXTINF:0 tvg-id="ch1540" tvg-name="ch1540" tvg-logo="http://hls.gd/images/chIcons/1540.png" group-title="2. Azerbaijan" timeshift="7",AZ: ARB 24
+http://ru3.hls.gd/ch1540/mono.m3u8?token=gasanov.v2_uj9pXAabw6RQzUKsGrDStCYhEkBrjqvVoUb9Dy4u9yQnI2gJANxLSpHHP3DnclyBcX7Sr5vou1r8
+#EXTINF:0 tvg-id="ch1694" tvg-name="ch1694" tvg-logo="http://hls.gd/images/chIcons/1694.png" group-title="2. Azerbaijan" timeshift="0",AZ: ARB Kepez
+http://ru3.hls.gd/ch1694/mono.m3u8?token=gasanov.v2_HCaaw0d2znh2urQhJCWGYZCjV0MYrxKOQmhzHy8ImstNRgkz01z4QieubTR4Jl9n4348pVa3DvXF
+#EXTINF:0 tvg-id="ch1532" tvg-name="ch1532" tvg-logo="http://hls.gd/images/chIcons/1532.png" group-title="2. Azerbaijan" timeshift="0",AZ: ARB Gunes
+http://ru3.hls.gd/ch1532/mono.m3u8?token=gasanov.v2_HJ6wwOcNdek_aT9od-Ix0w-Jgyq6W9tVrcEmeJrZggtHBk0Li3VIIBYtYQWpmWJaosiRehmjJHEI
+#EXTINF:0 tvg-id="ch1531" tvg-name="ch1531" tvg-logo="http://hls.gd/images/chIcons/1531.png" group-title="2. Azerbaijan" timeshift="7",AZ: AZ TV
+http://ru3.hls.gd/ch1531/mono.m3u8?token=gasanov.v2_O7w7TM90pqrPvJDEQSHk0wtWt2BX2-YSPIpltOcpIWebFC6vZQwWPcU3wtOlazcomnK9XAJdRY1N
+#EXTINF:0 tvg-id="ch1699" tvg-name="ch1699" tvg-logo="http://hls.gd/images/chIcons/1699.png" group-title="2. Azerbaijan" timeshift="0",AZ: Mahni TV HD
+http://ru3.hls.gd/ch1699/mono.m3u8?token=gasanov.v2_Y2q-YUVQt7ozBJDr8uJ_6e3rTybaBr8AikR2_GDuwJZVAby54Mh3mrx3qdLqH9KDKrbNPrh1azzJ
+#EXTINF:0 tvg-id="ch1695" tvg-name="ch1695" tvg-logo="http://hls.gd/images/chIcons/1695.png" group-title="2. Azerbaijan" timeshift="7",AZ: Baku TV
+http://ru3.hls.gd/ch1695/mono.m3u8?token=gasanov.v2_SKphwfeYNYusDeYhpXO8ZFNS2wEtEDVNde1Mg4XL_1AUe5WqC4nIyAIIPnXhVlXdw6oFKPf5aNAr
+#EXTINF:0 tvg-id="ch2957" tvg-name="ch2957" tvg-logo="http://hls.gd/images/chIcons/2957.png" group-title="2. Azerbaijan" timeshift="0",AZ: KTV Muzik
+http://ru3.hls.gd/ch2957/mono.m3u8?token=gasanov.v2_9fbb7t3rE2A15NdIXT6WUWNJn4BGncGSf5Xb4cOAFdVv7sDcY4rNVXJXpwk5s9ET00Hsoa-XzOuk
+#EXTINF:0 tvg-id="ch1533" tvg-name="ch1533" tvg-logo="http://hls.gd/images/chIcons/1533.png" group-title="2. Azerbaijan" timeshift="7",AZ: CBC
+http://ru3.hls.gd/ch1533/mono.m3u8?token=gasanov.v2_sL4D-YaPP_YT2uX3qdLa3kQ0ZUfX6mZCBlgNluNdC89rHqOJ86P1FQ99cU0ECLpjxCSkbvGPdrVz
+#EXTINF:0 tvg-id="ch1534" tvg-name="ch1534" tvg-logo="http://hls.gd/images/chIcons/1534.png" group-title="2. Azerbaijan" timeshift="7",AZ: CBC Sport HD
+http://ru3.hls.gd/ch1534/mono.m3u8?token=gasanov.v2_cAIQWCtM3cXWQ2ZMY-GqrClsK9jE5nktKDJoRoVtmeuYWboMxDEymwrgpSmfHiASjtW-vZ8Vi8IU
+#EXTINF:0 tvg-id="ch1542" tvg-name="ch1542" tvg-logo="http://hls.gd/images/chIcons/1542.png" group-title="2. Azerbaijan" timeshift="0",AZ: Dunya TV
+http://ru3.hls.gd/ch1542/mono.m3u8?token=gasanov.v2_7zblFs5xhhqHqvfHbAe7DipqFxbB2djFoF9y08AhZyBZy7t-Uga0cDvk6JICKDFV7cUj14xE7fin
+#EXTINF:0 tvg-id="ch1535" tvg-name="ch1535" tvg-logo="http://hls.gd/images/chIcons/1535.png" group-title="2. Azerbaijan" timeshift="7",AZ: Ictimai TV
+http://ru3.hls.gd/ch1535/mono.m3u8?token=gasanov.v2_jXDa24UikkVmWUDs17Tgw-u2ytlqEVLxoqvUSmjQDBJCQ38hHozGnmzMxeIHczexIX_SWV1ln8u5
+#EXTINF:0 tvg-id="ch1698" tvg-name="ch1698" tvg-logo="http://hls.gd/images/chIcons/1698.png" group-title="2. Azerbaijan" timeshift="0",AZ: Gunaz TV
+http://ru3.hls.gd/ch1698/mono.m3u8?token=gasanov.v2_QqJR5HM4UIL8yMuoIRSmqO-nIUP7IbWHdvQ_Uyj9oMxpQnqSkBC7OEC9ltg1nD_tSeo7ZO3OITS5
+#EXTINF:0 tvg-id="ch1536" tvg-name="ch1536" tvg-logo="http://hls.gd/images/chIcons/1536.png" group-title="2. Azerbaijan" timeshift="7",AZ: Idman
+http://ru3.hls.gd/ch1536/mono.m3u8?token=gasanov.v2_uUVFOSlsmmltgehG2xG9PZEaCITe9qB1Yx-snV1kanypi6NSySVrOBA2gbrJ0ka2bR9AhQDOs-Y5
+#EXTINF:0 tvg-id="ch1693" tvg-name="ch1693" tvg-logo="http://hls.gd/images/chIcons/1693.png" group-title="2. Azerbaijan" timeshift="0",AZ: Sport TV HD
+http://ru3.hls.gd/ch1693/mono.m3u8?token=gasanov.v2_pr8vxMdcAm6uOQ2WaI8XE-krqLEhaG_L6UlUiHVbKeFkNkZubwMYvE6t1fsHAPZ63cb3k1lETJCd
+#EXTINF:0 tvg-id="ch1737" tvg-name="ch1737" tvg-logo="http://hls.gd/images/chIcons/1737.png" group-title="2. Azerbaijan" timeshift="0",AZ: Live TV
+http://ru3.hls.gd/ch1737/mono.m3u8?token=gasanov.v2_CglNU1GWx80S8wz1WdiO_7xKQInlvx5N86amp0f-k3638lXUWNvv8KGTXosKG7QBFdYefbug2SIh
+#EXTINF:0 tvg-id="ch1537" tvg-name="ch1537" tvg-logo="http://hls.gd/images/chIcons/1537.png" group-title="2. Azerbaijan" timeshift="7",AZ: Medeniyyet TV
+http://ru3.hls.gd/ch1537/mono.m3u8?token=gasanov.v2_r-CQm0mTMYImb8OWm2CqJwNGon_co_eFbYNjWnsFCOi9sDOlLHc5LeYRcDzUe4MOkDouI6_Sy5OS
+#EXTINF:0 tvg-id="ch1692" tvg-name="ch1692" tvg-logo="http://hls.gd/images/chIcons/1692.png" group-title="2. Azerbaijan" timeshift="0",AZ: Naxcivan
+http://ru3.hls.gd/ch1692/mono.m3u8?token=gasanov.v2_TqCwi_0_Sf8SoblIq6QZLSa2JECCuMybgF6uMuz0IOmCb2JETYH9GKklKrKBPT2CrUMPFDAm-HKl
+#EXTINF:0 tvg-id="ch1543" tvg-name="ch1543" tvg-logo="http://hls.gd/images/chIcons/1543.png" group-title="2. Azerbaijan" timeshift="0",AZ: Real TV
+http://ru3.hls.gd/ch1543/mono.m3u8?token=gasanov.v2_d-r9Kt6oIzSAXLhjPH2I5qF2VMRPun_jqwVC6q4ud_cCc7YXYINPcECfGLmphc58PR3F0ZwognaE
+#EXTINF:0 tvg-id="ch1538" tvg-name="ch1538" tvg-logo="http://hls.gd/images/chIcons/1538.png" group-title="2. Azerbaijan" timeshift="0",AZ: Space TV
+http://ru3.hls.gd/ch1538/mono.m3u8?token=gasanov.v2_Ibwyid3eNPx9UBuxTvyqqLCAAPjbS_XqBJzmbqiRCO-ZBzNpu39iCxfgBlJ-FhfgThf3O8eo8Qfd
+#EXTINF:0 tvg-id="ch1528" tvg-name="ch1528" tvg-logo="http://hls.gd/images/chIcons/1528.png" group-title="2. Azerbaijan" timeshift="0",AZ: Kanal S
+http://ru3.hls.gd/ch1528/mono.m3u8?token=gasanov.v2_SUo4brFSzX-wLNC5NEPSeXzUxr-CfQnxzwaF_ubw43WUltJujhi5VFu8FSh7_KzHejDUsH_GPmnL
+#EXTINF:0 tvg-id="ch1703" tvg-name="ch1703" tvg-logo="http://hls.gd/images/chIcons/1703.png" group-title="2. Azerbaijan" timeshift="0",AZ: Muz TV
+http://ru3.hls.gd/ch1703/mono.m3u8?token=gasanov.v2_nCIOyQfvYnw1ZygrSieDHkoTqhQHubxTXLEdqDYNeveNgnLnnR2jScj1hU9gZfZ6RnSGLnHUEoOE
+#EXTINF:0 tvg-id="ch1539" tvg-name="ch1539" tvg-logo="http://hls.gd/images/chIcons/1539.png" group-title="2. Azerbaijan" timeshift="7",AZ: Xezer TV
+http://ru3.hls.gd/ch1539/mono.m3u8?token=gasanov.v2_zGXuRJpA0aIurLBkG2wCuTNaU4QSqGT6padGApiZoEc8ThtaCzsljKhOf0vCeur-64eCi6Z-kQIz
+#EXTINF:0 tvg-id="ch1736" tvg-name="ch1736" tvg-logo="http://hls.gd/images/chIcons/1736.png" group-title="2. Azerbaijan" timeshift="7",AZ: Восток TV
+http://ru3.hls.gd/ch1736/mono.m3u8?token=gasanov.v2_YwjmNqEDA_p455O8Ijqw8HtrcqzMGB-J4CyHri9RGm01Ov61k_EN3UIRKDhku1clqTzT2o06vvkH
+#EXTINF:0 tvg-id="ch2557" tvg-name="ch2557" tvg-logo="http://hls.gd/images/chIcons/2557.png" group-title="2. Azerbaijan" timeshift="0",AZ: Show Plus
+http://ru3.hls.gd/ch2557/mono.m3u8?token=gasanov.v2_V-eoGvr2DlHTDuf7JvgIkkON0zy8owaD-a38d8ETT3-zwhQJExqSZl6cgBXMblZb6M_OGEby5Auo
+#EXTINF:0 tvg-id="ch2556" tvg-name="ch2556" tvg-logo="http://hls.gd/images/chIcons/2556.png" group-title="2. Azerbaijan" timeshift="0",AZ: Muzik Azerbaycan
+http://ru3.hls.gd/ch2556/mono.m3u8?token=gasanov.v2_3h-3XIlN2z6pRTNOoXMwM2P_epkcXiFgXFmxpWNUwcOVsTPxQOINAzPVl_kLpbo3aPfwjJtLpsH9
+#EXTINF:0 tvg-id="ch1704" tvg-name="ch1704" tvg-logo="http://hls.gd/images/chIcons/1704.png" group-title="2. Azerbaijan" timeshift="0",AZ: Konul TV HD
+http://ru3.hls.gd/ch1704/mono.m3u8?token=gasanov.v2_YQizntbKV6jIRaDTSGo1rdW6wCpryDm5iU2ZC7JwceF-HpfBs-d5ubUgI4hjisUZr3DXJLr1eMo4
+#EXTINF:0 tvg-id="ch1353" tvg-name="ch1353" tvg-logo="http://hls.gd/images/chIcons/1353.png" group-title="3. Türkiye" timeshift="7",TR: 360 HD
+http://ru3.hls.gd/ch1353/mono.m3u8?token=gasanov.v2__zlgVUkdnd3H6HE7m5aEsypevElcTq9WTAfOkR_t51RPTE41qQsagSFng5IfRWgk5446BTLPdIZJ
+#EXTINF:0 tvg-id="ch2469" tvg-name="ch2469" tvg-logo="http://hls.gd/images/chIcons/2469.png" group-title="3. Türkiye" timeshift="7",TR: A Haber HD
+http://ru3.hls.gd/ch2469/mono.m3u8?token=gasanov.v2_o_1I116ZC4OJm-Cd8SgOPTSP5pXN7UZKMX0VZfTO3Is3JKkafebPApcQdWONnQiGGS3fDQ36yV_v
+#EXTINF:0 tvg-id="ch2470" tvg-name="ch2470" tvg-logo="http://hls.gd/images/chIcons/2470.png" group-title="3. Türkiye" timeshift="7",TR: A News HD
+http://ru3.hls.gd/ch2470/mono.m3u8?token=gasanov.v2_0dSCUtPCbE8QmfeYMcgA5ousxuVC9dobb8j7lyC6yShiqXkkoL3wKetw1uyQL0lP6easp8I7EfNX
+#EXTINF:0 tvg-id="ch1354" tvg-name="ch1354" tvg-logo="http://hls.gd/images/chIcons/1354.png" group-title="3. Türkiye" timeshift="7",TR: A Spor HD
+http://ru3.hls.gd/ch1354/mono.m3u8?token=gasanov.v2_AizH1xV-hHg-6uRzLfrv8W0DeG2qpzpOVNg0qJy5EElXMa6y9raMfZLJ8AQeA_BGNtfdrdr_EX24
+#EXTINF:0 tvg-id="ch2471" tvg-name="ch2471" tvg-logo="http://hls.gd/images/chIcons/2471.png" group-title="3. Türkiye" timeshift="7",TR: A Para HD
+http://ru3.hls.gd/ch2471/mono.m3u8?token=gasanov.v2_e8xisaK60K_mm-skqomTCJPpI3VR0mu_dQ23PEuQdvwPTfCyBRB4WRCIsR4FllcxPDdh8bwnCTWG
+#EXTINF:0 tvg-id="ch1356" tvg-name="ch1356" tvg-logo="http://hls.gd/images/chIcons/1356.png" group-title="3. Türkiye" timeshift="7",TR: ATV HD
+http://ru3.hls.gd/ch1356/mono.m3u8?token=gasanov.v2_2GyfVibJ1tbV0fj0BsjuumsVH5rtjgY-s2ym5CDThjxOpWBZL_SIiXP0mlEt9TS5QcrFz9_C7jwV
+#EXTINF:0 tvg-id="ch1355" tvg-name="ch1355" tvg-logo="http://hls.gd/images/chIcons/1355.png" group-title="3. Türkiye" timeshift="7",TR: A2 TV HD
+http://ru3.hls.gd/ch1355/mono.m3u8?token=gasanov.v2_InaVT3GwUDGEOJ_AmaGSPMwkl33kKheYqT7-RAa6J5cOAzeb2Xm2vvEvEKKjce8u4TakL9iuFfCv
+#EXTINF:0 tvg-id="ch2472" tvg-name="ch2472" tvg-logo="http://hls.gd/images/chIcons/2472.png" group-title="3. Türkiye" timeshift="7",TR: Akit TV HD
+http://ru3.hls.gd/ch2472/mono.m3u8?token=gasanov.v2_VRIdoOPtEblZi3cFcYY1V2aVF2Yq9R5TnlkvYiTkd0eS-XC63ReqBUCpA6aQPpJW_zcq3IRKPQIs
+#EXTINF:0 tvg-id="ch1454" tvg-name="ch1454" tvg-logo="http://hls.gd/images/chIcons/1454.png" group-title="3. Türkiye" timeshift="7",TR: Beyaz TV HD
+http://ru3.hls.gd/ch1454/mono.m3u8?token=gasanov.v2_bkZ82fNvIbpsnyDTtFqgrUI8bGtUtfFIvfKEa3lYlHDRDtG2XsMa244vXtOt_kU2-DpabphhDoTP
+#EXTINF:0 tvg-id="ch2473" tvg-name="ch2473" tvg-logo="http://hls.gd/images/chIcons/2473.png" group-title="3. Türkiye" timeshift="7",TR: Baby TV
+http://ru3.hls.gd/ch2473/mono.m3u8?token=gasanov.v2_REtmRFsoH2NsdzoqsN3cfLNh6oiSE9h94BpoSiNS0K_DPt16ikm510X-3rDDLxHP1MgnssmrDvRi
+#EXTINF:0 tvg-id="ch1370" tvg-name="ch1370" tvg-logo="http://hls.gd/images/chIcons/1370.png" group-title="3. Türkiye" timeshift="7",TR: Bloomberg HT HD
+http://ru3.hls.gd/ch1370/mono.m3u8?token=gasanov.v2_AOIYHrCJWj62bZMNkXWFXRVPUY_Y7Yj2ubWCu-sf7gTSePGCiZifUFFBvqiEMpQIiX2VmarI_GID
+#EXTINF:0 tvg-id="ch1357" tvg-name="ch1357" tvg-logo="http://hls.gd/images/chIcons/1357.png" group-title="3. Türkiye" timeshift="7",TR: BBC Earth HD
+http://ru3.hls.gd/ch1357/mono.m3u8?token=gasanov.v2_c-nW6796SHjxr4uhHE4azhJ6fe6K3yX17Sjj885j52InifYAvE3UlCmIQHFn9Gj10IiyEs5YxHEk
+#EXTINF:0 tvg-id="ch1358" tvg-name="ch1358" tvg-logo="http://hls.gd/images/chIcons/1358.png" group-title="3. Türkiye" timeshift="0",TR: Bein Gurme HD
+http://ru3.hls.gd/ch1358/mono.m3u8?token=gasanov.v2_lELx2j2GRfnDfX993WYHromfdaPuvjLAVwVh7CSK1l4WV6CVTsbBg7qDsKX9pHACGEctV_T4ObNu
+#EXTINF:0 tvg-id="ch1360" tvg-name="ch1360" tvg-logo="http://hls.gd/images/chIcons/1360.png" group-title="3. Türkiye" timeshift="0",TR: Bein IZ HD
+http://ru3.hls.gd/ch1360/mono.m3u8?token=gasanov.v2_5JVS-1R3zrAPQU5WUhe8IbdN7AQDsGh3uTCCVvbAbb0GPJbv3DU7_DlZtvtvDh9wIO8sw_c3tlGU
+#EXTINF:0 tvg-id="ch1352" tvg-name="ch1352" tvg-logo="http://hls.gd/images/chIcons/1352.png" group-title="3. Türkiye" timeshift="0",TR: Bein Movies Action  HD
+http://ru3.hls.gd/ch1352/mono.m3u8?token=gasanov.v2_AserQhle5n4EhPh4XrNeWSIKuzIdvWCn5q0hwM6YtHkfW3oSqxOjypcZ4NJH9POdwTmGj8wCjk6q
+#EXTINF:0 tvg-id="ch1361" tvg-name="ch1361" tvg-logo="http://hls.gd/images/chIcons/1361.png" group-title="3. Türkiye" timeshift="0",TR: Bein Movies Action 2 HD
+http://ru3.hls.gd/ch1361/mono.m3u8?token=gasanov.v2_PD3FPAAWUIx9POwi0FpHkxKaak_KX33HrGZdtmh6WPK4gAhX2o8YdaF2rKIWdjWdlspv31Gg4EeR
+#EXTINF:0 tvg-id="ch1365" tvg-name="ch1365" tvg-logo="http://hls.gd/images/chIcons/1365.png" group-title="3. Türkiye" timeshift="0",TR: Bein Movies Premiere HD
+http://ru3.hls.gd/ch1365/mono.m3u8?token=gasanov.v2_vmOVYKcD2ZxaxiUxgKlhAwsSNpftbZ-1hK-Is7aZ4eCS5fCPp2bSlVElO8mIUEqxHjNnqyuCnbtg
+#EXTINF:0 tvg-id="ch1364" tvg-name="ch1364" tvg-logo="http://hls.gd/images/chIcons/1364.png" group-title="3. Türkiye" timeshift="0",TR: Bein Movies Premiere 2 HD
+http://ru3.hls.gd/ch1364/mono.m3u8?token=gasanov.v2_EHJsEoYuyxg8aEByFtm24TUR_S3XXvllTl-fX2cjdPnq0PFc2WV-61lwJdhwbMXaqT4u24cjdbC6
+#EXTINF:0 tvg-id="ch1366" tvg-name="ch1366" tvg-logo="http://hls.gd/images/chIcons/1366.png" group-title="3. Türkiye" timeshift="0",TR: Bein Movies Stars HD
+http://ru3.hls.gd/ch1366/mono.m3u8?token=gasanov.v2_Wpy24QHslM8_eDGr7swUlPggzz2H350mQ_SdvtuBFYhlzO9cjg1TUsyKKnvRMgz6WGEzw0e8PFkM
+#EXTINF:0 tvg-id="ch1367" tvg-name="ch1367" tvg-logo="http://hls.gd/images/chIcons/1367.png" group-title="3. Türkiye" timeshift="0",TR: Bein Movies Turk HD
+http://ru3.hls.gd/ch1367/mono.m3u8?token=gasanov.v2_LDkFF7ot03Pyo1s4JWNclcr-x5Ty6apxOto_DFWWXFN4WE-Yj0VXL_zbh04pZ1MByATzfaSZEYfP
+#EXTINF:0 tvg-id="ch1362" tvg-name="ch1362" tvg-logo="http://hls.gd/images/chIcons/1362.png" group-title="3. Türkiye" timeshift="0",TR: Bein Series 1 HD
+http://ru3.hls.gd/ch1362/mono.m3u8?token=gasanov.v2_YODSzEGetNCgB5NpQ0L_rDcYCrmHAMii1Oi7oN6gxs8hKfl120kWWS61WCwtqDniFznmpQFEFaAU
+#EXTINF:0 tvg-id="ch1369" tvg-name="ch1369" tvg-logo="http://hls.gd/images/chIcons/1369.png" group-title="3. Türkiye" timeshift="0",TR: Bein Series 2 HD
+http://ru3.hls.gd/ch1369/mono.m3u8?token=gasanov.v2_uItQ4IrieMVOnteNZHiHEJ6cjrPRcGWnsdVH9MDiQ10sZyEaGRf-Vxd_-8_86xim5Qj4sd8Wa5Up
+#EXTINF:0 tvg-id="ch1368" tvg-name="ch1368" tvg-logo="http://hls.gd/images/chIcons/1368.png" group-title="3. Türkiye" timeshift="0",TR: Bein Series 3 HD
+http://ru3.hls.gd/ch1368/mono.m3u8?token=gasanov.v2_NAqVivgOdjN5VIVVRs484uLkoc99nHv4QuQS-hvI6NBHAJ4TH8qWYF8NWg3WIKgiL5e93XOWj2TP
+#EXTINF:0 tvg-id="ch1372" tvg-name="ch1372" tvg-logo="http://hls.gd/images/chIcons/1372.png" group-title="3. Türkiye" timeshift="0",TR: Bein Series 4 HD
+http://ru3.hls.gd/ch1372/mono.m3u8?token=gasanov.v2_NV_aGxoBPPaKFAsMZwkA0a8cEgCwLBVhVDfyxtZiFc6Xcxr__DXSNqtxQtnsu4Q6l56js9ziNtrb
+#EXTINF:0 tvg-id="ch1393" tvg-name="ch1393" tvg-logo="http://hls.gd/images/chIcons/1393.png" group-title="3. Türkiye" timeshift="0",TR: Bein Box Office 1 HD
+http://ru3.hls.gd/ch1393/mono.m3u8?token=gasanov.v2_SoCFmERrBmJIuTQWWGRJPGPEWTYL0So9Tf-MIq7Dx1HQPk54pr90S2TNf9Vww0MEq68Q1CWSvUDo
+#EXTINF:0 tvg-id="ch1392" tvg-name="ch1392" tvg-logo="http://hls.gd/images/chIcons/1392.png" group-title="3. Türkiye" timeshift="0",TR: Bein Box Office 2 HD
+http://ru3.hls.gd/ch1392/mono.m3u8?token=gasanov.v2_yimn8nteZxUMBDg5-BL7YQ-lxeX30gmLMLnG7XPSHESJyGBEtPYnhV7cFwPkJ2775BLhB72OUOtP
+#EXTINF:0 tvg-id="ch1447" tvg-name="ch1447" tvg-logo="http://hls.gd/images/chIcons/1447.png" group-title="3. Türkiye" timeshift="0",TR: Bein Box Office 3 HD
+http://ru3.hls.gd/ch1447/mono.m3u8?token=gasanov.v2_WpOHLkEa0PqfIamnMZHURgz1ye6raC7di-AE4bEtPkO-VOM28JlsSfgutrYMHJrbhnov9eZn_neC
+#EXTINF:0 tvg-id="ch1351" tvg-name="ch1351" tvg-logo="http://hls.gd/images/chIcons/1351.png" group-title="3. Türkiye" timeshift="7",TR: Bein Sports Haber HD
+http://ru3.hls.gd/ch1351/mono.m3u8?token=gasanov.v2_8GRGfBEsSdVALnA8S8LIFn45yuqSGNFvpzIpI5pgG_tkcDX2qkz5kGoR7cLTVyErccLNcFyJjONu
+#EXTINF:0 tvg-id="ch1424" tvg-name="ch1424" tvg-logo="http://hls.gd/images/chIcons/1424.png" group-title="3. Türkiye" timeshift="0",TR: Bein Sports 1 HD
+http://ru3.hls.gd/ch1424/mono.m3u8?token=gasanov.v2_k9dXZ5WWnw0OdEXe4UuR80leT_6OoKnrE7ELGKcTbgX7AR7qJ9UBfXyt6r3madNjzQ9i0MOhpQp6
+#EXTINF:0 tvg-id="ch1425" tvg-name="ch1425" tvg-logo="http://hls.gd/images/chIcons/1425.png" group-title="3. Türkiye" timeshift="0",TR: Bein Sports 2 HD
+http://ru3.hls.gd/ch1425/mono.m3u8?token=gasanov.v2_8UDncn1y3W3n6RcSjITjMMkCQyDLflCeBx2RSxaSWYaqUNfu1wc8Qi3CAyGLd2xFHswda6DCr-F3
+#EXTINF:0 tvg-id="ch1426" tvg-name="ch1426" tvg-logo="http://hls.gd/images/chIcons/1426.png" group-title="3. Türkiye" timeshift="0",TR: Bein Sports 3 HD
+http://ru3.hls.gd/ch1426/mono.m3u8?token=gasanov.v2_pi9TRyMbvyvOi6AR46QJvpXM57PKKNiH09DkhXsRcLOwXRoZnYBGzf-U2QnCRTAqvkR_37FpbEv-
+#EXTINF:0 tvg-id="ch1448" tvg-name="ch1448" tvg-logo="http://hls.gd/images/chIcons/1448.png" group-title="3. Türkiye" timeshift="0",TR: Bein Sports 4 HD
+http://ru3.hls.gd/ch1448/mono.m3u8?token=gasanov.v2_kF6Pqb5AhKKTvJz9i-fGRHNeE-gyD3J4SnwALhXpmxJYS3NFJl0TPU4vrFYSeRIvhIdXOPEToPEk
+#EXTINF:0 tvg-id="ch1461" tvg-name="ch1461" tvg-logo="http://hls.gd/images/chIcons/1461.png" group-title="3. Türkiye" timeshift="0",TR: Bein Sports 5 HD
+http://ru3.hls.gd/ch1461/mono.m3u8?token=gasanov.v2_rb-51XivWYrSDGM51l9j7zi-SIvbrXIzYGfr49Rc4CkDAmioc4aibmOzw8VLgLc2W0s_4A7YGxMk
+#EXTINF:0 tvg-id="ch1449" tvg-name="ch1449" tvg-logo="http://hls.gd/images/chIcons/1449.png" group-title="3. Türkiye" timeshift="0",TR: Bein Sports MAX 1 HD
+http://ru3.hls.gd/ch1449/mono.m3u8?token=gasanov.v2_JeFNXtWCxYZMZtUkXsm-wKp1ntMwLFzVYPtb7y-3Lwb-4YbkS6cmJSWWotySzUuIgxdBRT_hvywx
+#EXTINF:0 tvg-id="ch1450" tvg-name="ch1450" tvg-logo="http://hls.gd/images/chIcons/1450.png" group-title="3. Türkiye" timeshift="0",TR: Bein Sports MAX 2 HD
+http://ru3.hls.gd/ch1450/mono.m3u8?token=gasanov.v2_LWs2n6ovIYgV2J5dU6qw_hzZsdhHWIk39cvokQevZ4YDIf7XkzLioWHXohA_6Ke1BsCrtfY2cC-R
+#EXTINF:0 tvg-id="ch2477" tvg-name="ch2477" tvg-logo="http://hls.gd/images/chIcons/2477.png" group-title="3. Türkiye" timeshift="7",TR: BRT 1 HD
+http://ru3.hls.gd/ch2477/mono.m3u8?token=gasanov.v2_45Gm7OWBKecW70BydieFCZQTIW1Vd8g9jP984FKCot2qjMtPlfZpK13cDJV1Qd9HKx7jCLjJNNBW
+#EXTINF:0 tvg-id="ch2478" tvg-name="ch2478" tvg-logo="http://hls.gd/images/chIcons/2478.png" group-title="3. Türkiye" timeshift="7",TR: BRT 2 HD
+http://ru3.hls.gd/ch2478/mono.m3u8?token=gasanov.v2_2ieXo8d7qCHUWud_J1W544-MGqd3U2PzGd8ZsFvXxnrWt5VOFQuCpu8Nv6ssRZnH1797PRH9v2lO
+#EXTINF:0 tvg-id="ch2475" tvg-name="ch2475" tvg-logo="http://hls.gd/images/chIcons/2475.png" group-title="3. Türkiye" timeshift="0",TR: Benguturk
+http://ru3.hls.gd/ch2475/mono.m3u8?token=gasanov.v2_SqKOayMaItJ0-99KHYozytE9aHd3daMq0ozpxAyIXtdG-uNEUWipiVgxkJJ8W452KfZQPmkD7EEw
+#EXTINF:0 tvg-id="ch1349" tvg-name="ch1349" tvg-logo="http://hls.gd/images/chIcons/1349.png" group-title="3. Türkiye" timeshift="7",TR: Cartoonito
+http://ru3.hls.gd/ch1349/mono.m3u8?token=gasanov.v2_NVDp4ffODKDalrs51NuP_d4eohlNkI-I7-1Ne5e0qPMf3Fm0nK0WOTRclZT1heLTF8ahmVoZs-nl
+#EXTINF:0 tvg-id="ch2479" tvg-name="ch2479" tvg-logo="http://hls.gd/images/chIcons/2479.png" group-title="3. Türkiye" timeshift="7",TR: Cartoon Network
+http://ru3.hls.gd/ch2479/mono.m3u8?token=gasanov.v2_faQrOT_mYk_6jq445TLEh3kiT5Y309xND1rDFCihApHEDvSgP5FSChUPPA-djFFriRWL9wa6DYIz
+#EXTINF:0 tvg-id="ch1371" tvg-name="ch1371" tvg-logo="http://hls.gd/images/chIcons/1371.png" group-title="3. Türkiye" timeshift="7",TR: CNN HD
+http://ru3.hls.gd/ch1371/mono.m3u8?token=gasanov.v2_HT8E3MBK9r7qsRe8B0ufDipQUWzcU_I-jK5aXtO_ANMx_uTx79OJ6K9-MvGcyJsFJpQaj2_vCANP
+#EXTINF:0 tvg-id="ch2476" tvg-name="ch2476" tvg-logo="http://hls.gd/images/chIcons/2476.png" group-title="3. Türkiye" timeshift="0",TR: Dost TV
+http://ru3.hls.gd/ch2476/mono.m3u8?token=gasanov.v2_X9yG7TgTL80GIxdJI1R1eGHAoz9CGU2z0GoEUHt2FBVFWwLMqgCf8FxlKGWk6zl2_rar9teuQCa4
+#EXTINF:0 tvg-id="ch1373" tvg-name="ch1373" tvg-logo="http://hls.gd/images/chIcons/1373.png" group-title="3. Türkiye" timeshift="7",TR: Discovery Channel HD
+http://ru3.hls.gd/ch1373/mono.m3u8?token=gasanov.v2_dJ59vr7GuTU8Ubl7OvKfAC5-mILHfPp0SOEGgMzwIaB89JEXJsldyEVnRtAS6gZoH-RS-KwJ9Okz
+#EXTINF:0 tvg-id="ch1463" tvg-name="ch1463" tvg-logo="http://hls.gd/images/chIcons/1463.png" group-title="3. Türkiye" timeshift="7",TR: Discovery ID
+http://ru3.hls.gd/ch1463/mono.m3u8?token=gasanov.v2_vOPId18OpzCYe-daq2x4odaYD_sm6_G9pkukDdj1FDeiJhp14OUt62prSO9IXV717UlpYD8Mk8Kp
+#EXTINF:0 tvg-id="ch1376" tvg-name="ch1376" tvg-logo="http://hls.gd/images/chIcons/1376.png" group-title="3. Türkiye" timeshift="7",TR: Disney Jr
+http://ru3.hls.gd/ch1376/mono.m3u8?token=gasanov.v2_RZTHeYpJVVlZXeEtB48e1_uH4WT4cxhOEpHmg9MVOskB_zzMetNNfmM4bkv8O8OxPXmg5hYbAwud
+#EXTINF:0 tvg-id="ch1377" tvg-name="ch1377" tvg-logo="http://hls.gd/images/chIcons/1377.png" group-title="3. Türkiye" timeshift="7",TR: Dizi Smart Max HD
+http://ru3.hls.gd/ch1377/mono.m3u8?token=gasanov.v2_puL3Ll9PpMSSyfqc4SGCGS2N3yTvvlUJAcPnXxyGI3AOqmZDBIDsMt2fmENWDxjjT9f5CPGgBtmd
+#EXTINF:0 tvg-id="ch1782" tvg-name="ch1782" tvg-logo="http://hls.gd/images/chIcons/1782.png" group-title="3. Türkiye" timeshift="7",TR: Dizi Smart Premium HD
+http://ru3.hls.gd/ch1782/mono.m3u8?token=gasanov.v2__W2iiU8FQlzXxYPZJXeXJ7mS3zvq_nA0g7WWup25YKYRGbzytoCtWqI4VoQKnNmL60FQRHGCPFpa
+#EXTINF:0 tvg-id="ch2480" tvg-name="ch2480" tvg-logo="http://hls.gd/images/chIcons/2480.png" group-title="3. Türkiye" timeshift="7",TR: Da Vinci HD
+http://ru3.hls.gd/ch2480/mono.m3u8?token=gasanov.v2_f2WFO4FaNx7Z5N1M4PJ-uGCuwZuw0npjNk8dUBaCjxOd0lChtvbdh26FiPOiFolUt3aloBC2BerZ
+#EXTINF:0 tvg-id="ch1378" tvg-name="ch1378" tvg-logo="http://hls.gd/images/chIcons/1378.png" group-title="3. Türkiye" timeshift="7",TR: Dmax HD
+http://ru3.hls.gd/ch1378/mono.m3u8?token=gasanov.v2_56TrAaJqDkfJXL4QJzwM5EDheBkzyTqf5EUh7-lDTnQ2ji1bjMKl9L56YSnXmouPFrVDWHa1NbBp
+#EXTINF:0 tvg-id="ch1380" tvg-name="ch1380" tvg-logo="http://hls.gd/images/chIcons/1380.png" group-title="3. Türkiye" timeshift="7",TR: Dream Turk
+http://ru3.hls.gd/ch1380/mono.m3u8?token=gasanov.v2_s_5H-Gz_ASbA_H_T8Uf14kX8ZDI7Ha7xPmoK525GSNDpSZIGPH_89yDNV-BDYibqg7Ga7uLpG9fr
+#EXTINF:0 tvg-id="ch2481" tvg-name="ch2481" tvg-logo="http://hls.gd/images/chIcons/2481.png" group-title="3. Türkiye" timeshift="7",TR: Eurosport 1 HD
+http://ru3.hls.gd/ch2481/mono.m3u8?token=gasanov.v2_LjJglH1ZY8PaW3A0RIu9opG-75qqEMI8Wb8HgUJO1pANGofH_3k9gqoLyLayu0XqzQk9LA49ytb4
+#EXTINF:0 tvg-id="ch2482" tvg-name="ch2482" tvg-logo="http://hls.gd/images/chIcons/2482.png" group-title="3. Türkiye" timeshift="7",TR: Eurosport 2 HD
+http://ru3.hls.gd/ch2482/mono.m3u8?token=gasanov.v2_ULU-GtCRZ8VcTbpDe3wLVq471M_dmKhuTO5cDhOBeNmsGbBDtXRbfCasCU5v3PK2avCgIjYtkaNk
+#EXTINF:0 tvg-id="ch1382" tvg-name="ch1382" tvg-logo="http://hls.gd/images/chIcons/1382.png" group-title="3. Türkiye" timeshift="7",TR: FB TV HD
+http://ru3.hls.gd/ch1382/mono.m3u8?token=gasanov.v2_Ejsw2rip6tEs0BEtWocrN18m1n3zAjg2YXbXLLfNxDQ9BSIBW6YnUYbOqooYHV7kK_ni-llgLEH3
+#EXTINF:0 tvg-id="ch1468" tvg-name="ch1468" tvg-logo="http://hls.gd/images/chIcons/1468.png" group-title="3. Türkiye" timeshift="7",TR: FX HD
+http://ru3.hls.gd/ch1468/mono.m3u8?token=gasanov.v2_C1ibdtzpjA9gtH9iaX6nd4vo-TBMwozGeGJSHWcMZrvgXkTiA1MF1foK5q88hzpRvjvA52Eg7__3
+#EXTINF:0 tvg-id="ch2483" tvg-name="ch2483" tvg-logo="http://hls.gd/images/chIcons/2483.png" group-title="3. Türkiye" timeshift="7",TR: Halk TV
+http://ru3.hls.gd/ch2483/mono.m3u8?token=gasanov.v2_CTGHoBLT5YGhEwhwVRUEYb-jYL72UVWAK4r-hOGmMZClH0QpLO9ycWR4O6GcWNNhOKEnIIHuL-Uo
+#EXTINF:0 tvg-id="ch1386" tvg-name="ch1386" tvg-logo="http://hls.gd/images/chIcons/1386.png" group-title="3. Türkiye" timeshift="7",TR: Haber Global HD
+http://ru3.hls.gd/ch1386/mono.m3u8?token=gasanov.v2_hWLZ0MywGWcc1SbGGBCZgiUGXWqU0uz05R1L37Y8Qsg1xKV_OQId5GMnb-cl9qq9aPKW6JvCapZK
+#EXTINF:0 tvg-id="ch1387" tvg-name="ch1387" tvg-logo="http://hls.gd/images/chIcons/1387.png" group-title="3. Türkiye" timeshift="7",TR: Haberturk HD
+http://ru3.hls.gd/ch1387/mono.m3u8?token=gasanov.v2_wvvxo8kwsp0iinwFqmq2WHg2uEHOqlB5EZecXoxbDr-Q94qAVMhgU-qWuxHvLxx-xTkP9R6F4O6u
+#EXTINF:0 tvg-id="ch1388" tvg-name="ch1388" tvg-logo="http://hls.gd/images/chIcons/1388.png" group-title="3. Türkiye" timeshift="7",TR: Kanal 7 HD
+http://ru3.hls.gd/ch1388/mono.m3u8?token=gasanov.v2_4AtNa4F3yoHFiY7tMzVWvutqylEELZvOObmVlenersgvm2r3VkJGPuwysV5N-Qh-OqJcoeGfBNfa
+#EXTINF:0 tvg-id="ch1389" tvg-name="ch1389" tvg-logo="http://hls.gd/images/chIcons/1389.png" group-title="3. Türkiye" timeshift="7",TR: Kanal D HD
+http://ru3.hls.gd/ch1389/mono.m3u8?token=gasanov.v2_Iv0veM_FdRUNC9uz3JM5OWR369LYLYrJtDsF3RH5zl1iuCWhW93YEflFTW2OyaL2lQX_ESthW7dT
+#EXTINF:0 tvg-id="ch1379" tvg-name="ch1379" tvg-logo="http://hls.gd/images/chIcons/1379.png" group-title="3. Türkiye" timeshift="7",TR: Kanal V Antalya HD
+http://ru3.hls.gd/ch1379/mono.m3u8?token=gasanov.v2_0Cse7osG1_mQ0g-NsybcZPCfc5_IXdLbsmQ25F4CNfvOZY249sOkThZ8RS5S-tn0jJuhIlwSku5N
+#EXTINF:0 tvg-id="ch1547" tvg-name="ch1547" tvg-logo="http://hls.gd/images/chIcons/1547.png" group-title="3. Türkiye" timeshift="0",TR: Love Nature HD
+http://ru3.hls.gd/ch1547/mono.m3u8?token=gasanov.v2_b-WBt6liFH1fVKTt2GDz71YynpEmh-5-miV6ut57Pyvu5BtmYF3n8kizcjpkeacjdNFeoeX5RVS5
+#EXTINF:0 tvg-id="ch1390" tvg-name="ch1390" tvg-logo="http://hls.gd/images/chIcons/1390.png" group-title="3. Türkiye" timeshift="0",TR: Minika Cocuk
+http://ru3.hls.gd/ch1390/mono.m3u8?token=gasanov.v2_V7omquYZs81ij8vUaHkL3Y7M4Lt2OmYKq6C70-hwWIbB1N3FX1aJTSL2scwx6VtkD0jl0zjtZGj3
+#EXTINF:0 tvg-id="ch1391" tvg-name="ch1391" tvg-logo="http://hls.gd/images/chIcons/1391.png" group-title="3. Türkiye" timeshift="0",TR: Minika GO
+http://ru3.hls.gd/ch1391/mono.m3u8?token=gasanov.v2_aImGDzPpmpj0UqU0OWhyqJPrxtPHCUlzgl29VtAWT5af1LP9rYsJX1QBBE8byuPeA7zdr4NUClg7
+#EXTINF:0 tvg-id="ch1394" tvg-name="ch1394" tvg-logo="http://hls.gd/images/chIcons/1394.png" group-title="3. Türkiye" timeshift="7",TR: Movie Smart Turk HD
+http://ru3.hls.gd/ch1394/mono.m3u8?token=gasanov.v2_f5z96Gmvk1WdW3tZFGzwY2EIvyLvXlEwPaqlc9PJyhRZ_YvrM5f3aGtLgbelpf5DDb0nS1LVXssP
+#EXTINF:0 tvg-id="ch1529" tvg-name="ch1529" tvg-logo="http://hls.gd/images/chIcons/1529.png" group-title="3. Türkiye" timeshift="7",TR: Movie Smart Classic HD
+http://ru3.hls.gd/ch1529/mono.m3u8?token=gasanov.v2_qaHFgs2hX0-I4rFNa6ZQzVb0vHZRTcoRFalsr1-40rbKVmpxCw6VfIdnLx1rwpG7AePe0M6fBZpa
+#EXTINF:0 tvg-id="ch1385" tvg-name="ch1385" tvg-logo="http://hls.gd/images/chIcons/1385.png" group-title="3. Türkiye" timeshift="7",TR: Now HD
+http://ru3.hls.gd/ch1385/mono.m3u8?token=gasanov.v2_Qvdg_QPEe6uswyG73v4ZCvEIzBpqxOBHz0AK_y0K0XzvEKicfz6BfKJqvfWTGNCHU4z1Zg3M3ISC
+#EXTINF:0 tvg-id="ch2484" tvg-name="ch2484" tvg-logo="http://hls.gd/images/chIcons/2484.png" group-title="3. Türkiye" timeshift="7",TR: Nicktoons
+http://ru3.hls.gd/ch2484/mono.m3u8?token=gasanov.v2_pbMitOGysYOpicJyJvQD4dnj8LI7Bg6qbDWovmpwGWU1mFkXnWU8cu2B9GCzA2wZtbafykmzrWAM
+#EXTINF:0 tvg-id="ch1465" tvg-name="ch1465" tvg-logo="http://hls.gd/images/chIcons/1465.png" group-title="3. Türkiye" timeshift="0",TR: Nr1 HD
+http://ru3.hls.gd/ch1465/mono.m3u8?token=gasanov.v2_Dbra5zTC8XaNMBk-lsoO9DphQ7GZgKphVy24ZuzHUC987pPUHLgnVw9wSJUcrTZcAKqMYeXLfkfi
+#EXTINF:0 tvg-id="ch1467" tvg-name="ch1467" tvg-logo="http://hls.gd/images/chIcons/1467.png" group-title="3. Türkiye" timeshift="0",TR: Nr1 Turk HD
+http://ru3.hls.gd/ch1467/mono.m3u8?token=gasanov.v2_9VgF_WErskojqUbCHFBGkcyeiJ1W_Xy7bb-0s1-qzyG8y7YEDesE7x68jsTo6oJL-RdtvWgxsDFe
+#EXTINF:0 tvg-id="ch1395" tvg-name="ch1395" tvg-logo="http://hls.gd/images/chIcons/1395.png" group-title="3. Türkiye" timeshift="0",TR: NBA TV HD
+http://ru3.hls.gd/ch1395/mono.m3u8?token=gasanov.v2_iBkBieI-hNjDHGxaRm1CBl2GjsONRsjG4dddapMbnGCNwRxJhzE4ZN2ClvSsO7LNGmSqBEuETOY1
+#EXTINF:0 tvg-id="ch1396" tvg-name="ch1396" tvg-logo="http://hls.gd/images/chIcons/1396.png" group-title="3. Türkiye" timeshift="7",TR: NTV HD
+http://ru3.hls.gd/ch1396/mono.m3u8?token=gasanov.v2_1L6u1YJgS5vWoCzpVS1knAZ47Us4_Crl8ki8AZh-sA8RP8ID85zKQEj5XmKf1d9wfOeqxVEoRMTt
+#EXTINF:0 tvg-id="ch1350" tvg-name="ch1350" tvg-logo="http://hls.gd/images/chIcons/1350.png" group-title="3. Türkiye" timeshift="7",TR: Nat Geo HD
+http://ru3.hls.gd/ch1350/mono.m3u8?token=gasanov.v2_W8WWu0a782VrDB5DBpWxenvo6OoFcZW2nQLv9pa-gcUWhH-Ht5nlhS58Ap7bYOJl70ijxmphBNKP
+#EXTINF:0 tvg-id="ch1462" tvg-name="ch1462" tvg-logo="http://hls.gd/images/chIcons/1462.png" group-title="3. Türkiye" timeshift="7",TR: Nat Geo Wild HD
+http://ru3.hls.gd/ch1462/mono.m3u8?token=gasanov.v2_CjX3HZ4TFC1xRcfyOkJtjDi2Fbjm8fBz8VMEBPj0UXMXjXYT3fwaytsk67M0fxG_Bppbu0xTONae
+#EXTINF:0 tvg-id="ch1466" tvg-name="ch1466" tvg-logo="http://hls.gd/images/chIcons/1466.png" group-title="3. Türkiye" timeshift="0",TR: Power Turk HD
+http://ru3.hls.gd/ch1466/mono.m3u8?token=gasanov.v2_mtfIhsOChqiRC1RMxUsA-cUvy6Qvatxp-4hc6Q1MUbuWOivLIS2anTb5jN_aDSkFJPprafXunCR_
+#EXTINF:0 tvg-id="ch349" tvg-name="ch349" tvg-logo="http://hls.gd/images/chIcons/349.png" group-title="3. Türkiye" timeshift="1",TR: Pepee TV HD
+http://ru3.hls.gd/ch349/mono.m3u8?token=gasanov.v2_QVHckyZPEnbEFWU2MwMUiS5JlViSa2VqQA29y0DzAdNasgUXYY6fqRK7SPXHeQqDAGUrE4YC0SQ
+#EXTINF:0 tvg-id="ch1397" tvg-name="ch1397" tvg-logo="http://hls.gd/images/chIcons/1397.png" group-title="3. Türkiye" timeshift="7",TR: S Sport HD
+http://ru3.hls.gd/ch1397/mono.m3u8?token=gasanov.v2_6i-_9meDnrFgMqegk3pnDg8AGC0DVMYJtC44q9ofwixTqn_MIksEkk83bS_BL09a1a9qbmt5X1p1
+#EXTINF:0 tvg-id="ch1398" tvg-name="ch1398" tvg-logo="http://hls.gd/images/chIcons/1398.png" group-title="3. Türkiye" timeshift="7",TR: S Sport 2 HD
+http://ru3.hls.gd/ch1398/mono.m3u8?token=gasanov.v2_6GWIjgmllVcJ60W88agnwWgANMSQqlanHI9LPCgkE6T7R4vD9sTwdVxI_VWt41RSDg48A1TeEWf-
+#EXTINF:0 tvg-id="ch1399" tvg-name="ch1399" tvg-logo="http://hls.gd/images/chIcons/1399.png" group-title="3. Türkiye" timeshift="7",TR: Show HD
+http://ru3.hls.gd/ch1399/mono.m3u8?token=gasanov.v2_Kpw_uv-N3XW8FcYAfct2eIXDxhW3-mfwJizPb3p2Z-dTSOl5mPnIyR0XFns9AOLs2VuCJ_hpD2ng
+#EXTINF:0 tvg-id="ch1400" tvg-name="ch1400" tvg-logo="http://hls.gd/images/chIcons/1400.png" group-title="3. Türkiye" timeshift="7",TR: Show Max HD
+http://ru3.hls.gd/ch1400/mono.m3u8?token=gasanov.v2_XEgcCqvWX_1COqEoDUzGXsfq6NmYahkB0FQzdNaVGn49LKZNdJgUS1Nsg_rkh405ovejmCEDlMOc
+#EXTINF:0 tvg-id="ch2485" tvg-name="ch2485" tvg-logo="http://hls.gd/images/chIcons/2485.png" group-title="3. Türkiye" timeshift="0",TR: Sozcu TV
+http://ru3.hls.gd/ch2485/mono.m3u8?token=gasanov.v2_EcigxMLQuNpQH3MSgvMbKAApeN964GBYtFzmCdVENJr7Vk67Tm9aDLifj323rX7FB6C65bwDdGbC
+#EXTINF:0 tvg-id="ch1526" tvg-name="ch1526" tvg-logo="http://hls.gd/images/chIcons/1526.png" group-title="3. Türkiye" timeshift="7",TR: Sinema TV HD
+http://ru3.hls.gd/ch1526/mono.m3u8?token=gasanov.v2_iiU5FtPLtUeREFtKTxS29dDCnvfolb5wAhfHQOsCwYfzC0xlfG3qNJD2CRdbmX8lKwBXO-jFxSJF
+#EXTINF:0 tvg-id="ch1527" tvg-name="ch1527" tvg-logo="http://hls.gd/images/chIcons/1527.png" group-title="3. Türkiye" timeshift="7",TR: Sinema TV 2 HD
+http://ru3.hls.gd/ch1527/mono.m3u8?token=gasanov.v2_On7FOKwhh0s-aioRjH0ZTvOrtSpoG1AQH88_EgzHJijoaXjEuU3notR4LYhXTRGbbpnKFuM7jEkh
+#EXTINF:0 tvg-id="ch1401" tvg-name="ch1401" tvg-logo="http://hls.gd/images/chIcons/1401.png" group-title="3. Türkiye" timeshift="7",TR: Sinema 1001 HD
+http://ru3.hls.gd/ch1401/mono.m3u8?token=gasanov.v2_Ls_xT-s3HLQ-yCaH6fVsCkhXpecyXIZNcDDz15D-p6XrD32cA3TPvT-pvhya1dg0VffqNiFik3Hc
+#EXTINF:0 tvg-id="ch1402" tvg-name="ch1402" tvg-logo="http://hls.gd/images/chIcons/1402.png" group-title="3. Türkiye" timeshift="7",TR: Sinema 1002 HD
+http://ru3.hls.gd/ch1402/mono.m3u8?token=gasanov.v2_sX0bpxekBCs3wKnETfOy3zK7cSjzp9ygdMfkFZ8iGeqA_v8XeJY3YOHzFSUD53vWsYhtxnDnGzej
+#EXTINF:0 tvg-id="ch1404" tvg-name="ch1404" tvg-logo="http://hls.gd/images/chIcons/1404.png" group-title="3. Türkiye" timeshift="7",TR: Sinema Aile HD
+http://ru3.hls.gd/ch1404/mono.m3u8?token=gasanov.v2_3FGNnuDZ_zpWt3ojw0BMF2WEYqV0OB6zmAY6FBZGi5BtwkIZW9KoQ5Ya-8gsqRtq7kDJeMi-DKKY
+#EXTINF:0 tvg-id="ch1403" tvg-name="ch1403" tvg-logo="http://hls.gd/images/chIcons/1403.png" group-title="3. Türkiye" timeshift="7",TR: Sinema Aile 2 HD
+http://ru3.hls.gd/ch1403/mono.m3u8?token=gasanov.v2_YbyPtm1EI2yv9HZHmekl5MDTG0j-7HVm6Nmnpmo28RQBkR3eP-QVsvcyWowwmCkrlVGOZF6b0J2E
+#EXTINF:0 tvg-id="ch1459" tvg-name="ch1459" tvg-logo="http://hls.gd/images/chIcons/1459.png" group-title="3. Türkiye" timeshift="7",TR: Sinema Aksion HD
+http://ru3.hls.gd/ch1459/mono.m3u8?token=gasanov.v2_CzVhx_xuVsfcrFXEcQRuwskexPvmBqPViFMwoSWqcqMuh51kQ-lk_gorn6bumM8hiUwA0GFrSo3N
+#EXTINF:0 tvg-id="ch1405" tvg-name="ch1405" tvg-logo="http://hls.gd/images/chIcons/1405.png" group-title="3. Türkiye" timeshift="7",TR: Sinema Aksion 2 HD
+http://ru3.hls.gd/ch1405/mono.m3u8?token=gasanov.v2_4L3gD26IECI1nmsbvKFY1I74EBVaAPa1Z9PXdTYtolM8YBlB5OoINeEDi4A7OxkogksGdr1UYtrV
+#EXTINF:0 tvg-id="ch1407" tvg-name="ch1407" tvg-logo="http://hls.gd/images/chIcons/1407.png" group-title="3. Türkiye" timeshift="7",TR: Sinema Komedi HD
+http://ru3.hls.gd/ch1407/mono.m3u8?token=gasanov.v2_0uQ0QFmN4MrhMyFOgF4fR1FWN-Pumd6tHUqmtOlrEkdyDMosV9Axm5F5J_3j1dbC0s7lW0n3Tjo_
+#EXTINF:0 tvg-id="ch1406" tvg-name="ch1406" tvg-logo="http://hls.gd/images/chIcons/1406.png" group-title="3. Türkiye" timeshift="7",TR: Sinema Komedi 2 HD
+http://ru3.hls.gd/ch1406/mono.m3u8?token=gasanov.v2_0pRwiYUWBTxJzowwbmEr8r3mqWn9qQAsVrWFF3tdYQjJyAdh4_5ahWMjnmKrVZnqjI5PpEHxts5I
+#EXTINF:0 tvg-id="ch1457" tvg-name="ch1457" tvg-logo="http://hls.gd/images/chIcons/1457.png" group-title="3. Türkiye" timeshift="7",TR: Sinema Yerli
+http://ru3.hls.gd/ch1457/mono.m3u8?token=gasanov.v2_ezcncRubr53X4_rs6nyiquP4vW-NGS20btM0AbMY8XIHpnp36RCyMCMIgt88t0YHfthMavEeO_n-
+#EXTINF:0 tvg-id="ch1458" tvg-name="ch1458" tvg-logo="http://hls.gd/images/chIcons/1458.png" group-title="3. Türkiye" timeshift="7",TR: Sinema Yerli 2
+http://ru3.hls.gd/ch1458/mono.m3u8?token=gasanov.v2_3LpoExVdEuQ2KTqHnJ8YaP8yKN1PXb4FKhvyaDO6COgjjP0G9wL1As7unnEZmQjjas7SL6TQZ5kh
+#EXTINF:0 tvg-id="ch1375" tvg-name="ch1375" tvg-logo="http://hls.gd/images/chIcons/1375.png" group-title="3. Türkiye" timeshift="7",TR: Smart Cocuk HD
+http://ru3.hls.gd/ch1375/mono.m3u8?token=gasanov.v2_cr886GuKJioyjJBIedFdpoeHhBOB2CkuzyKF52Tcu0IKFPBFBhxIXZFUy-r0XIR70ttaA14-7lcs
+#EXTINF:0 tvg-id="ch1408" tvg-name="ch1408" tvg-logo="http://hls.gd/images/chIcons/1408.png" group-title="3. Türkiye" timeshift="7",TR: Spor Smart HD
+http://ru3.hls.gd/ch1408/mono.m3u8?token=gasanov.v2_XrfUh99Qn80L6j3bK0h44xpvJufrttPu_jcVfef_z0n2LRtTiVT4PbMeGYx22CdnMNWhE88pzUtn
+#EXTINF:0 tvg-id="ch1784" tvg-name="ch1784" tvg-logo="http://hls.gd/images/chIcons/1784.png" group-title="3. Türkiye" timeshift="7",TR: Spor Smart 2 HD
+http://ru3.hls.gd/ch1784/mono.m3u8?token=gasanov.v2_9nHP_3-CZLXlDLRMDpvPTw2Vt8L4qTAONyF0xB9-JHUcViYnsdu3GLMumu_QjETixVopnNkIUBHC
+#EXTINF:0 tvg-id="ch1409" tvg-name="ch1409" tvg-logo="http://hls.gd/images/chIcons/1409.png" group-title="3. Türkiye" timeshift="7",TR: Star TV HD
+http://ru3.hls.gd/ch1409/mono.m3u8?token=gasanov.v2_f25pXfTqv0hGPP8bTgAgx9ZjdaXyL3Go_2QAuuaDXg8P3oRu3Ne-mhZn6hgRl--TtoHHlWWC1-K9
+#EXTINF:0 tvg-id="ch1383" tvg-name="ch1383" tvg-logo="http://hls.gd/images/chIcons/1383.png" group-title="3. Türkiye" timeshift="7",TR: Semerkand TV HD
+http://ru3.hls.gd/ch1383/mono.m3u8?token=gasanov.v2_gg3xqvpkl8L9rxxT0LrhQr8fxgkFwqvnReKKCqpubU4jck7j4nzgRUwkmuLtKK9wB3ua1l5n1Sd4
+#EXTINF:0 tvg-id="ch1464" tvg-name="ch1464" tvg-logo="http://hls.gd/images/chIcons/1464.png" group-title="3. Türkiye" timeshift="7",TR: Tgrt Haber HD
+http://ru3.hls.gd/ch1464/mono.m3u8?token=gasanov.v2_36AmI32G3ywcchSTP86VLS0hQNNmAFnpuei7jE-El9mLwEgi7leOionVYHPSBiZhBNRjlt8WGyCh
+#EXTINF:0 tvg-id="ch2486" tvg-name="ch2486" tvg-logo="http://hls.gd/images/chIcons/2486.png" group-title="3. Türkiye" timeshift="7",TR: Tele1 HD
+http://ru3.hls.gd/ch2486/mono.m3u8?token=gasanov.v2_cHtMnIUeefyFsmnR6vhr65_2572T1a80zA97-cAx6nRvLhwZ9ds6pcUMsUJ1f7OXULs0nyK3q0h_
+#EXTINF:0 tvg-id="ch1410" tvg-name="ch1410" tvg-logo="http://hls.gd/images/chIcons/1410.png" group-title="3. Türkiye" timeshift="7",TR: Teve2 HD
+http://ru3.hls.gd/ch1410/mono.m3u8?token=gasanov.v2_CJNXrhXjc4rEAGW98aZeSv9mQzpYpXQcvqIY6-7WDkrzi3a-INE5l52ZjdsZKMavkjUIv7d7GuyP
+#EXTINF:0 tvg-id="ch1411" tvg-name="ch1411" tvg-logo="http://hls.gd/images/chIcons/1411.png" group-title="3. Türkiye" timeshift="7",TR: TLC HD
+http://ru3.hls.gd/ch1411/mono.m3u8?token=gasanov.v2_BOHQEmGRPYo8a0o9Y1sJnBDifRQpZN7NkrMc4VuB-7LNG-1l0E8VAzAeIeUhbm2DCRngQs2pGqnw
+#EXTINF:0 tvg-id="ch1455" tvg-name="ch1455" tvg-logo="http://hls.gd/images/chIcons/1455.png" group-title="3. Türkiye" timeshift="0",TR: TRT 4K UHD
+http://ru3.hls.gd/ch1455/mono.m3u8?token=gasanov.v2_pYWpMbynVDpnEcwssi5AdaNHdzHz7B2OTz125bnLariC-O3f3ScEsafzl7l0XBsfwpIhculIlL2D
+#EXTINF:0 tvg-id="ch1419" tvg-name="ch1419" tvg-logo="http://hls.gd/images/chIcons/1419.png" group-title="3. Türkiye" timeshift="7",TR: TRT 1 HD
+http://ru3.hls.gd/ch1419/mono.m3u8?token=gasanov.v2_i5T5H9usw6LcnMjzY1ZeA9l0p_vHG3nFly_vCaoQPmL6FfqULYHffnXapO2EzxCSKZ_PN8ABaa4L
+#EXTINF:0 tvg-id="ch2487" tvg-name="ch2487" tvg-logo="http://hls.gd/images/chIcons/2487.png" group-title="3. Türkiye" timeshift="7",TR: TRT 2 HD
+http://ru3.hls.gd/ch2487/mono.m3u8?token=gasanov.v2_CLj1wWiOD9C4ffGjBhbDLdaKe8EAwMaLIxxSMVSaJ5sZJRGFu6kgDSeS2gbb-_U2vws81vx9bHap
+#EXTINF:0 tvg-id="ch2488" tvg-name="ch2488" tvg-logo="http://hls.gd/images/chIcons/2488.png" group-title="3. Türkiye" timeshift="7",TR: TRT Diyanet HD
+http://ru3.hls.gd/ch2488/mono.m3u8?token=gasanov.v2_mzhX7DBYV8J5EskllTko4uu3gTtbUbvMH5UPyXZCfaqSyI9kjeSgfcuGLZfgagVneNy8kN8YHm4b
+#EXTINF:0 tvg-id="ch1412" tvg-name="ch1412" tvg-logo="http://hls.gd/images/chIcons/1412.png" group-title="3. Türkiye" timeshift="7",TR: TRT Belgesel HD
+http://ru3.hls.gd/ch1412/mono.m3u8?token=gasanov.v2_DWbXddPupbJJ3pSmCr7ujkil9DPC3pSM2MAUHIzNT6dpGkPME8cNJ4iVSlJf4qDtNNpLMznSKMu7
+#EXTINF:0 tvg-id="ch1414" tvg-name="ch1414" tvg-logo="http://hls.gd/images/chIcons/1414.png" group-title="3. Türkiye" timeshift="7",TR: TRT Haber HD
+http://ru3.hls.gd/ch1414/mono.m3u8?token=gasanov.v2_VJ85egXVJS1Lg7QIj_HNGqctjIYy-dWvTgbNFozI0pzXAMxCSSAnjvCywOEvNdMt1higtXzKlzZX
+#EXTINF:0 tvg-id="ch1415" tvg-name="ch1415" tvg-logo="http://hls.gd/images/chIcons/1415.png" group-title="3. Türkiye" timeshift="0",TR: TRT Muzik HD
+http://ru3.hls.gd/ch1415/mono.m3u8?token=gasanov.v2_IKezCMheqmY9v5Kdjs__wQg61H3CayJoDmzce89f2ABhgZpcbxE7E3Au-8vhkmoT6OBHdwYBGIfA
+#EXTINF:0 tvg-id="ch1416" tvg-name="ch1416" tvg-logo="http://hls.gd/images/chIcons/1416.png" group-title="3. Türkiye" timeshift="7",TR: TRT Spor HD
+http://ru3.hls.gd/ch1416/mono.m3u8?token=gasanov.v2_nRAinOzz7s7TQ4SKgOgQJ8CYsT6inLGI8sYXbWXkThVINJV1dAhhMuXN6q9-AGZJx5g4MRrwad_U
+#EXTINF:0 tvg-id="ch2474" tvg-name="ch2474" tvg-logo="http://hls.gd/images/chIcons/2474.png" group-title="3. Türkiye" timeshift="7",TR: TRT Spor Yildiz TV
+http://ru3.hls.gd/ch2474/mono.m3u8?token=gasanov.v2_StHskK3kVAgbum2fXSOz2Ki1CgWa0_5mgl2srEtXm-no5e18uHKm78OLMp3u03ICD4US0E-4B2UZ
+#EXTINF:0 tvg-id="ch1417" tvg-name="ch1417" tvg-logo="http://hls.gd/images/chIcons/1417.png" group-title="3. Türkiye" timeshift="7",TR: TRT Turk HD
+http://ru3.hls.gd/ch1417/mono.m3u8?token=gasanov.v2_nEqnaWpxBjALkp_BEkIfaDDtlE07BCdmIYpt0A5XZu8U9zlA3v6kF1G1NiNTS_ZfzFuVaYeF6rCu
+#EXTINF:0 tvg-id="ch1418" tvg-name="ch1418" tvg-logo="http://hls.gd/images/chIcons/1418.png" group-title="3. Türkiye" timeshift="7",TR: TRT World HD
+http://ru3.hls.gd/ch1418/mono.m3u8?token=gasanov.v2_Fn2nG-e0yrTJvqpqFR4iM3VdfLLCPv5zyytHO3Jgiptas8QAJfC06PPZX8nn3rkrWhI_UffdWvPv
+#EXTINF:0 tvg-id="ch1413" tvg-name="ch1413" tvg-logo="http://hls.gd/images/chIcons/1413.png" group-title="3. Türkiye" timeshift="7",TR: TRT Cocuk HD
+http://ru3.hls.gd/ch1413/mono.m3u8?token=gasanov.v2_D6Rqzb0qkTphyYu42AALkw7gr6crCkE8Eo0QftcL9kcnvcLX64ZcKBNTcmhYq6E-CWdoi8Shonm4
+#EXTINF:0 tvg-id="ch1359" tvg-name="ch1359" tvg-logo="http://hls.gd/images/chIcons/1359.png" group-title="3. Türkiye" timeshift="7",TR: TRT Avaz HD
+http://ru3.hls.gd/ch1359/mono.m3u8?token=gasanov.v2_IjLPUsTe_gS1v-dvw9AfJYI1VzYvHSo_HV-vuLysfNzW2K5etlt4pqY1KNa3aXzeG5d-mTFDf0FT
+#EXTINF:0 tvg-id="ch1374" tvg-name="ch1374" tvg-logo="http://hls.gd/images/chIcons/1374.png" group-title="3. Türkiye" timeshift="0",TR: TRT Eba TV Ortaokul HD
+http://ru3.hls.gd/ch1374/mono.m3u8?token=gasanov.v2_tv8MO5VKSpX8vJj6XXeRTEOD6dHldJSBQyDpF2drXC4DBCMnrS_yv1ftfpdq-6yYK42UweB_N9JI
+#EXTINF:0 tvg-id="ch1420" tvg-name="ch1420" tvg-logo="http://hls.gd/images/chIcons/1420.png" group-title="3. Türkiye" timeshift="7",TR: TV 100 HD
+http://ru3.hls.gd/ch1420/mono.m3u8?token=gasanov.v2_RL7DrsH4Gh3hSNI5FzP1OsqL4qOHt8CkjB6ukvH6MMnM2G5Dk2QC4GtDJ590qXWBi1lVz2lwCgC0
+#EXTINF:0 tvg-id="ch1421" tvg-name="ch1421" tvg-logo="http://hls.gd/images/chIcons/1421.png" group-title="3. Türkiye" timeshift="7",TR: Meltem TV HD
+http://ru3.hls.gd/ch1421/mono.m3u8?token=gasanov.v2_ujN_EnzUfp-g2bztCnT7QT_fvvkCb5C7NUlZc1jPpVD71DPIVogLDKiVpybJxSdeDeVhsEIwEhgn
+#EXTINF:0 tvg-id="ch1422" tvg-name="ch1422" tvg-logo="http://hls.gd/images/chIcons/1422.png" group-title="3. Türkiye" timeshift="7",TR: TV24 HD
+http://ru3.hls.gd/ch1422/mono.m3u8?token=gasanov.v2_dVBFCeSK30t5afjJIdmNISZjEmawbzIBszIkyqsko9mmaGoSikG4MlXDrhwaMyMb3YX7qLHx8M4T
+#EXTINF:0 tvg-id="ch1460" tvg-name="ch1460" tvg-logo="http://hls.gd/images/chIcons/1460.png" group-title="3. Türkiye" timeshift="7",TR: TV 4 HD
+http://ru3.hls.gd/ch1460/mono.m3u8?token=gasanov.v2_ZoEeYADoizCHJ-0QPxw1raiYCGfrnF8A--rGpVsPbEPOI7RmfgzK_rR0MnlpyAGY0cvPbaD_NXNf
+#EXTINF:0 tvg-id="ch1423" tvg-name="ch1423" tvg-logo="http://hls.gd/images/chIcons/1423.png" group-title="3. Türkiye" timeshift="7",TR: TV8 HD
+http://ru3.hls.gd/ch1423/mono.m3u8?token=gasanov.v2_bNBlylrO0BqdzVK7JlxZyliWRSlP6GmBd1JXBOOzRDOXhuML8imuMV7Ggs8MlmO8wAY7c3KdSOE4
+#EXTINF:0 tvg-id="ch1348" tvg-name="ch1348" tvg-logo="http://hls.gd/images/chIcons/1348.png" group-title="3. Türkiye" timeshift="7",TR: TV 8.5 HD
+http://ru3.hls.gd/ch1348/mono.m3u8?token=gasanov.v2_aJiE54KyH2DfXYnYz7dXOLfL9svR9gebpHhiy6gm2YbVMHPJtaqjT0ToRClRdzaS-Evq-rHK41Nm
+#EXTINF:0 tvg-id="ch1451" tvg-name="ch1451" tvg-logo="http://hls.gd/images/chIcons/1451.png" group-title="3. Türkiye" timeshift="7",TR: Tivibu Spor 1 HD
+http://ru3.hls.gd/ch1451/mono.m3u8?token=gasanov.v2_DWlJ-ZxYRylPGqQf5jUDss6xsK4783uyh-frAxNYgXp5YO26a3rCo6izQu_AnXoCcQooiDWiJkYf
+#EXTINF:0 tvg-id="ch1452" tvg-name="ch1452" tvg-logo="http://hls.gd/images/chIcons/1452.png" group-title="3. Türkiye" timeshift="7",TR: Tivibu Spor 2 HD
+http://ru3.hls.gd/ch1452/mono.m3u8?token=gasanov.v2_hZ4VOOBBHAdeA-h9DnGI4kLIni7Syz70ECx2R5UCxWSDEhDNg-i4JG_bWZMBFFyWXr_5epcNtaX5
+#EXTINF:0 tvg-id="ch1453" tvg-name="ch1453" tvg-logo="http://hls.gd/images/chIcons/1453.png" group-title="3. Türkiye" timeshift="7",TR: Tivibu Spor 3 HD
+http://ru3.hls.gd/ch1453/mono.m3u8?token=gasanov.v2_v_nM5PahCVbtDaF6eoUYe9xKSDVXp0JdUQVQfFEIxa5RGlboovK6sIYkCeSjBP0WH16x8JTFuLfs
+#EXTINF:0 tvg-id="ch1347" tvg-name="ch1347" tvg-logo="http://hls.gd/images/chIcons/1347.png" group-title="3. Türkiye" timeshift="0",TR: Tivibu Spor 4 HD
+http://ru3.hls.gd/ch1347/mono.m3u8?token=gasanov.v2_hrbtOe3H4OTLe5E_N-jAqgAHvzHtdzmqwc0I7HDeQ1JDhHIAkJrg7p3o02K8RIfuX82S00AbfNJX
+#EXTINF:0 tvg-id="ch1783" tvg-name="ch1783" tvg-logo="http://hls.gd/images/chIcons/1783.png" group-title="3. Türkiye" timeshift="0",TR: Ulke TV HD
+http://ru3.hls.gd/ch1783/mono.m3u8?token=gasanov.v2_eF-YsclDIa0jHm_qY35Ej8pFbaXAhL2632SrkCOBR3vvbRIsHxPpcPlkRG2HQ1USbELMIYj0FmYX
+#EXTINF:0 tvg-id="ch1456" tvg-name="ch1456" tvg-logo="http://hls.gd/images/chIcons/1456.png" group-title="3. Türkiye" timeshift="0",TR: Yaban TV HD
+http://ru3.hls.gd/ch1456/mono.m3u8?token=gasanov.v2_OuPdp5y34Qvm_r-K3tDbyvYLU0WRtIzysu6XnaQ-modYFYZZWbY724nsgrAEG1NFTWi_YuCPANZg
+#EXTINF:0 tvg-id="ch350" tvg-name="ch350" tvg-logo="http://hls.gd/images/chIcons/350.png" group-title="3. Türkiye" timeshift="1",TR: Kukuli TV HD
+http://ru3.hls.gd/ch350/mono.m3u8?token=gasanov.v2_-FAUJn3B5EkEnVNR6wtN0Rm18daSJlWXqgn_Mullj3Bwu1tk-dEwzekYkxPY25euSodAOX2-APY
+#EXTINF:0 tvg-id="ch1345" tvg-name="ch1345" tvg-logo="http://hls.gd/images/chIcons/1345.png" group-title="3. Türkiye" timeshift="0",TR: Pijamaskeliler HD
+http://ru3.hls.gd/ch1345/mono.m3u8?token=gasanov.v2_v60ICuBI6ts_UoLoJJgLZdvzHkAoOEiokwjw4NUaLLxYAowga03Irx1UH-vJVt2WT1lU3cqN8m6L
+#EXTINF:0 tvg-id="ch1994" tvg-name="ch1994" tvg-logo="http://hls.gd/images/chIcons/1994.png" group-title="3. Türkiye" timeshift="0",TR: Exxen 1 HD
+http://ru3.hls.gd/ch1994/mono.m3u8?token=gasanov.v2_nOU3xRRr8yFARUuH8GWEFvkALPiEvQKlX4jTVP9cE0CQ2BHJmQ7kIMB3fAN5LXK2K2ZqLpAadWzD
+#EXTINF:0 tvg-id="ch1995" tvg-name="ch1995" tvg-logo="http://hls.gd/images/chIcons/1995.png" group-title="3. Türkiye" timeshift="0",TR: Exxen 2 HD
+http://ru3.hls.gd/ch1995/mono.m3u8?token=gasanov.v2_AxJOtzTRkjtfAHqHXbtEmzlR5YSfrtnGy3KHZqxGEUUDMfV2Rxb7TYiwHbCtkvz6RDa9O0kFEIQA
+#EXTINF:0 tvg-id="ch1996" tvg-name="ch1996" tvg-logo="http://hls.gd/images/chIcons/1996.png" group-title="3. Türkiye" timeshift="0",TR: Exxen 3 HD
+http://ru3.hls.gd/ch1996/mono.m3u8?token=gasanov.v2_4Q7PjnCUKvzcAnaVlmwoma8jtJad7jD3_H06GaF-tzeG0XkT3hmGzScFTten2XZLIDcQ2I9NDTGU
+#EXTINF:0 tvg-id="ch1997" tvg-name="ch1997" tvg-logo="http://hls.gd/images/chIcons/1997.png" group-title="3. Türkiye" timeshift="0",TR: Exxen 4 HD
+http://ru3.hls.gd/ch1997/mono.m3u8?token=gasanov.v2_yCCxmwf8JTmg9Eh4tcTjATawvjPJVNwHg2xxTYNFoYoWR1Q7wKKnpqu2L7bFUyOwaUpkGPr5J2zT
+#EXTINF:0 tvg-id="ch1998" tvg-name="ch1998" tvg-logo="http://hls.gd/images/chIcons/1998.png" group-title="3. Türkiye" timeshift="0",TR: Exxen 5 HD
+http://ru3.hls.gd/ch1998/mono.m3u8?token=gasanov.v2_jDLsX8CxeERmAQPvr-_LpvnJBZ6CYgNpfaL_x_2tSfx2e4v6jHz6rwPliS0ySmS0ilkBECiYC2hW
+#EXTINF:0 tvg-id="ch1999" tvg-name="ch1999" tvg-logo="http://hls.gd/images/chIcons/1999.png" group-title="3. Türkiye" timeshift="0",TR: Exxen 6 HD
+http://ru3.hls.gd/ch1999/mono.m3u8?token=gasanov.v2_WcmYdrq0uOny94ZDX_275saJY0QJJx72jzxKO2Bw2PBY7rN-ZU73Zxp3h1Sz15VxkqMNAIXys0fg
+#EXTINF:0 tvg-id="ch2000" tvg-name="ch2000" tvg-logo="http://hls.gd/images/chIcons/2000.png" group-title="3. Türkiye" timeshift="0",TR: Exxen 7 HD
+http://ru3.hls.gd/ch2000/mono.m3u8?token=gasanov.v2_J5KGJjUrBf0NaIbvUBbuMECZsw3RPUbGUFkFQZ4wNLUBVYokSuU9kOPFCxC6ttMH48pQcx4IQnnJ
+#EXTINF:0 tvg-id="ch2001" tvg-name="ch2001" tvg-logo="http://hls.gd/images/chIcons/2001.png" group-title="3. Türkiye" timeshift="0",TR: Exxen 8 HD
+http://ru3.hls.gd/ch2001/mono.m3u8?token=gasanov.v2_cBcTWXpK-Xa8KcVIP983Ri4l0KrSqE04GjjqsVn1gE6DdO_R8xJO_BuaO1tklHbvMI5KdZIuISN5
+#EXTINF:0 tvg-id="ch3825" tvg-name="ch3825" tvg-logo="http://hls.gd/images/chIcons/3825.png" group-title="3. Türkiye" timeshift="0",TR: Tabii Spor HD
+http://ru3.hls.gd/ch3825/mono.m3u8?token=gasanov.v2_UN9ulE8tIvhW98GXERgpweZ55nHwdG00tVoHnAPakUUJOOTFZp-3CPwuSksIm8pyw3b1sVZRdOZW
+#EXTINF:0 tvg-id="ch3043" tvg-name="ch3043" tvg-logo="http://hls.gd/images/chIcons/3043.png" group-title="3. Türkiye" timeshift="0",TR: Tabii Spor 1 HD
+http://ru3.hls.gd/ch3043/mono.m3u8?token=gasanov.v2_gU0Y50eux6rtRKsnbJV4U7WSivlEfUs5Sc57K7UyxE5yT9xlAvr4NkdJlfw-9hOYmrT0VcLsmxVx
+#EXTINF:0 tvg-id="ch3044" tvg-name="ch3044" tvg-logo="http://hls.gd/images/chIcons/3044.png" group-title="3. Türkiye" timeshift="0",TR: Tabii Spor 2 HD
+http://ru3.hls.gd/ch3044/mono.m3u8?token=gasanov.v2_sGoxY1Nhm0wErYxKfiVKd-updQ6C2Y7-_k4SZZ5qq_8Pd-AB1gxsGdck_bma2MmTfadVsNVk1kFV
+#EXTINF:0 tvg-id="ch3045" tvg-name="ch3045" tvg-logo="http://hls.gd/images/chIcons/3045.png" group-title="3. Türkiye" timeshift="0",TR: Tabii Spor 3 HD
+http://ru3.hls.gd/ch3045/mono.m3u8?token=gasanov.v2_P37F-foCSola8_1gU0Jc2eFJyuok88pkR_fSYLpNlsyjFtG3QGbvPxDCb_E1uBhnVCMiN_an36sJ
+#EXTINF:0 tvg-id="ch3046" tvg-name="ch3046" tvg-logo="http://hls.gd/images/chIcons/3046.png" group-title="3. Türkiye" timeshift="0",TR: Tabii Spor 4 HD
+http://ru3.hls.gd/ch3046/mono.m3u8?token=gasanov.v2_KbhSTx4LyXc5gTf-YCogcBOB_ezzn8Oj-CBUbWCjG3VBGSyM7_MsX0G0wdHq_Wk9kFKLxFAQjuxx
+#EXTINF:0 tvg-id="ch3047" tvg-name="ch3047" tvg-logo="http://hls.gd/images/chIcons/3047.png" group-title="3. Türkiye" timeshift="0",TR: Tabii Spor 5 HD
+http://ru3.hls.gd/ch3047/mono.m3u8?token=gasanov.v2_5feUSNp90V71htwlHzFdH7cwIsTGQkO_VhyUqq1hA8cNaQ-_OB46OT-vVxfN7FBEHwN9ZVgzNEWm
+#EXTINF:0 tvg-id="ch3048" tvg-name="ch3048" tvg-logo="http://hls.gd/images/chIcons/3048.png" group-title="3. Türkiye" timeshift="0",TR: Tabii Spor 6 HD
+http://ru3.hls.gd/ch3048/mono.m3u8?token=gasanov.v2_GLHvC-qhvcaXEbdJirInfe-lWZkg4Wgya1a37BkSwiuJYS4mEQM2gsFFUDwdxvq3-y3g3EMO2gsE
