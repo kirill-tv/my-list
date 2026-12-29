@@ -4085,6 +4085,263 @@ http://cdntv.online/high/tcle1wzbv7/2211.m3u8
 #EXTGRP:🎬 Clarity 4K
 http://cdntv.online/high/tcle1wzbv7/2212.m3u8
 
+
+
+
+
+
+
+http://217.114.43.113:8080/channel/n3d9d6012/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31876" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7ffff300-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/L82cVLp85bnybKHb7gyHT1geDyPBB5.png",SuzukI TV Восьмидесятые
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/7ffff300/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31869" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n38eb54b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/SbdA55UuOdPn3zew1ZxpCNf6LM4nGI.png",SuzukI TV Жуки
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n38eb54b/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31725" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n6e942f8-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/aPcRQfIFfJK0bmQNB8EchN6kVTmXC4.png",SuzuS Marvel TV
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n6e942f8/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31733" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n6161d288-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/RfKoa1qTILmhpoD0uAfdaehvsbcaYC.png",SuzuS Music TV
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n6161d288/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32953" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n319696f7-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/67aWcL6mHHRaEtA0ht7j7IT4zgkP4z.png",SuzuS TV  Тинтобрассовский
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n319696f7/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31871" catchup="default" catchup-source="http://217.114.43.113:8080/archive/422f95f9-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/4BTUV1IQUMzTUpagaIsrV46407igV0.png",SuzuS TV ACTION
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/422f95f9/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31744" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n443847b3-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/8WFjT04D29dZTE7cZIrUDOHgY2sWpc.png",SuzuS TV Adventure
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n443847b3/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32931" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n7b304903-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/sMnuAttsHTdJi6DM2UmCRuAbbYSUbo.png",SuzuS TV Beest Кун-фу-Карате+
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n7b304903/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31886" catchup="default" catchup-source="http://217.114.43.113:8080/archive/3b44a925-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/RPwRNbLZqBFAsWVL5nEstqrh8j0s8P.png",SuzuS TV BEETLES
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/3b44a925/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31738" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n5d843415-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/hMCb6WtJANbj8XPapyKbZ5rUVKPv4z.png",SuzuS TV Cartoon
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n5d843415/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31746" catchup="default" catchup-source="http://217.114.43.113:8080/archive/47bd02d4-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/HTZeUTWgVlM5s5HFVM4j29gOp82NRc.png",SuzuS TV Cinema
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/47bd02d4/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32856" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n501ca7dc-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/vt7FmPqrAOfNDNqRys1kHNWMcAtfAz.png",SuzuS TV Cinemax
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n501ca7dc/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31741" catchup="default" catchup-source="http://217.114.43.113:8080/archive/48111a7c-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/VXAiyWG0xfM6erbw4Kk1DGdsAGcYhO.png",SuzuS TV Comedy
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/48111a7c/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32144" catchup="default" catchup-source="http://217.114.43.113:8080/archive/4811295b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/3CqArU2Gx72sKxLwuczipG0eV0PxTn.png",SuzuS TV Comics
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/4811295b/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31866" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n2212b913-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/k05gVeSqq3REFYyxNPJde3AXGqxoDW.png",SuzuS TV Discovery
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n2212b913/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31874" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7a388491-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/jv2nOzoZCX032vnUoOChnDCdGH9Y55.png",SuzuS TV DuckTales
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/7a388491/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31742" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n24d676c8-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/PsjOUDckfRGJNV3Z5IZ1XqlViSzGUJ.png",SuzuS TV Fantastic
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n24d676c8/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31870" catchup="default" catchup-source="http://217.114.43.113:8080/archive/4ec9d56d-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/nJrQfiW5S5gVgiuheOKQq0nvOPAV7g.png",SuzuS TV HORROR
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/4ec9d56d/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32076" catchup="default" catchup-source="http://217.114.43.113:8080/archive/26783720-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/TxJcE5HIAWPqmAcgmpLSIIwqlVhaMm.png",SuzuS TV KINOPOISK
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/26783720/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32195" catchup="default" catchup-source="http://217.114.43.113:8080/archive/51fe05f-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/tNXg8Uv4KeBJb9khll4cDy5Th7E8jF.png",SuzuS TV Kinorating
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/51fe05f/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32173" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n7a725a5-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/WDB0J9fqXlCnrW6xiQ7pW8lIyHKSTJ.png",SuzuS TV Kinozakaz
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n7a725a5/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31860" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n5f028c39-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/Tw2Rp45RDxkyQF0KQ0e8ww76RRcKT3.png",SuzuS TV Lost
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n5f028c39/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31989" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7ea9896a-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/4nI926xSpghXjUJwtDeegG9pvGXyr9.png",SuzuS TV MAGIC
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/7ea9896a/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31740" catchup="default" catchup-source="http://217.114.43.113:8080/archive/585ecd62-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/qoeEuX4Nzy2Mhvnbu0oCfkA6YCnOXL.png",SuzuS TV Marvel
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/585ecd62/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31743" catchup="default" catchup-source="http://217.114.43.113:8080/archive/nb52a6a7-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/SMohZjevmTQBOHEj1nvX1vCRszoGtm.png",SuzuS TV Mix
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/nb52a6a7/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31735" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7ec1d5e2-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/rSGP3PIwmN6B1FNAQlXalgMmNHImvW.png",SuzuS TV Music
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/7ec1d5e2/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31737" catchup="default" catchup-source="http://217.114.43.113:8080/archive/nb52a363-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/qr5UfO5zik35InYGzz8Ndc9uXS8Zs3.png",SuzuS TV New
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/nb52a363/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31868" catchup="default" catchup-source="http://217.114.43.113:8080/archive/3607ace9-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/vtAu1JnpJMg3A969GQbG6D2qH8gzNJ.png",SuzuS TV PREMIER
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/3607ace9/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32963" catchup="default" catchup-source="http://217.114.43.113:8080/archive/2c96bbfd-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/xArrHfAyRDjAK2FDZqA78nXtjRd06q.png",SuzuS TV Premium Cine Crime INVESTIGATION
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/2c96bbfd/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32947" catchup="default" catchup-source="http://217.114.43.113:8080/archive/51784c6f-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/8H7ztCWcyCDi5PR8poDV6YCVWfmFD9.png",SuzuS TV Rating TruMotion HD
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/51784c6f/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32660" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n3e26a133-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/3D1Zpq1zvb69FMe1p76aVDcyYR93Xi.png",SuzuS TV Reality
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n3e26a133/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32958" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n61cdcb6c-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/lqNyCrHz1E41m3ueAwDQWa7w0bOhNH.png",SuzuS TV Romantic
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n61cdcb6c/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31739" catchup="default" catchup-source="http://217.114.43.113:8080/archive/62d40dd7-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/20ezZ4siKn2XblUpROhHfTrTxFXgFR.png",SuzuS TV Serial
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/62d40dd7/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31867" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n5eff5e7e-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/oERHFOpUHYFQOeSR6IFVjSD1QbgyPU.png",SuzuS TV Solo
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n5eff5e7e/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31736" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7f140f31-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/SglmDlG9w66qR9ggPJ6r44qEiFy8yk.png",SuzuS TV Sport
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/7f140f31/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32661" catchup="default" catchup-source="http://217.114.43.113:8080/archive/4d26ae61-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/zJKwlLufpLLI3NQ0k5xXjmypx5GDgw.png",SuzuS TV Survival
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/4d26ae61/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31734" catchup="default" catchup-source="http://217.114.43.113:8080/archive/nb528902-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/TQKy5QFjD09lDAOOdVOHVY6sT1E9TH.png",SuzuS TV VHS
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/nb528902/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31875" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n2dcc74cf-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/TCChaq3iQ9yOFAAPtmugWjxW7I6guX.png",SuzuS TV Witcher
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n2dcc74cf/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32141" catchup="default" catchup-source="http://217.114.43.113:8080/archive/3bcc626b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/2hvXS3ndugYpEwCcpElkk0uXgXWtq3.png",SuzuS TV ZOOMCOMFORTA
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/3bcc626b/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32922" catchup="default" catchup-source="http://217.114.43.113:8080/archive/cd4bae-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/HrT0tnfYUomjg1RYwSareiIifpxxPV.png",SuzuS TV Адаптивное
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/cd4bae/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32895" catchup="default" catchup-source="http://217.114.43.113:8080/archive/fdd1909-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/LUsRROJvpLzwZfkgRxvTgoMSgHL4cM.png",SuzuS TV Арни Шварценфигель
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/fdd1909/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32102" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n4a6d04c8-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/y0XIgGX4kVltxN7niCe54wvG3SlP8t.png",SuzuS TV Бабай
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n4a6d04c8/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32666" catchup="default" catchup-source="http://217.114.43.113:8080/archive/53783100-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/UkZch5ZpjPBcSTztzZ6qcu304dOmNP.png",SuzuS TV Бригада 90-е
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/53783100/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32131" catchup="default" catchup-source="http://217.114.43.113:8080/archive/664397c6-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/yprNm22PKPIh8SKdezKq21a0OT4gEW.png",SuzuS TV Вампирский
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/664397c6/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32132" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n31d75998-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/dOM9CG6zlg7G8eXuuFSFmjyuYiyKtm.png",SuzuS TV Викинговое
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n31d75998/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32853" catchup="default" catchup-source="http://217.114.43.113:8080/archive/62492df6-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/8gVDdgAi8qlYou0MmCOtBKFFyTzZLO.png",SuzuS TV Воронины
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/62492df6/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32115" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n4a581e4a-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/GC9aFSDUtxkz0ZNITFZM3Bi7z2y3wQ.png",SuzuS TV Вояка
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n4a581e4a/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32140" catchup="default" catchup-source="http://217.114.43.113:8080/archive/71007ae7-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/8o0R68k1eqFwo6asw4Z2ZTpLSxLQ7z.png",SuzuS TV Галустянское
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/71007ae7/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31880" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n4a47f6a2-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/OccmsKXfoiNIDv6BA1NTymtsSrcwub.png",SuzuS TV Гусар
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n4a47f6a2/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32672" catchup="default" catchup-source="http://217.114.43.113:8080/archive/480fe71-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/TQe5LXetnC7AN6MH204UXKlkxF2KvR.png",SuzuS TV Ералаш
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/480fe71/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31873" catchup="default" catchup-source="http://217.114.43.113:8080/archive/6ab4e91d-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/j61KDe7EuxMFLfe84R9RBpkYxcYr09.png",SuzuS TV Забавное
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/6ab4e91d/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32138" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n15425561-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/yTHWbxA06CJ17tA0Ox0pKIxrle0siv.png",SuzuS TV Зона комфорта
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n15425561/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32116" catchup="default" catchup-source="http://217.114.43.113:8080/archive/126efd26-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/dB46l9nqXKz459TuaW2AKHZK2eWVYt.png",SuzuS TV Иванько
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/126efd26/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32834" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n6768d935-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/fbg3ovSgeykCZ32nH9kla00c7EcuaE.png",SuzuS TV Игра в кальмара
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n6768d935/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31877" catchup="default" catchup-source="http://217.114.43.113:8080/archive/262e2373-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/IJg3XSS7hKOG3qQzHARVw2WwrUQx5I.png",SuzuS TV Интерны
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/262e2373/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32662" catchup="default" catchup-source="http://217.114.43.113:8080/archive/nef2d3f7-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/3Ati0Qa5FqEXlJ3t6Sk8s7ShnTOGgs.png",SuzuS TV Киберпанк
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/nef2d3f7/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31885" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n5d1450c5-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/xXyJtOHdLn1gON32iEmtfMK0NF1Mn5.png",SuzuS TV Космозоо
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n5d1450c5/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32960" catchup="default" catchup-source="http://217.114.43.113:8080/archive/2604b525-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/JRJa2tHOzX8sVZJQog9uKP2TrkeaZV.png",SuzuS TV Криминальное
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/2604b525/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32962" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n4853fc09-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/LcY0LOlPNkhLSKP6Vg24y3TdX5hjQ3.png",SuzuS TV Криминальное 2
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n4853fc09/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32664" catchup="default" catchup-source="http://217.114.43.113:8080/archive/44911365-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/OH9jYosel5zNVLwP2I4d8cfUieQwkx.png",SuzuS TV Мама будет против
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/44911365/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31887" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7e376ab9-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/B3ZqNagWjmzoqUttzVSR2kDGbvbbaz.png",SuzuS TV Маша и Ведмедь
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/7e376ab9/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32909" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n4c5101c-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/10fAux4SkmNUsGMqGT5hPgmY2Ob31t.png",SuzuS TV Монстры
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n4c5101c/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32915" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n169b9141-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/msREIOCKE0qSXfdMstxw74HfLtNh1D.png",SuzuS TV Мотивирующее
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n169b9141/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32934" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n36232149-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/u1HPyD1BwTPeaVS32rog8G8N8zm37D.png",SuzuS TV Новогодний движ
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n36232149/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32797" catchup="default" catchup-source="http://217.114.43.113:8080/archive/193f7985-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/4KH4t1bVPLQ3YNLkj7pLx8LSH8c1rs.png",SuzuS TV Ну погоди
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/193f7985/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31863" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n49b06d77-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/vcDvkYH2oTDtcYQI4qgn9l67IoOLZ5.png",SuzuS TV Ольга
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n49b06d77/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32117" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n7a7dd43a-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/W7Rvs7ETQziES6c699sHAUDjwvNysl.png",SuzuS TV Полицейский с Рублёвки
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n7a7dd43a/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31879" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n341338df-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/X1UJrypYw6XUnapg7mwH7h2ue6HlJu.png",SuzuS TV ПОЛЯРНЫЙ
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n341338df/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32120" catchup="default" catchup-source="http://217.114.43.113:8080/archive/50b2c52b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/n1rjdZWEfD9TkUq0OkNzoEDNtOMlBI.png",SuzuS TV Реальные пацаны
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/50b2c52b/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32098" catchup="default" catchup-source="http://217.114.43.113:8080/archive/34520888-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/y0uZZQgWpSv1WxwC10GIHQGzPSufHZ.png",SuzuS TV Симпсоны
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/34520888/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32663" catchup="default" catchup-source="http://217.114.43.113:8080/archive/18b70546-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/ygZchatfZ6RLtXqPzbkdotlN4aC6Yu.png",SuzuS TV Слепая
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/18b70546/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31862" catchup="default" catchup-source="http://217.114.43.113:8080/archive/53b52421-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/Mz14eUBdjMOvyXHoBhjK001e78CuVT.png",SuzuS TV Слово пацана
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/53b52421/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32119" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n1212fa8b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/bmIK1bV5rArDL9zUmtiCWl6NWBzxTK.png",SuzuS TV Супер Ивановы
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n1212fa8b/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32125" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n9857600-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/dRMv1eObbtJTOEo43kw7w5Dywz9ZjG.png",SuzuS TV ТЕРМИНАТОРНЫЙ
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n9857600/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32910" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n6682c99f-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/AZ1VBlfuNdzgIow1KO8KyVR4PawQcC.png",SuzuS TV Трагичное
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n6682c99f/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32917" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n471f6233-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/1wGVPxbZH5ceawHfcE2AAQeQGNQcuJ.png",SuzuS TV Трогательный
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n471f6233/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31878" catchup="default" catchup-source="http://217.114.43.113:8080/archive/1c3e1262-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/wHxPw3InaJ6emSPp6UFzHObdQxKpaG.png",SuzuS TV Универ
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/1c3e1262/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32121" catchup="default" catchup-source="http://217.114.43.113:8080/archive/1dac3757-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/F40Mdy2YZmhRt76TjGHaoFnkHdzhU3.png",SuzuS TV Физрук
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/1dac3757/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31861" catchup="default" catchup-source="http://217.114.43.113:8080/archive/67e55f3b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/nyg4SLdzOZVKr6PlQjUyyMMXjjrMnU.png",SuzuS TV Чернобыль
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/67e55f3b/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32899" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n7950c42c-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/HzofoIwsnVBSBIIT8zImB6xHoDp4wR.png",SuzuS TV Черный юмор
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/n7950c42c/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv31745" catchup="default" catchup-source="http://217.114.43.113:8080/archive/f0d31a0-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/lhePp4ofDygoOCtyAtJIC8S9zVzMz6.png",SuzuS TV Чип и Дейл
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/f0d31a0/index.m3u8?q=18335474e221f538071bcde2a75aec08
+#EXTINF:-1 group-title="🍿 SuzuS TV" tvg-id="ttv32907" catchup="default" catchup-source="http://217.114.43.113:8080/archive/nb43b2f6-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/c306w8i0aLGs9DRI3T869WPQuQnNNY.png",SuzuS TV Шоу
+#EXTGRP:🍿 SuzuS TV
+http://217.114.43.113:8080/channel/nb43b2f6/index.m3u8?q=18335474e221f538071bcde2a75aec08
+
+
+
+
 http://serv8.iptv11.com:8080/975/video.m3u8?token=7EF6B535A2D0D
 #EXTGRP:🍿 Play-X (Только с VPN)
 http://serv8.iptv11.com:8080/975/video.m3u8?token=7EF6B535A2D0D
@@ -9498,252 +9755,6 @@ http://217.114.43.113:8080/channel/2126e7e4/index.m3u8?q=18335474e221f538071bcde
 #EXTINF:-1 group-title="Авторские" tvg-id="ttv31681" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n3d9d6012-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/gSoctd7yJS48kAIKZzoJlPXy5PPRz8.png",StarGate
 #EXTGRP:Авторские
 http://217.114.43.113:8080/channel/n3d9d6012/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31876" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7ffff300-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/L82cVLp85bnybKHb7gyHT1geDyPBB5.png",SuzukI TV Восьмидесятые
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/7ffff300/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31869" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n38eb54b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/SbdA55UuOdPn3zew1ZxpCNf6LM4nGI.png",SuzukI TV Жуки
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n38eb54b/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31725" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n6e942f8-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/aPcRQfIFfJK0bmQNB8EchN6kVTmXC4.png",SuzuS Marvel TV
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n6e942f8/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31733" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n6161d288-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/RfKoa1qTILmhpoD0uAfdaehvsbcaYC.png",SuzuS Music TV
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n6161d288/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32953" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n319696f7-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/67aWcL6mHHRaEtA0ht7j7IT4zgkP4z.png",SuzuS TV  Тинтобрассовский
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n319696f7/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31871" catchup="default" catchup-source="http://217.114.43.113:8080/archive/422f95f9-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/4BTUV1IQUMzTUpagaIsrV46407igV0.png",SuzuS TV ACTION
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/422f95f9/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31744" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n443847b3-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/8WFjT04D29dZTE7cZIrUDOHgY2sWpc.png",SuzuS TV Adventure
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n443847b3/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32931" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n7b304903-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/sMnuAttsHTdJi6DM2UmCRuAbbYSUbo.png",SuzuS TV Beest Кун-фу-Карате+
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n7b304903/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31886" catchup="default" catchup-source="http://217.114.43.113:8080/archive/3b44a925-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/RPwRNbLZqBFAsWVL5nEstqrh8j0s8P.png",SuzuS TV BEETLES
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/3b44a925/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31738" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n5d843415-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/hMCb6WtJANbj8XPapyKbZ5rUVKPv4z.png",SuzuS TV Cartoon
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n5d843415/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31746" catchup="default" catchup-source="http://217.114.43.113:8080/archive/47bd02d4-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/HTZeUTWgVlM5s5HFVM4j29gOp82NRc.png",SuzuS TV Cinema
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/47bd02d4/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32856" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n501ca7dc-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/vt7FmPqrAOfNDNqRys1kHNWMcAtfAz.png",SuzuS TV Cinemax
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n501ca7dc/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31741" catchup="default" catchup-source="http://217.114.43.113:8080/archive/48111a7c-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/VXAiyWG0xfM6erbw4Kk1DGdsAGcYhO.png",SuzuS TV Comedy
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/48111a7c/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32144" catchup="default" catchup-source="http://217.114.43.113:8080/archive/4811295b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/3CqArU2Gx72sKxLwuczipG0eV0PxTn.png",SuzuS TV Comics
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/4811295b/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31866" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n2212b913-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/k05gVeSqq3REFYyxNPJde3AXGqxoDW.png",SuzuS TV Discovery
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n2212b913/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31874" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7a388491-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/jv2nOzoZCX032vnUoOChnDCdGH9Y55.png",SuzuS TV DuckTales
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/7a388491/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31742" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n24d676c8-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/PsjOUDckfRGJNV3Z5IZ1XqlViSzGUJ.png",SuzuS TV Fantastic
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n24d676c8/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31870" catchup="default" catchup-source="http://217.114.43.113:8080/archive/4ec9d56d-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/nJrQfiW5S5gVgiuheOKQq0nvOPAV7g.png",SuzuS TV HORROR
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/4ec9d56d/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32076" catchup="default" catchup-source="http://217.114.43.113:8080/archive/26783720-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/TxJcE5HIAWPqmAcgmpLSIIwqlVhaMm.png",SuzuS TV KINOPOISK
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/26783720/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32195" catchup="default" catchup-source="http://217.114.43.113:8080/archive/51fe05f-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/tNXg8Uv4KeBJb9khll4cDy5Th7E8jF.png",SuzuS TV Kinorating
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/51fe05f/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32173" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n7a725a5-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/WDB0J9fqXlCnrW6xiQ7pW8lIyHKSTJ.png",SuzuS TV Kinozakaz
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n7a725a5/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31860" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n5f028c39-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/Tw2Rp45RDxkyQF0KQ0e8ww76RRcKT3.png",SuzuS TV Lost
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n5f028c39/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31989" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7ea9896a-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/4nI926xSpghXjUJwtDeegG9pvGXyr9.png",SuzuS TV MAGIC
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/7ea9896a/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31740" catchup="default" catchup-source="http://217.114.43.113:8080/archive/585ecd62-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/qoeEuX4Nzy2Mhvnbu0oCfkA6YCnOXL.png",SuzuS TV Marvel
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/585ecd62/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31743" catchup="default" catchup-source="http://217.114.43.113:8080/archive/nb52a6a7-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/SMohZjevmTQBOHEj1nvX1vCRszoGtm.png",SuzuS TV Mix
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/nb52a6a7/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31735" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7ec1d5e2-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/rSGP3PIwmN6B1FNAQlXalgMmNHImvW.png",SuzuS TV Music
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/7ec1d5e2/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31737" catchup="default" catchup-source="http://217.114.43.113:8080/archive/nb52a363-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/qr5UfO5zik35InYGzz8Ndc9uXS8Zs3.png",SuzuS TV New
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/nb52a363/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31868" catchup="default" catchup-source="http://217.114.43.113:8080/archive/3607ace9-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/vtAu1JnpJMg3A969GQbG6D2qH8gzNJ.png",SuzuS TV PREMIER
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/3607ace9/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32963" catchup="default" catchup-source="http://217.114.43.113:8080/archive/2c96bbfd-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/xArrHfAyRDjAK2FDZqA78nXtjRd06q.png",SuzuS TV Premium Cine Crime INVESTIGATION
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/2c96bbfd/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32947" catchup="default" catchup-source="http://217.114.43.113:8080/archive/51784c6f-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/8H7ztCWcyCDi5PR8poDV6YCVWfmFD9.png",SuzuS TV Rating TruMotion HD
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/51784c6f/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32660" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n3e26a133-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/3D1Zpq1zvb69FMe1p76aVDcyYR93Xi.png",SuzuS TV Reality
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n3e26a133/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32958" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n61cdcb6c-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/lqNyCrHz1E41m3ueAwDQWa7w0bOhNH.png",SuzuS TV Romantic
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n61cdcb6c/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31739" catchup="default" catchup-source="http://217.114.43.113:8080/archive/62d40dd7-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/20ezZ4siKn2XblUpROhHfTrTxFXgFR.png",SuzuS TV Serial
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/62d40dd7/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31867" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n5eff5e7e-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/oERHFOpUHYFQOeSR6IFVjSD1QbgyPU.png",SuzuS TV Solo
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n5eff5e7e/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31736" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7f140f31-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/SglmDlG9w66qR9ggPJ6r44qEiFy8yk.png",SuzuS TV Sport
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/7f140f31/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32661" catchup="default" catchup-source="http://217.114.43.113:8080/archive/4d26ae61-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/zJKwlLufpLLI3NQ0k5xXjmypx5GDgw.png",SuzuS TV Survival
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/4d26ae61/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31734" catchup="default" catchup-source="http://217.114.43.113:8080/archive/nb528902-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/TQKy5QFjD09lDAOOdVOHVY6sT1E9TH.png",SuzuS TV VHS
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/nb528902/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31875" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n2dcc74cf-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/TCChaq3iQ9yOFAAPtmugWjxW7I6guX.png",SuzuS TV Witcher
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n2dcc74cf/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32141" catchup="default" catchup-source="http://217.114.43.113:8080/archive/3bcc626b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/2hvXS3ndugYpEwCcpElkk0uXgXWtq3.png",SuzuS TV ZOOMCOMFORTA
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/3bcc626b/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32922" catchup="default" catchup-source="http://217.114.43.113:8080/archive/cd4bae-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/HrT0tnfYUomjg1RYwSareiIifpxxPV.png",SuzuS TV Адаптивное
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/cd4bae/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32895" catchup="default" catchup-source="http://217.114.43.113:8080/archive/fdd1909-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/LUsRROJvpLzwZfkgRxvTgoMSgHL4cM.png",SuzuS TV Арни Шварценфигель
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/fdd1909/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32102" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n4a6d04c8-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/y0XIgGX4kVltxN7niCe54wvG3SlP8t.png",SuzuS TV Бабай
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n4a6d04c8/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32666" catchup="default" catchup-source="http://217.114.43.113:8080/archive/53783100-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/UkZch5ZpjPBcSTztzZ6qcu304dOmNP.png",SuzuS TV Бригада 90-е
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/53783100/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32131" catchup="default" catchup-source="http://217.114.43.113:8080/archive/664397c6-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/yprNm22PKPIh8SKdezKq21a0OT4gEW.png",SuzuS TV Вампирский
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/664397c6/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32132" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n31d75998-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/dOM9CG6zlg7G8eXuuFSFmjyuYiyKtm.png",SuzuS TV Викинговое
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n31d75998/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32853" catchup="default" catchup-source="http://217.114.43.113:8080/archive/62492df6-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/8gVDdgAi8qlYou0MmCOtBKFFyTzZLO.png",SuzuS TV Воронины
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/62492df6/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32115" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n4a581e4a-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/GC9aFSDUtxkz0ZNITFZM3Bi7z2y3wQ.png",SuzuS TV Вояка
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n4a581e4a/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32140" catchup="default" catchup-source="http://217.114.43.113:8080/archive/71007ae7-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/8o0R68k1eqFwo6asw4Z2ZTpLSxLQ7z.png",SuzuS TV Галустянское
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/71007ae7/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31880" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n4a47f6a2-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/OccmsKXfoiNIDv6BA1NTymtsSrcwub.png",SuzuS TV Гусар
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n4a47f6a2/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32672" catchup="default" catchup-source="http://217.114.43.113:8080/archive/480fe71-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/TQe5LXetnC7AN6MH204UXKlkxF2KvR.png",SuzuS TV Ералаш
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/480fe71/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31873" catchup="default" catchup-source="http://217.114.43.113:8080/archive/6ab4e91d-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/j61KDe7EuxMFLfe84R9RBpkYxcYr09.png",SuzuS TV Забавное
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/6ab4e91d/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32138" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n15425561-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/yTHWbxA06CJ17tA0Ox0pKIxrle0siv.png",SuzuS TV Зона комфорта
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n15425561/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32116" catchup="default" catchup-source="http://217.114.43.113:8080/archive/126efd26-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/dB46l9nqXKz459TuaW2AKHZK2eWVYt.png",SuzuS TV Иванько
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/126efd26/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32834" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n6768d935-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/fbg3ovSgeykCZ32nH9kla00c7EcuaE.png",SuzuS TV Игра в кальмара
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n6768d935/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31877" catchup="default" catchup-source="http://217.114.43.113:8080/archive/262e2373-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/IJg3XSS7hKOG3qQzHARVw2WwrUQx5I.png",SuzuS TV Интерны
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/262e2373/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32662" catchup="default" catchup-source="http://217.114.43.113:8080/archive/nef2d3f7-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/3Ati0Qa5FqEXlJ3t6Sk8s7ShnTOGgs.png",SuzuS TV Киберпанк
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/nef2d3f7/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31885" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n5d1450c5-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/xXyJtOHdLn1gON32iEmtfMK0NF1Mn5.png",SuzuS TV Космозоо
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n5d1450c5/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32960" catchup="default" catchup-source="http://217.114.43.113:8080/archive/2604b525-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/JRJa2tHOzX8sVZJQog9uKP2TrkeaZV.png",SuzuS TV Криминальное
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/2604b525/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32962" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n4853fc09-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/LcY0LOlPNkhLSKP6Vg24y3TdX5hjQ3.png",SuzuS TV Криминальное 2
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n4853fc09/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32664" catchup="default" catchup-source="http://217.114.43.113:8080/archive/44911365-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/OH9jYosel5zNVLwP2I4d8cfUieQwkx.png",SuzuS TV Мама будет против
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/44911365/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31887" catchup="default" catchup-source="http://217.114.43.113:8080/archive/7e376ab9-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/B3ZqNagWjmzoqUttzVSR2kDGbvbbaz.png",SuzuS TV Маша и Ведмедь
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/7e376ab9/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32909" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n4c5101c-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/10fAux4SkmNUsGMqGT5hPgmY2Ob31t.png",SuzuS TV Монстры
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n4c5101c/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32915" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n169b9141-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/msREIOCKE0qSXfdMstxw74HfLtNh1D.png",SuzuS TV Мотивирующее
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n169b9141/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32934" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n36232149-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/u1HPyD1BwTPeaVS32rog8G8N8zm37D.png",SuzuS TV Новогодний движ
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n36232149/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32797" catchup="default" catchup-source="http://217.114.43.113:8080/archive/193f7985-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/4KH4t1bVPLQ3YNLkj7pLx8LSH8c1rs.png",SuzuS TV Ну погоди
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/193f7985/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31863" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n49b06d77-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/vcDvkYH2oTDtcYQI4qgn9l67IoOLZ5.png",SuzuS TV Ольга
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n49b06d77/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32117" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n7a7dd43a-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/W7Rvs7ETQziES6c699sHAUDjwvNysl.png",SuzuS TV Полицейский с Рублёвки
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n7a7dd43a/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31879" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n341338df-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/X1UJrypYw6XUnapg7mwH7h2ue6HlJu.png",SuzuS TV ПОЛЯРНЫЙ
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n341338df/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32120" catchup="default" catchup-source="http://217.114.43.113:8080/archive/50b2c52b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/n1rjdZWEfD9TkUq0OkNzoEDNtOMlBI.png",SuzuS TV Реальные пацаны
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/50b2c52b/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32098" catchup="default" catchup-source="http://217.114.43.113:8080/archive/34520888-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/y0uZZQgWpSv1WxwC10GIHQGzPSufHZ.png",SuzuS TV Симпсоны
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/34520888/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32663" catchup="default" catchup-source="http://217.114.43.113:8080/archive/18b70546-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/ygZchatfZ6RLtXqPzbkdotlN4aC6Yu.png",SuzuS TV Слепая
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/18b70546/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31862" catchup="default" catchup-source="http://217.114.43.113:8080/archive/53b52421-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/Mz14eUBdjMOvyXHoBhjK001e78CuVT.png",SuzuS TV Слово пацана
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/53b52421/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32119" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n1212fa8b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/bmIK1bV5rArDL9zUmtiCWl6NWBzxTK.png",SuzuS TV Супер Ивановы
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n1212fa8b/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32125" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n9857600-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/dRMv1eObbtJTOEo43kw7w5Dywz9ZjG.png",SuzuS TV ТЕРМИНАТОРНЫЙ
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n9857600/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32910" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n6682c99f-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/AZ1VBlfuNdzgIow1KO8KyVR4PawQcC.png",SuzuS TV Трагичное
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n6682c99f/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32917" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n471f6233-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/1wGVPxbZH5ceawHfcE2AAQeQGNQcuJ.png",SuzuS TV Трогательный
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n471f6233/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31878" catchup="default" catchup-source="http://217.114.43.113:8080/archive/1c3e1262-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/wHxPw3InaJ6emSPp6UFzHObdQxKpaG.png",SuzuS TV Универ
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/1c3e1262/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32121" catchup="default" catchup-source="http://217.114.43.113:8080/archive/1dac3757-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/F40Mdy2YZmhRt76TjGHaoFnkHdzhU3.png",SuzuS TV Физрук
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/1dac3757/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31861" catchup="default" catchup-source="http://217.114.43.113:8080/archive/67e55f3b-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/nyg4SLdzOZVKr6PlQjUyyMMXjjrMnU.png",SuzuS TV Чернобыль
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/67e55f3b/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32899" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n7950c42c-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/HzofoIwsnVBSBIIT8zImB6xHoDp4wR.png",SuzuS TV Черный юмор
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/n7950c42c/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv31745" catchup="default" catchup-source="http://217.114.43.113:8080/archive/f0d31a0-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/lhePp4ofDygoOCtyAtJIC8S9zVzMz6.png",SuzuS TV Чип и Дейл
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/f0d31a0/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="Авторские" tvg-id="ttv32907" catchup="default" catchup-source="http://217.114.43.113:8080/archive/nb43b2f6-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/c306w8i0aLGs9DRI3T869WPQuQnNNY.png",SuzuS TV Шоу
-#EXTGRP:Авторские
-http://217.114.43.113:8080/channel/nb43b2f6/index.m3u8?q=18335474e221f538071bcde2a75aec08
 #EXTINF:-1 group-title="Авторские" tvg-id="ttv32781" catchup="default" catchup-source="http://217.114.43.113:8080/archive/64aba66c-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/qAAM97QoDxcj1k6Xh5OJLEwqB86cU7.png",Telik
 #EXTGRP:Авторские
 http://217.114.43.113:8080/channel/64aba66c/index.m3u8?q=18335474e221f538071bcde2a75aec08
