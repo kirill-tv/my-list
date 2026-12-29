@@ -1145,121 +1145,121 @@ https://stream-msk-14.ott.tricolor.tv:443/dtv/id614_MSKSG-PVR-1--Ohotnik_i_ryb_i
 
 
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg",Смотрим 100% Ток-шоу
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg",Смотрим 100% Ток-шоу
 https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/156/263/96.jpg",Смотрим 100% К одному
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://cdn.smotrim.ru/photobank/prod/small/156/263/96.jpg",Смотрим 100% К одному
 https://stream.smotrim.ru/hls3/fasttv08/playlist_3.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-prazdnik.png",Смотрим 100% Праздник
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-prazdnik.png",Смотрим 100% Праздник
 https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://pic.rutubelist.ru/video/2024-11-20/12/3e/123e13e18bc324a7cf4937f9f3c2dc95.jpg" tvg-id="no_epg",НТВ Ты супер!
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://pic.rutubelist.ru/video/2024-11-20/12/3e/123e13e18bc324a7cf4937f9f3c2dc95.jpg" tvg-id="no_epg",НТВ Ты супер!
 https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtCiWoSuw3jKX5gHoDpxpxbkCyNe3tfDC00KtKzcyyMQ&s=10" tvg-id="no_epg", Своя Игра
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtCiWoSuw3jKX5gHoDpxpxbkCyNe3tfDC00KtKzcyyMQ&s=10" tvg-id="no_epg", Своя Игра
 https://cdn-dvr.ntv.ru/svoya_igra/tracks-v1a1/rewind-240.ts.m3u8
 
-#EXTINF:-1  group-title="🎉Развлекалово" tvg-id="gags-network", Gags Network
+#EXTINF:-1  group-title="🎉 Развлекалово" tvg-id="gags-network", Gags Network
 https://stream-msk-06.ott.tricolor.tv:443/dtv/id697_MSKSG-PVR-1--Gagsnetwork/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://gia.tv/channels/logo/e35d19936548ac946f21bd010ff6f191.jpg",Camera Smile TV
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://gia.tv/channels/logo/e35d19936548ac946f21bd010ff6f191.jpg",Camera Smile TV
 https://rpn.bozztv.com/gusa/gusa-camerasmile/tracks-v1a1/index.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://e7.pngegg.com/pngimages/496/939/png-clipart-youtube-logo-youtube-play-button-computer-icons-icon-library-video-play-miscellaneous-angle-thumbnail.png", Смотреть всем!
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://e7.pngegg.com/pngimages/496/939/png-clipart-youtube-logo-youtube-play-button-computer-icons-icon-library-video-play-miscellaneous-angle-thumbnail.png", Смотреть всем!
 https://live-mirror-19.ott.tricolor.tv/dtv/id1016_MSKSG-PVR-1--Kinozal28_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAai6ZWbPYQlioTPQwd0nxm_47f5l4JfCq6nV8S7f7BeanUud_3hVNw1M&s=10", ЗАЛИПАТЕЛЬНЫЕ_РОЛИКИ
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAai6ZWbPYQlioTPQwd0nxm_47f5l4JfCq6nV8S7f7BeanUud_3hVNw1M&s=10", ЗАЛИПАТЕЛЬНЫЕ_РОЛИКИ
 https://glb.bozztv.com/glb/ushba60/index.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN3KgX49p6UyVQCfRVKO9BPEUo08QsWwbgYlreqfdu-z34QtCOfdrM&s=10", Залипалово
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN3KgX49p6UyVQCfRVKO9BPEUo08QsWwbgYlreqfdu-z34QtCOfdrM&s=10", Залипалово
 https://tvzavr.ru/api/dynamic/zalipalovo
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://i.postimg.cc/85hJM1pk/Tvoe-TV-Umor.png", Твоё ТВ - Юмор 
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://i.postimg.cc/85hJM1pk/Tvoe-TV-Umor.png", Твоё ТВ - Юмор 
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="tnt4" tvg-logo="http://www.oreol.tv/img/tht4.jpg", ТНТ4 HD
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="tnt4" tvg-logo="http://www.oreol.tv/img/tht4.jpg", ТНТ4 HD
 http://stream-msk-08.ott.tricolor.tv/dtv/id282_MSKSG-PVR-1--TNT4/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="sarafan" , Сарафан
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="sarafan" , Сарафан
 http://stream-msk-12.ott.tricolor.tv/dtv/id258_MSKSG-PVR-1--Sarafan/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="🎉Развлекалово", СУББОТА!
+#EXTINF:-1 group-title="🎉 Развлекалово", СУББОТА!
 http://stream-msk-06.ott.tricolor.tv/dtv/id588_MSKSG-PVR-1--Super/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="🎉Развлекалово", КВН ТВ
+#EXTINF:-1 group-title="🎉 Развлекалово", КВН ТВ
 http://178.124.179.122:8080/KVN-TV/index.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово", КВН ТВ
+#EXTINF:-1 group-title="🎉 Развлекалово", КВН ТВ
 http://radio.tvs.by:8080/KVN-TV/index.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="КВН ТВ", КВН ТВ
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="КВН ТВ", КВН ТВ
 http://195.64.140.147:10138/138
 
-#EXTINF:-1 group-title="🎉Развлекалово", Перец
+#EXTINF:-1 group-title="🎉 Развлекалово", Перец
 http://178.124.153.123:44400/peretz
 
-#EXTINF:-1 group-title="🎉Развлекалово", Перец
+#EXTINF:-1 group-title="🎉 Развлекалово", Перец
 https://fs.uplink.kz/perec/mono.m3u8?token=onlinetv2
 
-#EXTINF:-1 group-title="🎉Развлекалово", Че!
+#EXTINF:-1 group-title="🎉 Развлекалово", Че!
 http://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://mt.media/upload/iblock/619/619b4d955a42abdc4ff53125b1ceeaad.png", Анекдот ТВ
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://mt.media/upload/iblock/619/619b4d955a42abdc4ff53125b1ceeaad.png", Анекдот ТВ
 http://stream-msk-06.ott.tricolor.tv/dtv/id358_MSKSG-PVR-1--Anekdot_TV/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="🎉Развлекалово", Плюс Минус 16
+#EXTINF:-1 group-title="🎉 Развлекалово", Плюс Минус 16
 https://live-mirror-19.ott.tricolor.tv/dtv/id1010_MSKSG-PVR-1--russian_ship_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="womens-magazine", Women's Magazine
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="womens-magazine", Women's Magazine
 https://stream-msk-20.ott.tricolor.tv/dtv/id1020_MSKSG-PVR-1--WomensMagazine_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="🎉Развлекалово", Ю
+#EXTINF:-1 group-title="🎉 Развлекалово", Ю
 https://stream-msk-08.ott.tricolor.tv/dtv/id247_MSKSG-PVR-1--U/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="nostalgia" tvg-logo="http://epg.it999.ru/img/783.png", Ностальгия
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="nostalgia" tvg-logo="http://epg.it999.ru/img/783.png", Ностальгия
 http://176.118.197.101/Nostalgiya/index.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово", Калейдоскоп ТВ
+#EXTINF:-1 group-title="🎉 Развлекалово", Калейдоскоп ТВ
 https://stream-msk-08.ott.tricolor.tv/dtv/id862_MSKSG-PVR-1--Kaleydoskop/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="teledom", Теледом
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="teledom", Теледом
 http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://freepngimg.com/save/94002-roblox-area-agario-games-io-circle/512x512",Agar.io
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://freepngimg.com/save/94002-roblox-area-agario-games-io-circle/512x512",Agar.io
 https://glb.bozztv.com/glb/ushba41/index.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://i.pinimg.com/736x/41/58/86/41588635ad796b5237698a0003dbf5e9.jpg", Gameplay трейлеры
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://i.pinimg.com/736x/41/58/86/41588635ad796b5237698a0003dbf5e9.jpg", Gameplay трейлеры
 https://glb.bozztv.com/glb/ushba44/index.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://centergoroda.com/upload/iblock/fb8/8ggo08x454jp9flmutkcrtmxb06mdhh5/500_500-rkh.png",Столото ТВ
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://centergoroda.com/upload/iblock/fb8/8ggo08x454jp9flmutkcrtmxb06mdhh5/500_500-rkh.png",Столото ТВ
 http://user10573.clients-cdnnow.ru/hls/user67240_1_1080p/index.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://e7.pngegg.com/pngimages/716/465/png-clipart-tik-tok-logo-tech-companies-thumbnail.png", Тик Ток
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://e7.pngegg.com/pngimages/716/465/png-clipart-tik-tok-logo-tech-companies-thumbnail.png", Тик Ток
 https://rpn3.bozztv.com/dvrfl07/ushba61/index.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://w7.pngwing.com/pngs/493/479/png-transparent-mr-bean-illustration-youtube-coloring-book-character-cartoon-mr-bean-television-child-heroes-thumbnail.png",Мистер Бин
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://w7.pngwing.com/pngs/493/479/png-transparent-mr-bean-illustration-youtube-coloring-book-character-cartoon-mr-bean-television-child-heroes-thumbnail.png",Мистер Бин
 https://rpn3.bozztv.com/dvrfl07/ushba45/index.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://images.plex.tv/photo?size=large-1280&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2F6%2F009125463f%2F63a4b2e51e6be159fc4481935bff7d71.png",Шоу Бенни Хилла
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://images.plex.tv/photo?size=large-1280&scale=1&url=https%3A%2F%2Fmetadata-static.plex.tv%2F6%2F009125463f%2F63a4b2e51e6be159fc4481935bff7d71.png",Шоу Бенни Хилла
 https://rpn3.bozztv.com/dvrfl07/ushba62/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://static.rustore.ru/imgproxy/0x093isnPXwhGmSXB4BuR5HP31C7WJR4avnFohEBjLw/preset:vk_og_img/plain/https://static.rustore.ru/apk/2063590767/content/ICON/c2824216-3072-4131-8611-d1202a120d50.png@webp",АНЕКДОТЫ
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://static.rustore.ru/imgproxy/0x093isnPXwhGmSXB4BuR5HP31C7WJR4avnFohEBjLw/preset:vk_og_img/plain/https://static.rustore.ru/apk/2063590767/content/ICON/c2824216-3072-4131-8611-d1202a120d50.png@webp",АНЕКДОТЫ
 https://rpn3.bozztv.com/dvrfl07/07/ushba81/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://30a.media/wp-content/uploads/2023/08/pzaz-30atv-2-230x366-ridiculous.jpg",30A Ridiculous TV
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://30a.media/wp-content/uploads/2023/08/pzaz-30atv-2-230x366-ridiculous.jpg",30A Ridiculous TV
 https://30a-tv.com/feeds/720p/63.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://i.ibb.co/hMzzf2r/Screenshot-1.png", AMAZING SHOW
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://i.ibb.co/hMzzf2r/Screenshot-1.png", AMAZING SHOW
 http://49.0.64.96:8007/AMAZING
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/American_Ninja_Warrior_Logo.jpg", American Ninja Warrior
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/American_Ninja_Warrior_Logo.jpg", American Ninja Warrior
 https://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-logo="https://i.imgur.com/UDeCRW1.png", Wipeout Xtra
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://i.imgur.com/UDeCRW1.png", Wipeout Xtra
 https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
 
-#EXTINF:-1 group-title="🎉Развлекалово" tvg-id="no_epg" tvg-logo="https://www.poda.cz/wp-content/uploads/2023/02/mnau-tv.png",MNAU TV
+#EXTINF:-1 group-title="🎉 Развлекалово" tvg-id="no_epg" tvg-logo="https://www.poda.cz/wp-content/uploads/2023/02/mnau-tv.png",MNAU TV
 https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
 
 
