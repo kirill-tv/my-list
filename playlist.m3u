@@ -25511,7 +25511,7 @@ http://cdn.balelbrus.com/bigteisti6/tvoe_tv/index.m3u8?token=U2VyZ2lvNTV8fE5qVXl
 #EXTGRP:KinoINT
 http://cdn.balelbrus.com/bigteisti6/08936904/index.m3u8?token=U2VyZ2lvNTV8fE5qVXlOREV4
 #EXTINF:0 tvg-logo="https://p.rapidnas.org/img/logos/sport/automs.png" tvg-id="elb3637",Auto Motor Sport 4K
-#EXTGRP:4KUHD
+#EXTGRP:✨ 4K UHD
 http://cdn.balelbrus.com/bigteisti8/08936901/index.m3u8?token=U2VyZ2lvNTV8fE5qVXlOREV4
 #EXTINF:0 tvg-logo="https://p.rapidnas.org/img/logos/sport/diema-sport-2.png" tvg-id="elb1299",Diema Sport 2 UHD
 #EXTGRP:✨ 4K UHD
@@ -25565,7 +25565,7 @@ http://cdn.balelbrus.com/bigteisti9/TRT_4K/index.m3u8?token=U2VyZ2lvNTV8fE5qVXlO
 #EXTGRP:✨ 4K UHD
 http://cdn.balelbrus.com/bigteisti9/ultrahd_cinema_4k/index.m3u8?token=U2VyZ2lvNTV8fE5qVXlOREV4
 #EXTINF:0 tvg-logo="https://p.rapidnas.org/img/logos/uhd/glazami-turista-4k.png" tvg-id="elb183",Глазами Туриста 4K
-#EXTGRP:✨ 4KUHD
+#EXTGRP:✨ 4K UHD
 http://cdn.balelbrus.com/bigteisti6/glazami_turista_4k/index.m3u8?token=U2VyZ2lvNTV8fE5qVXlOREV4
 #EXTINF:0 tvg-logo="https://p.rapidnas.org/img/logos/uhd/nasha-sibir-4k.png" tvg-id="elb309",Наша Сибирь 4K
 #EXTGRP:✨ 4K UHD
@@ -25573,97 +25573,97 @@ http://cdn.balelbrus.com/bigteisti6/glazami_turista_4k/index.m3u8?token=U2VyZ2lv
 
 
 
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/2404/index.m3u8
 #EXTINF:0 tvg-rec="0" tvg-logo="http://epg.one/img2/743.png" tvg-id="743",РБК HD 50
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/10029/index.m3u8
 #EXTINF:0 tvg-rec="7" tvg-logo="http://epg.one/img2/743.png" tvg-id="743",РБК
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/106/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/743.png" tvg-id="743",РБК orig
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/9213/index.m3u8
 #EXTINF:0 tvg-rec="0" tvg-logo="http://epg.one/img2/743.png" tvg-id="743",РБК HD
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/16075/index.m3u8
 #EXTINF:0 tvg-rec="7" tvg-logo="http://epg.one/img2/1683.png" tvg-id="1683",Россия 24
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/507/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/2975.png" tvg-id="2975",Россия 24 +2
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/6013/index.m3u8
 #EXTINF:0 tvg-rec="0" tvg-logo="http://epg.one/img2/2271.png" tvg-id="2271",Известия HD
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/18039/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/2271.png" tvg-id="2271",Известия orig
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/9216/index.m3u8
 #EXTINF:0 tvg-rec="7" tvg-logo="http://epg.one/img2/2271.png" tvg-id="2271",Известия
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/2008/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/2078.png" tvg-id="2078",Мир 24 HD
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/2107/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/2078.png" tvg-id="2078",Мир 24 HD orig
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/9214/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/2078.png" tvg-id="2078",Мир 24 orig
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/9219/index.m3u8
 #EXTINF:0 tvg-rec="7" tvg-logo="http://epg.one/img2/2078.png" tvg-id="2078",Мир 24
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/712/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/334.png" tvg-id="334",Москва 24 orig
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/9218/index.m3u8
 #EXTINF:0 tvg-rec="7" tvg-logo="http://epg.one/img2/334.png" tvg-id="334",Москва 24
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/523/index.m3u8
 #EXTINF:0 tvg-rec="0" tvg-logo="http://epg.one/img2/4458.png" tvg-id="4458",360 Новости HD
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/18038/index.m3u8
 #EXTINF:0 tvg-rec="7" tvg-logo="http://epg.one/img2/2266.png" tvg-id="2266",Euronews Россия
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/828/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/2266.png" tvg-id="2266",Euronews Россия orig
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/9215/index.m3u8
 #EXTINF:0 tvg-rec="0" tvg-logo="http://epg.one/img2/2399.png" tvg-id="2399",Дождь HD
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/20083/index.m3u8
 #EXTINF:0 tvg-rec="7" tvg-logo="http://epg.one/img2/2399.png" tvg-id="2399",Дождь
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/2030/index.m3u8
 #EXTINF:0 tvg-rec="0" tvg-logo="http://epg.one/img2/2105.png" tvg-id="2105",НТН HD UA
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/16017/index.m3u8
 #EXTINF:0 tvg-rec="0" tvg-logo="http://epg.one/img2/2168.png" tvg-id="2168",Астрахань 24 HD
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/16149/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/2268.png" tvg-id="2268",CGTN Русский HD orig
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/9223/index.m3u8
 #EXTINF:0 tvg-rec="7" tvg-logo="http://epg.one/img2/2267.png" tvg-id="2267",CGTN
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/830/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/2267.png" tvg-id="2267",CGTN orig
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/9217/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/2269.png" tvg-id="2269",RT News orig
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/9220/index.m3u8
 #EXTINF:0 tvg-rec="7" tvg-logo="http://epg.one/img2/921.png" tvg-id="921",NHK World HD JP
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/729/index.m3u8
 #EXTINF:0 tvg-rec="3" tvg-logo="http://epg.one/img2/2028.png" tvg-id="2028",Моя Стихия
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/9221/index.m3u8
 #EXTINF:0 tvg-rec="0" tvg-logo="http://epg.one/img2/103.png" tvg-id="103",100% News UA
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/16041/index.m3u8
 #EXTINF:0 tvg-rec="0" tvg-logo="http://epg.one/img2/2264.png" tvg-id="2264",Инфоканал
-#EXTGRP:Новостные
+#EXTGRP:📰 Новостные
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/F4MPRRZYY9EQWKRZ8K88Q7MU/407/index.m3u8
 #EXTINF:0 tvg-rec="0" tvg-logo="http://epg.one/img2/7889.png" tvg-id="7889",Окко Спорт HD
 #EXTGRP:Региональные
