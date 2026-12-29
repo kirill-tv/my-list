@@ -1351,221 +1351,368 @@ https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_KANAL78/variant.m3u8
 
 
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://freepngimg.com/thumb/kids/161179-vector-kids-png-file-hd.png",KIDS 4K
+#EXTGRP:😅 Развлекательные
+#EXTINF:-1 tvg-id="BCU Russia 90s HD" group-title="😅 Развлекательные" tvg-logo="https://bittv.ltd/images/icon/200x200/bcu/bcu-russia90s.png",BCU Russia 90s HD
+https://tinyurl.com/29demc8d
+#EXTINF:-1 tvg-id="Beach TV" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q1308b31f2.png",Beach TV
+https://tinyurl.com/23q85rnv
+#EXTINF:-1 tvg-id="Beach TV 2" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/proxy/https://www.lyngsat-logo.com/logo/tv/ww/wpct_panama_city_beach.png",Beach TV 2
+https://tinyurl.com/226v8yhq
+#EXTINF:-1 tvg-id="Beach TV 3" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/proxy/https://www.lyngsat-logo.com/logo/tv/ww/wpct_panama_city_beach.png",Beach TV 3
+https://tinyurl.com/2xvq4ca8
+#EXTINF:-1 tvg-id="BOX Game HD" group-title="😅 Развлекательные" tvg-logo="https://bittv.ltd/images/icon/200x200/box/box-game.png",BOX Game HD
+https://tinyurl.com/2xoupp3g
+#EXTINF:-1 tvg-id="CGTN Русский" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q3n1a7beb5b.png",CGTN Русский
+https://tinyurl.com/28b9kk2l
+#EXTINF:-1 tvg-id="Curiosity Stream HD" group-title="😅 Развлекательные" tvg-logo="https://bittv.ltd/images/icon/220x132/Curiosity.png",Curiosity Stream HD
+https://tinyurl.com/26lwlsc3
+#EXTINF:-1 tvg-id="EuroNews" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q567a53b51.png",EuroNews
+https://tinyurl.com/2287mjp8
+#EXTINF:-1 tvg-id="GagsNetwork" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q2n67d18b08.png",GagsNetwork
+https://tinyurl.com/27b9a39a
+#EXTINF:-1 tvg-id="GL Naked and Funny (Голые и cмешные)" group-title="😅 Развлекательные" tvg-logo="https://s1.oktv.uz:2020/logos/28b16e223137a48786e36936.png",GL Naked and Funny (Голые и cмешные)
+https://tinyurl.com/258mpw7o
+#EXTINF:-1 tvg-id="KLI Битва Экстрасенсов" group-title="😅 Развлекательные" tvg-logo="http://only4.tv/ch/9980.png",KLI Битва Экстрасенсов
+https://tinyurl.com/2bjy7erc
+#EXTINF:-1 tvg-id="Luxury HD" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q3796b7bdf.png",Luxury HD
+https://tinyurl.com/2d2p94zk
+#EXTINF:-1 tvg-id="OstWest" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q56f554eec.png",OstWest
+https://tinyurl.com/286jx88a
+#EXTINF:-1 tvg-id="PlayBoyz TV HD" group-title="😅 Развлекательные" tvg-logo="https://s1.oktv.uz:2020/logos/beee9f1f8d82f571f0f69322.png",PlayBoyz TV HD
+https://tinyurl.com/2b3jur3u
+#EXTINF:-1 tvg-id="Play-X 6 Кадров HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X 6 Кадров HD
+https://tinyurl.com/263wg46o
+#EXTINF:-1 tvg-id="Play-X 90-E HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X 90-E HD
+https://tinyurl.com/2bvyb8uv
+#EXTINF:-1 tvg-id="Play-X Beast Games HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Beast Games HD
+https://tinyurl.com/2488akbu
+#EXTINF:-1 tvg-id="Play-X Военная Приемка HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Военная Приемка HD
+https://tinyurl.com/25u44gww
+#EXTINF:-1 tvg-id="Play-X География Уральских Пельменей HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X География Уральских Пельменей HD
+https://tinyurl.com/28debsf2
+#EXTINF:-1 tvg-id="Play-X Женский Стендап HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Женский Стендап HD
+https://tinyurl.com/252mo25v
+#EXTINF:-1 tvg-id="Play-X Игра(ТНТ) HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Игра(ТНТ) HD
+https://tinyurl.com/2yov38tr
+#EXTINF:-1 tvg-id="Play-X Импровизаторы HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Импровизаторы HD
+https://tinyurl.com/2a2a5p34
+#EXTINF:-1 tvg-id="Play-X Между Нами HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Между Нами HD
+https://tinyurl.com/2y4mlzru
+#EXTINF:-1 tvg-id="Play-X Пограничный HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Пограничный HD
+https://tinyurl.com/23v9db3l
+#EXTINF:-1 tvg-id="Play-X Последний Герой HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Последний Герой HD
+https://tinyurl.com/2cpqbsab
+#EXTINF:-1 tvg-id="Play-X Про Людей и Войну HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Про Людей и Войну HD
+https://tinyurl.com/2yw42xlv
+#EXTINF:-1 tvg-id="Play-X Русская Дорога HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Русская Дорога HD
+https://tinyurl.com/28kkak76
+#EXTINF:-1 tvg-id="Play-X Тайны Чапман HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Тайны Чапман HD
+https://tinyurl.com/259smqv2
+#EXTINF:-1 tvg-id="Play-X Уральские Пельмени HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Уральские Пельмени HD
+https://tinyurl.com/2bvbvdga
+#EXTINF:-1 tvg-id="TV Brics" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q57be805fb.png",TV Brics
+https://tinyurl.com/2az22hbv
+#EXTINF:-1 tvg-id="WFC HD" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q5n5b75d6a7.png",WFC HD
+https://tinyurl.com/2cuv4275
+#EXTINF:-1 tvg-id="Анекдот ТВ" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q679c6adde.png",Анекдот ТВ
+https://tinyurl.com/2bw783l9
+#EXTINF:-1 tvg-id="Выжить любой Ценой" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/v11329.png",Выжить любой Ценой
+https://tinyurl.com/2akkvkqs
+#EXTINF:-1 tvg-id="Девятка ТВ" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q6n1f4a1506.png",Девятка ТВ
+https://tinyurl.com/2yfrfmqh
+#EXTINF:-1 tvg-id="Женский Журнал HD" group-title="😅 Развлекательные" tvg-logo="http://only4.tv/ch/9672.png",Женский Журнал HD
+https://tinyurl.com/2d3v5w8v
+#EXTINF:-1 tvg-id="Жизнь Глазова" group-title="😅 Развлекательные" tvg-logo="http://1lot.tv/ch/417.png",Жизнь Глазова
+https://tinyurl.com/2cn7fose
+#EXTINF:-1 tvg-id="КВН ТВ" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q14716f65c.png",КВН ТВ
+https://tinyurl.com/25e55amu
+#EXTINF:-1 tvg-id="Конгресс ТВ HD" group-title="😅 Развлекательные" tvg-logo="https://bittv.ltd/images/icon/220x132/kongresstv.png",Конгресс ТВ HD
+https://tinyurl.com/2449f85e
+#EXTINF:-1 tvg-id="Магнат HD" group-title="😅 Развлекательные" tvg-logo="http://1lot.tv/ch/9656.png",Магнат HD
+https://tinyurl.com/22t4bzut
+#EXTINF:-1 tvg-id="Мамонт ТВ" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q3n729a74af.png",Мамонт ТВ
+https://tinyurl.com/28n66nm3
+#EXTINF:-1 tvg-id="Мамонт ТВ HD" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/proxy/https://iptvx.one/picons/mamonttv.png",Мамонт ТВ HD
+https://tinyurl.com/2csc7vp8
+#EXTINF:-1 tvg-id="Мир Белогорья" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q41a288586.png",Мир Белогорья
+https://tinyurl.com/23nzpxou
+#EXTINF:-1 tvg-id="Мой Мир" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q2n19878595.png",Мой Мир
+https://tinyurl.com/27yacryy
+#EXTINF:-1 tvg-id="Назад в 90-e" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q2n4c72617b.png",Назад в 90-e
+https://tinyurl.com/24xs9ezz
+#EXTINF:-1 tvg-id="Народ всё Видит" group-title="😅 Развлекательные" tvg-logo="http://only4.tv/ch/9406.png",Народ всё Видит
+https://tinyurl.com/24s9mtcj
+#EXTINF:-1 tvg-id="Настоящее Время" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q4n39c52e15.png",Настоящее Время
+https://tinyurl.com/29ru4j9p
+#EXTINF:-1 tvg-id="Настоящее время HD" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q37c7b07c2.png",Настоящее время HD
+https://tinyurl.com/236dswoh
+#EXTINF:-1 tvg-id="Наши Города HD" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q4n37a9adf5.png",Наши Города HD
+https://tinyurl.com/24ezwlw2
+#EXTINF:-1 tvg-id="Новый Игровой Канал" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/logos/noviy-kanal-ua.png",Новый Игровой Канал
+https://tinyurl.com/22pn5pbx
+#EXTINF:-1 tvg-id="Новый Русский HD" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/logos/noviy-kanal-ua.png",Новый Русский HD
+https://tinyurl.com/2b3288ha
+#EXTINF:-1 tvg-id="Перец Int." group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q110bbe6b7.png",Перец Int.
+https://tinyurl.com/22zrr548
+#EXTINF:-1 tvg-id="Твоё ТВ HD" group-title="😅 Развлекательные" tvg-logo="http://1lot.tv/ch/6445.png",Твоё ТВ HD
+https://tinyurl.com/2c4cxaz3
+#EXTINF:-1 tvg-id="Твоё ТВ Юмор HD" group-title="😅 Развлекательные" tvg-logo="http://1lot.tv/ch/9045.png",Твоё ТВ Юмор HD
+https://tinyurl.com/2afg6duy
+#EXTINF:-1 tvg-id="ТНТ4" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q4n43d725e2.png",ТНТ4
+https://tinyurl.com/2xhhoja4
+#EXTINF:-1 tvg-id="ТНТ4 (+2)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q5n2da970c4.png",ТНТ4 (+2)
+https://tinyurl.com/226dzfv6
+#EXTINF:-1 tvg-id="ТНТ4 (+4)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q6n2da97086.png",ТНТ4 (+4)
+https://tinyurl.com/25h5697a
+#EXTINF:-1 tvg-id="ТНТ4 (+7)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q1n2da97029.png",ТНТ4 (+7)
+https://tinyurl.com/26bjjoyb
+#EXTINF:-1 tvg-id="ТНТ4 HD" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q3n15bc86c1.png",ТНТ4 HD
+https://tinyurl.com/249x2jwp
+#EXTINF:-1 tvg-id="Успех ТВ" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/logos/uspeh.png",Успех ТВ
+https://tinyurl.com/2yzrglau
+#EXTINF:-1 tvg-id="Че" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q2n233a281.png",Че
+https://tinyurl.com/2ypms8hm
+#EXTINF:-1 tvg-id="Че (+2)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q34ef3007b.png",Че (+2)
+https://tinyurl.com/23ezm55o
+#EXTINF:-1 tvg-id="Че (+4)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q44ef300b9.png",Че (+4)
+https://tinyurl.com/26zevb83
+#EXTINF:-1 tvg-id="Че (+7)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q54ef30116.png",Че (+7)
+https://tinyurl.com/22d8u34v
+#EXTINF:-1 tvg-id="Ю" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q541fe4a3a.png",Ю
+https://tinyurl.com/2ankwjb8
+#EXTINF:-1 tvg-id="Ю (+2)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q62fd2573d.png",Ю (+2)
+https://tinyurl.com/2ccgqfwa
+#EXTINF:-1 tvg-id="Ю (+4)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q12fd2577b.png",Ю (+4)
+https://tinyurl.com/25oxhte2
+#EXTINF:-1 tvg-id="Ю (+7)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q22fd257d8.png",Ю (+7)
+https://tinyurl.com/24tj4eky
+#EXTINF:-1 tvg-id="Ювелирочка" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q51dccfa00.png",Ювелирочка
+https://tinyurl.com/237nahvw
+
+
+
+
+
+
+
+
+
+
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://freepngimg.com/thumb/kids/161179-vector-kids-png-file-hd.png",KIDS 4K
 http://45.146.165.179:8080/hls.php?c=n1366f6c
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://www.tvluch.ru/upload/iblock/a6c/multik.png",Мультик 4K
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://www.tvluch.ru/upload/iblock/a6c/multik.png",Мультик 4K
 http://45.146.165.179:8080/hls.php?c=6d038bad
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://static.tildacdn.com/tild3837-3332-4039-b837-346437613061/multilandia-logo-202.png",Мультляндия
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://static.tildacdn.com/tild3837-3332-4039-b837-346437613061/multilandia-logo-202.png",Мультляндия
 http://45.146.165.179:8080/hls.php?c=1deb7ec7
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://www.tricolor.ru/upload/iblock/31e/7h3628cuwp9m9dlxjn3r7a40txk5s2p4/402%D1%85402lz.png", Летающие звери
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://www.tricolor.ru/upload/iblock/31e/7h3628cuwp9m9dlxjn3r7a40txk5s2p4/402%D1%85402lz.png", Летающие звери
 https://stream-msk-16.ottgoods.ru/dtv/id928_MSKSG-PVR-1--Kinozal_7/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="👶Детские", СуперГерои
+#EXTINF:-1 group-title="👶 Детские", СуперГерои
 http://109.94.1.3:8080/132/index.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://i.pinimg.com/474x/c3/8f/eb/c38febace26a93375da547d244c484ad.jpg" tvg-id="no_epg_mult", Мульт Зал
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://i.pinimg.com/474x/c3/8f/eb/c38febace26a93375da547d244c484ad.jpg" tvg-id="no_epg_mult", Мульт Зал
 https://stream-msk-01.ott.tricolor.tv/dtv/id928_MSKSG-PVR-1--Kinozal_7/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://tmsearch.onlinepatent.ru/images/22e/22e3696f-171a-44ac-8a1d-f77fb6de8565.jpg", ПРОСТОКВАШИНО
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://tmsearch.onlinepatent.ru/images/22e/22e3696f-171a-44ac-8a1d-f77fb6de8565.jpg", ПРОСТОКВАШИНО
 https://stream-msk-19.ott.tricolor.tv/dtv/id996_MSKSG-PVR-1--Kinopokaz_3/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://igora.ru/netcat_files/310/2282/1636194858_20_papik_pro_p_smeshariki_logotip_foto_20.png", СМЕШАРИКИ
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://igora.ru/netcat_files/310/2282/1636194858_20_papik_pro_p_smeshariki_logotip_foto_20.png", СМЕШАРИКИ
 https://stream-msk-16.ott.tricolor.tv/dtv/id976_MSKSG-PVR-1--Kinozal_11/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://federal.tv/i/sovmult.png" tvg-id="no_epg_mult", Советские Мультяшки
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://federal.tv/i/sovmult.png" tvg-id="no_epg_mult", Советские Мультяшки
 https://stream-msk-10.ott.tricolor.tv/dtv/id905_MSKSG-PVR-1--Kinozal_10/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="👶Детские",О!
+#EXTINF:-1 group-title="👶 Детские",О!
 http://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=O.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 tvg-id="no_epg_mult" group-title="👶Детские" tvg-logo="https://pic.rutubelist.ru/video/2025-12-19/56/cf/56cf3398388a803e6595c3c5dceb4fd8.jpg?width=500", Ключайка
+#EXTINF:-1 tvg-id="no_epg_mult" group-title="👶 Детские" tvg-logo="https://pic.rutubelist.ru/video/2025-12-19/56/cf/56cf3398388a803e6595c3c5dceb4fd8.jpg?width=500", Ключайка
 https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=8hKIWF5Ng40B0-kW7qvWBA&e=2070122249&scheme=https
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-detskoe.png", Смотрим 100% Детское
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://epg.iptvx.one/picons/smotrim-100-detskoe.png", Смотрим 100% Детское
 https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
 
-#EXTINF:-1 group-title="👶Детские", Baby Time
+#EXTINF:-1 group-title="👶 Детские", Baby Time
 http://109.248.236.51/baby_time/video.m3u8
 
-#EXTINF:-1 group-title="👶Детские", BABY TIME
+#EXTINF:-1 group-title="👶 Детские", BABY TIME
 http://tinyurl.com/TvZaTak007/baby_time/video.m3u8
 
-#EXTINF:-1 group-title="👶Детские", BABY TIME
+#EXTINF:-1 group-title="👶 Детские", BABY TIME
 http://178.134.1.158:8081/babytime/index.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://ru-images.kinorium.com/movie/1080/578724.jpg?1767630802",Маша и Медведь
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://ru-images.kinorium.com/movie/1080/578724.jpg?1767630802",Маша и Медведь
 https://rpn3.bozztv.com/dvrfl07/ushba79/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://s09.stc.yc.kpcdn.net/share/i/12/9635157/de-1200x900.jpg",Маша и Медведь (Eng)
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://s09.stc.yc.kpcdn.net/share/i/12/9635157/de-1200x900.jpg",Маша и Медведь (Eng)
 https://rpn3.bozztv.com/dvrfl07/ushba78/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_8J5ZvI-78VtGTqEdbiq4HtZHo79B5kOfW4DeE2QwDQ&s=10", Советские Мультфильмы
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_8J5ZvI-78VtGTqEdbiq4HtZHo79B5kOfW4DeE2QwDQ&s=10", Советские Мультфильмы
 https://rpn3.bozztv.com/dvrfl07/ushba80/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://epg.iptvx.one/picons/skazki-zayki.png",Сказки Зайки
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://epg.iptvx.one/picons/skazki-zayki.png",Сказки Зайки
 
 #EXTINF:-1 tvg-id="no_epg_mult" group-title="👶Детские" tvg-logo="https://niknik.tv/images/logo.png", NikNik-TV
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
 
-#EXTINF:-1 group-title="👶Детские", КИНОМУЛЬТ
+#EXTINF:-1 group-title="👶 Детские", КИНОМУЛЬТ
 http://cdntv.online/high/kf28bzwndi/2188.m3u8
 
-#EXTINF:-1 group-title="👶Детские", МУЛЬТ и МУЗЫКА
+#EXTINF:-1 group-title="👶 Детские", МУЛЬТ и МУЗЫКА
 http://77.106.252.178:4022/udp/233.33.210.171:5050
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://psv4.userapi.com/s/v1/d/ni1BD2ijvTRmtAamNLRqy-YRmFoTjl9e9_t7WGcLmCmH8lXbCeoqNDALvtLkkFaKGZbQUKVm9K_6iYD0AEUK7Qmz2XQG9AhcJOe5S1rGD-ycFqsmtdeE0g/kidsfm.png" tvg-id="no_epg_music", KIDS FM
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://psv4.userapi.com/s/v1/d/ni1BD2ijvTRmtAamNLRqy-YRmFoTjl9e9_t7WGcLmCmH8lXbCeoqNDALvtLkkFaKGZbQUKVm9K_6iYD0AEUK7Qmz2XQG9AhcJOe5S1rGD-ycFqsmtdeE0g/kidsfm.png" tvg-id="no_epg_music", KIDS FM
 https://188-127-240-35.sslip.io/hls/720p/index.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://iptvx.one/picons/multimania-lv.png", Мультимания
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://iptvx.one/picons/multimania-lv.png", Мультимания
 https://venera.movify.tv/Multimania_16_9/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="👶Детские", Мультиландия
+#EXTINF:-1 group-title="👶 Детские", Мультиландия
 http://176.118.197.101/Multilandiya/index.m3u8
 
-#EXTINF:-1 group-title="👶Детские",Nick Jr
+#EXTINF:-1 group-title="👶 Детские",Nick Jr
 https://s1.iptv-24.net/1501/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="👶Детские",Nickelodeon
+#EXTINF:-1 group-title="👶 Детские",Nickelodeon
 https://stream8.cinerama.uz/1500/playlist.m3u8
 
-#EXTINF:-1 group-title="👶Детские",NICKTOONS
+#EXTINF:-1 group-title="👶 Детские",NICKTOONS
 https://stream8.cinerama.uz/1502/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="👶Детские",CARTOONITO
+#EXTINF:-1 group-title="👶 Детские",CARTOONITO
 https://iptv.prosto.tv/id325/video.m3u8?secret=0h67fdob&21yo=0
 
-#EXTINF:-1 group-title="👶Детские",CARTOON NETWORK
+#EXTINF:-1 group-title="👶 Детские",CARTOON NETWORK
 http://45.132.87.69:8080/cartoon_network/index.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/3227c06e-333b-4b1b-b657-3e3ab99ebd06-width200-quality90.jpeg", Cartoon Classics
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/3227c06e-333b-4b1b-b657-3e3ab99ebd06-width200-quality90.jpeg", Cartoon Classics
 http://88.218.242.237:8001/Cartoon_Classics
 
-#EXTINF:-1group-title="👶Детские",Cartoon Classics (vpn)
+#EXTINF:-1group-title="👶 Детские",Cartoon Classics (vpn)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://iptvx.one/picons/ryzhy.png", Рыжий
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://iptvx.one/picons/ryzhy.png", Рыжий
 https://s06.watcher.uz/133/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjcwMTc3LCJsb2dpbiI6InR2LTI3MDE3NyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNjUwMjgzMDI3fQ.LadLj4b6plIxTGCWntQQqsQGZ3R9EsvwhaXQd1sur2g%3A15
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://can-of-worms.co.uk/7069-large_default/tom-and-jerry-wooden-coaster.jpg" tvg-id="no_epg_mult" , Tom & Jerry TV
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://can-of-worms.co.uk/7069-large_default/tom-and-jerry-wooden-coaster.jpg" tvg-id="no_epg_mult" , Tom & Jerry TV
 https://rpn3.bozztv.com/dvrfl07/giatv-208314/playlist.m3u8
 
-#EXTINF:-1 group-title="👶Детские", Капитан Фантастика
+#EXTINF:-1 group-title="👶 Детские", Капитан Фантастика
 https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="👶Детские",TIJI
+#EXTINF:-1 group-title="👶 Детские",TIJI
 https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="smaylik-tv",Смайл  	
+#EXTINF:-1 group-title="👶 Детские" tvg-id="smaylik-tv",Смайл  	
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://epg.iptvx.one/picons/detkinoint-tviksel.png", Детское кино International
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://epg.iptvx.one/picons/detkinoint-tviksel.png", Детское кино International
 http://195.209.212.23:8081/hls/Detskoe_Kino_int/playlist.m3u8
 
-#EXTINF:-1 group-title="👶Детские", Gulli Girl
+#EXTINF:-1 group-title="👶 Детские", Gulli Girl
 https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="👶Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Карусель
+#EXTINF:-1 group-title="👶 Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Карусель
 #EXTVLCOPT:http-user-agent=KizugTV
 http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
-#EXTINF:-1 group-title="👶Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl2", Карусель (+2)
+#EXTINF:-1 group-title="👶 Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl2", Карусель (+2)
 #EXTVLCOPT:http-user-agent=KizugTV
 http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_2/variant.m3u8
-#EXTINF:-1 group-title="👶Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl4", Карусель (+4)
+#EXTINF:-1 group-title="👶 Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl4", Карусель (+4)
 #EXTVLCOPT:http-user-agent=KizugTV
 http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_4/variant.m3u8
 
-#EXTINF:-1 group-title="👶Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl7", Карусель (+7)
+#EXTINF:-1 group-title="👶 Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl7", Карусель (+7)
 #EXTVLCOPT:http-user-agent=KizugTV
 http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_7/variant.m3u8
 
-#EXTINF:-1 group-title="👶Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl8", Карусель (+8)
+#EXTINF:-1 group-title="👶 Детские" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="karusel-pl8", Карусель (+8)
 #EXTVLCOPT:http-user-agent=KizugTV
 http://s14553.cdn.ngenix.net/hls/CH_R01_KARUSEL_SLIN/variant.m3u8?version=2
 
-#EXTINF:-1  group-title="👶Детские" tvg-id="v-gostiax-u-skazki" ,В гостях у сказки 
+#EXTINF:-1  group-title="👶 Детские" tvg-id="v-gostiax-u-skazki" ,В гостях у сказки 
 https://s06.watcher.uz/135/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MTg1MTUwLCJsb2dpbiI6InR2LTE4NTE1MCIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNzgwNjk3NTc4fQ.bXNxmt2iOlX4qQ8TitFHFzmB2Kxh7DkhMjEQXb-aEgc%3A8
-#EXTINF:-1  group-title="👶Детские"  tvg-id="tiji" ,Tiji
+#EXTINF:-1  group-title="👶 Детские"  tvg-id="tiji" ,Tiji
 https://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8?token=test
-#EXTINF:-1  group-title="👶Детские"  tvg-id="jimjam" ,JimJam
+#EXTINF:-1  group-title="👶 Детские"  tvg-id="jimjam" ,JimJam
 
-#EXTINF:-1 group-title="👶Детские", Nick Jr
+#EXTINF:-1 group-title="👶 Детские", Nick Jr
 http://91.205.196.7:8000/play/a01q
-#EXTINF:-1 group-title="👶Детские", Nickelodeon
+#EXTINF:-1 group-title="👶 Детские", Nickelodeon
 https://stream2.cinerama.uz/1032/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1  group-title="👶Детские" tvg-id="da-vinci" ,Da Vinci
+#EXTINF:-1  group-title="👶 Детские" tvg-id="da-vinci" ,Da Vinci
 https://s7.iptv-24.net/1231/index.m3u8
 
-#EXTINF:-1 group-title="👶Детские", СТС Kids HD
+#EXTINF:-1 group-title="👶 Детские", СТС Kids HD
 http://45.146.165.179:8080/hls.php?c=px02102
 
-#EXTINF:-1 group-title="👶Детские", Тооку
+#EXTINF:-1 group-title="👶 Детские", Тооку
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
 
-#EXTINF:-1 group-title="👶Детские", Солнце
+#EXTINF:-1 group-title="👶 Детские", Солнце
 http://stream-msk-08.ott.tricolor.tv/dtv/id253_MSKSG-PVR-1--Disney/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="👶Детские",Мама
+#EXTINF:-1 group-title="👶 Детские",Мама
 http://stream-msk-11.ott.tricolor.tv/dtv/id519_MSKSG-PVR-1--Mama/03/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1 group-title="👶Детские", 2x2
+#EXTINF:-1 group-title="👶 Детские", 2x2
 https://stream-msk-20.ott.tricolor.tv/dtv/id975_MSKSG-PVR-1--2x2/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 
-#EXTINF:-1  group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://grizly.club/uploads/posts/2023-01/1674668760_grizly-club-p-mamontenok-klipart-7.png", Мамонтёнок
+#EXTINF:-1  group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://grizly.club/uploads/posts/2023-01/1674668760_grizly-club-p-mamontenok-klipart-7.png", Мамонтёнок
 https://venera.movify.tv/MamontRu/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1  group-title="👶Детские" tvg-logo="https://www.cableman.ru/sites/default/files/pingvin_lolo_obychnyy_0_0.png", Пингвин
+#EXTINF:-1  group-title="👶 Детские" tvg-logo="https://www.cableman.ru/sites/default/files/pingvin_lolo_obychnyy_0_0.png", Пингвин
 https://venera.movify.tv/PingvinRu/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="👶Детские", Мульт HD
+#EXTINF:-1 group-title="👶 Детские", Мульт HD
 https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="👶Детские", Лёва
+#EXTINF:-1 group-title="👶 Детские", Лёва
 https://tinyurl.com/teh55yef/15098/index.m3u8
 
-#EXTINF:-1 group-title="👶Детские", Уникум
+#EXTINF:-1 group-title="👶 Детские", Уникум
 https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="👶Детские", Детский мир
+#EXTINF:-1 group-title="👶 Детские", Детский мир
 http://66.90.110.10:8080/hLLE1IbR3f/index.m3u8?token=CNVkbIWpdNQAUXGC
 
-#EXTINF:-1 group-title="👶Детские", Ani
+#EXTINF:-1 group-title="👶 Детские", Ani
 http://185.46.16.239:8000/Ani
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://i.amediateka.tech/trim/640x320/_stor_/cms/content-contentasset/2/15/c57ef3526c50f0e14285183664949215-298383-6b6e217aaa074b9db1f0987e2f0b5d1d.png", Бригада Багз Банни
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://i.amediateka.tech/trim/640x320/_stor_/cms/content-contentasset/2/15/c57ef3526c50f0e14285183664949215-298383-6b6e217aaa074b9db1f0987e2f0b5d1d.png", Бригада Багз Банни
 https://rpn3.bozztv.com/dvrfl07/ushba-t6/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://i.postimg.cc/BvqS8HVV/1.png", Чип и Дейл
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://i.postimg.cc/BvqS8HVV/1.png", Чип и Дейл
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://i.postimg.cc/RCgvJhdQ/image.png", СоюзМультфильм
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://i.postimg.cc/RCgvJhdQ/image.png", СоюзМультфильм
 http://194.26.229.213/souzmultfilm/index.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/960px-Big_buck_bunny_poster_big.jpg",BIGS BUGS BUNNY
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/960px-Big_buck_bunny_poster_big.jpg",BIGS BUGS BUNNY
 https://video1.getstreamhosting.com:1936/8006/8006/playlist.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwasG09brFBqG1iPgM4K_0sZozlENZI67eQ&s", Mr.Bean Cartoon
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwasG09brFBqG1iPgM4K_0sZozlENZI67eQ&s", Mr.Bean Cartoon
 https://bl.rutube.ru/livestream/0e9e44725d5d5ab7ee92c10b40215419/index.m3u8?s=Mc7fgOzI6ZPVFjFNmO4mtw&e=2065265033&scheme=https
 
-#EXTINF:-1 group-title="👶Детские" tvg-id="no_epg_mult" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/92/Ketnet_Jr._Logo.png", Ketnet Junior
+#EXTINF:-1 group-title="👶 Детские" tvg-id="no_epg_mult" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/92/Ketnet_Jr._Logo.png", Ketnet Junior
 https://virtch.vrtcdn.be/v1/channel/KETNET_JUNIOR_PROD_HLS/ketnet_junior_prod_hls-hls.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="http://de1.plist.link/plepg/img/channels/425.png?69c29495ba3b1",Чижик
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="http://de1.plist.link/plepg/img/channels/425.png?69c29495ba3b1",Чижик
 http://de1.plist.link:3355/FGfpnUmovVu5425/index.m3u8?token=5IbUTue09FDrDb-w2uQumgxCIblVbXTzlGUQG08PUR4KECO7MFQ8c1N6qA7AB-5d.tg6457680141
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png", Mr. Bean (vpn)
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png", Mr. Bean (vpn)
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="http://img.prosto.tv/storage/channel/logo/ch00317.png" tvg-id="no_epg_mult",МультStream (vpn)
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="http://img.prosto.tv/storage/channel/logo/ch00317.png" tvg-id="no_epg_mult",МультStream (vpn)
 http://iptv.prosto.tv:7000/ch320/video.m3u8?secret=4hhbmi16
 
-#EXTINF:-1 group-title="👶Детские",DUCK TV
+#EXTINF:-1 group-title="👶 Детские",DUCK TV
 https://s1.iptv-24.net/1271/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="👶Детские" tvg-logo="https://i.pinimg.com/1200x/2d/46/75/2d4675dede1bc9125dc36ec8528e5103.jpg" tvg-id="no_epg_mult",Tom And Jerry (vpn)
+#EXTINF:-1 group-title="👶 Детские" tvg-logo="https://i.pinimg.com/1200x/2d/46/75/2d4675dede1bc9125dc36ec8528e5103.jpg" tvg-id="no_epg_mult",Tom And Jerry (vpn)
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 
 
@@ -34939,142 +35086,3 @@ http://13.hls.gd/ch3048/mono.m3u8?token=andreas80.v2_M3rWMwhaw-3GsVrVdiULR4u0hgO
 
 
 
-
-
-#EXTGRP:😅 Развлекательные
-#EXTINF:-1 tvg-id="BCU Russia 90s HD" group-title="😅 Развлекательные" tvg-logo="https://bittv.ltd/images/icon/200x200/bcu/bcu-russia90s.png",BCU Russia 90s HD
-https://tinyurl.com/29demc8d
-#EXTINF:-1 tvg-id="Beach TV" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q1308b31f2.png",Beach TV
-https://tinyurl.com/23q85rnv
-#EXTINF:-1 tvg-id="Beach TV 2" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/proxy/https://www.lyngsat-logo.com/logo/tv/ww/wpct_panama_city_beach.png",Beach TV 2
-https://tinyurl.com/226v8yhq
-#EXTINF:-1 tvg-id="Beach TV 3" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/proxy/https://www.lyngsat-logo.com/logo/tv/ww/wpct_panama_city_beach.png",Beach TV 3
-https://tinyurl.com/2xvq4ca8
-#EXTINF:-1 tvg-id="BOX Game HD" group-title="😅 Развлекательные" tvg-logo="https://bittv.ltd/images/icon/200x200/box/box-game.png",BOX Game HD
-https://tinyurl.com/2xoupp3g
-#EXTINF:-1 tvg-id="CGTN Русский" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q3n1a7beb5b.png",CGTN Русский
-https://tinyurl.com/28b9kk2l
-#EXTINF:-1 tvg-id="Curiosity Stream HD" group-title="😅 Развлекательные" tvg-logo="https://bittv.ltd/images/icon/220x132/Curiosity.png",Curiosity Stream HD
-https://tinyurl.com/26lwlsc3
-#EXTINF:-1 tvg-id="EuroNews" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q567a53b51.png",EuroNews
-https://tinyurl.com/2287mjp8
-#EXTINF:-1 tvg-id="GagsNetwork" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q2n67d18b08.png",GagsNetwork
-https://tinyurl.com/27b9a39a
-#EXTINF:-1 tvg-id="GL Naked and Funny (Голые и cмешные)" group-title="😅 Развлекательные" tvg-logo="https://s1.oktv.uz:2020/logos/28b16e223137a48786e36936.png",GL Naked and Funny (Голые и cмешные)
-https://tinyurl.com/258mpw7o
-#EXTINF:-1 tvg-id="KLI Битва Экстрасенсов" group-title="😅 Развлекательные" tvg-logo="http://only4.tv/ch/9980.png",KLI Битва Экстрасенсов
-https://tinyurl.com/2bjy7erc
-#EXTINF:-1 tvg-id="Luxury HD" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q3796b7bdf.png",Luxury HD
-https://tinyurl.com/2d2p94zk
-#EXTINF:-1 tvg-id="OstWest" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q56f554eec.png",OstWest
-https://tinyurl.com/286jx88a
-#EXTINF:-1 tvg-id="PlayBoyz TV HD" group-title="😅 Развлекательные" tvg-logo="https://s1.oktv.uz:2020/logos/beee9f1f8d82f571f0f69322.png",PlayBoyz TV HD
-https://tinyurl.com/2b3jur3u
-#EXTINF:-1 tvg-id="Play-X 6 Кадров HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X 6 Кадров HD
-https://tinyurl.com/263wg46o
-#EXTINF:-1 tvg-id="Play-X 90-E HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X 90-E HD
-https://tinyurl.com/2bvyb8uv
-#EXTINF:-1 tvg-id="Play-X Beast Games HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Beast Games HD
-https://tinyurl.com/2488akbu
-#EXTINF:-1 tvg-id="Play-X Военная Приемка HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Военная Приемка HD
-https://tinyurl.com/25u44gww
-#EXTINF:-1 tvg-id="Play-X География Уральских Пельменей HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X География Уральских Пельменей HD
-https://tinyurl.com/28debsf2
-#EXTINF:-1 tvg-id="Play-X Женский Стендап HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Женский Стендап HD
-https://tinyurl.com/252mo25v
-#EXTINF:-1 tvg-id="Play-X Игра(ТНТ) HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Игра(ТНТ) HD
-https://tinyurl.com/2yov38tr
-#EXTINF:-1 tvg-id="Play-X Импровизаторы HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Импровизаторы HD
-https://tinyurl.com/2a2a5p34
-#EXTINF:-1 tvg-id="Play-X Между Нами HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Между Нами HD
-https://tinyurl.com/2y4mlzru
-#EXTINF:-1 tvg-id="Play-X Пограничный HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Пограничный HD
-https://tinyurl.com/23v9db3l
-#EXTINF:-1 tvg-id="Play-X Последний Герой HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Последний Герой HD
-https://tinyurl.com/2cpqbsab
-#EXTINF:-1 tvg-id="Play-X Про Людей и Войну HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Про Людей и Войну HD
-https://tinyurl.com/2yw42xlv
-#EXTINF:-1 tvg-id="Play-X Русская Дорога HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Русская Дорога HD
-https://tinyurl.com/28kkak76
-#EXTINF:-1 tvg-id="Play-X Тайны Чапман HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Тайны Чапман HD
-https://tinyurl.com/259smqv2
-#EXTINF:-1 tvg-id="Play-X Уральские Пельмени HD" group-title="😅 Развлекательные" tvg-logo="http://138.16.142.39:2095/logo_play_x.png",Play-X Уральские Пельмени HD
-https://tinyurl.com/2bvbvdga
-#EXTINF:-1 tvg-id="TV Brics" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q57be805fb.png",TV Brics
-https://tinyurl.com/2az22hbv
-#EXTINF:-1 tvg-id="WFC HD" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q5n5b75d6a7.png",WFC HD
-https://tinyurl.com/2cuv4275
-#EXTINF:-1 tvg-id="Анекдот ТВ" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q679c6adde.png",Анекдот ТВ
-https://tinyurl.com/2bw783l9
-#EXTINF:-1 tvg-id="Выжить любой Ценой" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/v11329.png",Выжить любой Ценой
-https://tinyurl.com/2akkvkqs
-#EXTINF:-1 tvg-id="Девятка ТВ" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q6n1f4a1506.png",Девятка ТВ
-https://tinyurl.com/2yfrfmqh
-#EXTINF:-1 tvg-id="Женский Журнал HD" group-title="😅 Развлекательные" tvg-logo="http://only4.tv/ch/9672.png",Женский Журнал HD
-https://tinyurl.com/2d3v5w8v
-#EXTINF:-1 tvg-id="Жизнь Глазова" group-title="😅 Развлекательные" tvg-logo="http://1lot.tv/ch/417.png",Жизнь Глазова
-https://tinyurl.com/2cn7fose
-#EXTINF:-1 tvg-id="КВН ТВ" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q14716f65c.png",КВН ТВ
-https://tinyurl.com/25e55amu
-#EXTINF:-1 tvg-id="Конгресс ТВ HD" group-title="😅 Развлекательные" tvg-logo="https://bittv.ltd/images/icon/220x132/kongresstv.png",Конгресс ТВ HD
-https://tinyurl.com/2449f85e
-#EXTINF:-1 tvg-id="Магнат HD" group-title="😅 Развлекательные" tvg-logo="http://1lot.tv/ch/9656.png",Магнат HD
-https://tinyurl.com/22t4bzut
-#EXTINF:-1 tvg-id="Мамонт ТВ" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q3n729a74af.png",Мамонт ТВ
-https://tinyurl.com/28n66nm3
-#EXTINF:-1 tvg-id="Мамонт ТВ HD" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/proxy/https://iptvx.one/picons/mamonttv.png",Мамонт ТВ HD
-https://tinyurl.com/2csc7vp8
-#EXTINF:-1 tvg-id="Мир Белогорья" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q41a288586.png",Мир Белогорья
-https://tinyurl.com/23nzpxou
-#EXTINF:-1 tvg-id="Мой Мир" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q2n19878595.png",Мой Мир
-https://tinyurl.com/27yacryy
-#EXTINF:-1 tvg-id="Назад в 90-e" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q2n4c72617b.png",Назад в 90-e
-https://tinyurl.com/24xs9ezz
-#EXTINF:-1 tvg-id="Народ всё Видит" group-title="😅 Развлекательные" tvg-logo="http://only4.tv/ch/9406.png",Народ всё Видит
-https://tinyurl.com/24s9mtcj
-#EXTINF:-1 tvg-id="Настоящее Время" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q4n39c52e15.png",Настоящее Время
-https://tinyurl.com/29ru4j9p
-#EXTINF:-1 tvg-id="Настоящее время HD" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q37c7b07c2.png",Настоящее время HD
-https://tinyurl.com/236dswoh
-#EXTINF:-1 tvg-id="Наши Города HD" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q4n37a9adf5.png",Наши Города HD
-https://tinyurl.com/24ezwlw2
-#EXTINF:-1 tvg-id="Новый Игровой Канал" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/logos/noviy-kanal-ua.png",Новый Игровой Канал
-https://tinyurl.com/22pn5pbx
-#EXTINF:-1 tvg-id="Новый Русский HD" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/logos/noviy-kanal-ua.png",Новый Русский HD
-https://tinyurl.com/2b3288ha
-#EXTINF:-1 tvg-id="Перец Int." group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q110bbe6b7.png",Перец Int.
-https://tinyurl.com/22zrr548
-#EXTINF:-1 tvg-id="Твоё ТВ HD" group-title="😅 Развлекательные" tvg-logo="http://1lot.tv/ch/6445.png",Твоё ТВ HD
-https://tinyurl.com/2c4cxaz3
-#EXTINF:-1 tvg-id="Твоё ТВ Юмор HD" group-title="😅 Развлекательные" tvg-logo="http://1lot.tv/ch/9045.png",Твоё ТВ Юмор HD
-https://tinyurl.com/2afg6duy
-#EXTINF:-1 tvg-id="ТНТ4" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q4n43d725e2.png",ТНТ4
-https://tinyurl.com/2xhhoja4
-#EXTINF:-1 tvg-id="ТНТ4 (+2)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q5n2da970c4.png",ТНТ4 (+2)
-https://tinyurl.com/226dzfv6
-#EXTINF:-1 tvg-id="ТНТ4 (+4)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q6n2da97086.png",ТНТ4 (+4)
-https://tinyurl.com/25h5697a
-#EXTINF:-1 tvg-id="ТНТ4 (+7)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q1n2da97029.png",ТНТ4 (+7)
-https://tinyurl.com/26bjjoyb
-#EXTINF:-1 tvg-id="ТНТ4 HD" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q3n15bc86c1.png",ТНТ4 HD
-https://tinyurl.com/249x2jwp
-#EXTINF:-1 tvg-id="Успех ТВ" group-title="😅 Развлекательные" tvg-logo="http://m3u.uztv.su:2025/logos/uspeh.png",Успех ТВ
-https://tinyurl.com/2yzrglau
-#EXTINF:-1 tvg-id="Че" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q2n233a281.png",Че
-https://tinyurl.com/2ypms8hm
-#EXTINF:-1 tvg-id="Че (+2)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q34ef3007b.png",Че (+2)
-https://tinyurl.com/23ezm55o
-#EXTINF:-1 tvg-id="Че (+4)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q44ef300b9.png",Че (+4)
-https://tinyurl.com/26zevb83
-#EXTINF:-1 tvg-id="Че (+7)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q54ef30116.png",Че (+7)
-https://tinyurl.com/22d8u34v
-#EXTINF:-1 tvg-id="Ю" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q541fe4a3a.png",Ю
-https://tinyurl.com/2ankwjb8
-#EXTINF:-1 tvg-id="Ю (+2)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q62fd2573d.png",Ю (+2)
-https://tinyurl.com/2ccgqfwa
-#EXTINF:-1 tvg-id="Ю (+4)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q12fd2577b.png",Ю (+4)
-https://tinyurl.com/25oxhte2
-#EXTINF:-1 tvg-id="Ю (+7)" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q22fd257d8.png",Ю (+7)
-https://tinyurl.com/24tj4eky
-#EXTINF:-1 tvg-id="Ювелирочка" group-title="😅 Развлекательные" tvg-logo="http://45.146.165.179:8080/img/q51dccfa00.png",Ювелирочка
-https://tinyurl.com/237nahvw
