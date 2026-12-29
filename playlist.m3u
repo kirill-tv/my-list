@@ -3487,18 +3487,6 @@ http://cdntv.online/high/tcle1wzbv7/2258.m3u8
 
 
 
-
-#EXTINF:-1 group-title="🎥 Колобок ТВ" tvg-id="ttv31951" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n2fbaa46e-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/g22jwWVw8SslYQFpcD7vrKQ9t0c5FR.png",Колобок ТВ -  Бивис и Батт-Хед
-#EXTGRP:🎥 Колобок ТВ
-http://217.114.43.113:8080/channel/n2fbaa46e/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="🎥 Колобок ТВ" tvg-id="hlsproxy-6067" catchup="default" catchup-source="http://217.114.43.113:8080/archive/4ab2c4cc-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/M8TX2GRaKbdOCN54YunQooO18YNFJx.png",Колобок ТВ -  Женская лига
-#EXTGRP:🎥 Колобок ТВ
-http://217.114.43.113:8080/channel/4ab2c4cc/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="🎥 Колобок ТВ" tvg-id="hlsproxy-6067" catchup="default" catchup-source="http://217.114.43.113:8080/archive/26608f99-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/CQlfyURUABN1hdfOrTjRw70WxUtPjY.png",Колобок ТВ -  Конь БоДжек
-#EXTGRP:🎥 Колобок ТВ
-http://217.114.43.113:8080/channel/26608f99/index.m3u8?q=18335474e221f538071bcde2a75aec08
-#EXTINF:-1 group-title="🎥 Колобок ТВ" tvg-id="hlsproxy-6067" catchup="default" catchup-source="http://217.114.43.113:8080/archive/n429f5333-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/tVtNhyj6FOFsDkMaeSYtajWylrdVYH.png",Колобок ТВ -  Повторная загрузка
-#EXTGRP:🎥 Колобок ТВ
 http://217.114.43.113:8080/channel/n429f5333/index.m3u8?q=18335474e221f538071bcde2a75aec08
 #EXTINF:-1 group-title="🎥 Колобок ТВ" tvg-id="hlsproxy-6067" catchup="default" catchup-source="http://217.114.43.113:8080/archive/53635e29-${start}-${duration}.m3u8?q=18335474e221f538071bcde2a75aec08" catchup-days="7" tvg-logo="http://ttvrun.one/uploads/HRmzH9VkBKbZIPbcMtJyU65L6wkGUx.png",Колобок ТВ - Looney Tunes
 #EXTGRP:🎥 Колобок ТВ
