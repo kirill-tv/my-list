@@ -1127,9 +1127,6 @@ https://stream-msk-14.ott.tricolor.tv:443/dtv/id614_MSKSG-PVR-1--Ohotnik_i_ryb_i
 http://stitch.teletarget.ru/vintera/terra/index.m3u8
 #EXTINF:-1  tvg-id="oxotnik-i-rybolov" ,Диалоги о Рыбалке
 #EXTGRP:🎣 Охота и рыбалка
-http://hls.peers.tv/streaming/dialogi_o_rybalke/16/vh1w/playlist.m3u8?token=d680c0c502834299a358e0c1783e9f94&client=97
-#EXTINF:-1  tvg-id="oxotnikrybolov" ,Охотник и рыболов
-#EXTGRP:🎣 Охота и рыбалка
 http://cdntv.online/high/hvjm5u94w7/271.mpeg
 #EXTINF:-1  tvg-id="oxotikrybolov" ,Дикий
 #EXTGRP:🎣 Охота и рыбалка
