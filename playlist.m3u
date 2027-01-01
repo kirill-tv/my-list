@@ -1124,7 +1124,6 @@ https://live-mirror-18.ott.tricolor.tv/dtv/id1014_MSKSG-PVR-1--Kinozal26_SD/04/p
 #EXTINF:-1 group-title="🎣 Охота и рыбалка" tvg-id="Охотник и Рыболов Int ", Охотник и рыболов International
 https://stream-msk-14.ott.tricolor.tv:443/dtv/id614_MSKSG-PVR-1--Ohotnik_i_ryb_int_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 #EXTGRP:🎣 Охота и рыбалка
-http://cdntv.online/high/hvjm5u94w7/271.mpeg
 #EXTINF:-1  tvg-id="oxotikrybolov" ,Дикий
 #EXTGRP:🎣 Охота и рыбалка
 https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8
@@ -1137,7 +1136,14 @@ http://cdn.balelbrus.com/bigteisti9/DIKAYAOHOTA/index.m3u8?token=U2VyZ2lvNTV8fE5
 #EXTINF:0 tvg-logo="https://p.rapidnas.org/img/logos/show/dikaya-rybalka-hd.png" tvg-id="elb191",Дикая Рыбалка HD
 #EXTGRP:🎣 Охота и рыбалка
 http://cdn.balelbrus.com/bigteisti9/DIKAYARYBALKA/index.m3u8?token=U2VyZ2lvNTV8fE5qVXlOREV4
-
+#EXTINF:-1 group-title="🎣 Охота и рыбалка",Охотник и Рыболов HD
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=Yy4ehw-YB7ZiY2SyvFot-w&e=2066519762&scheme=https
+#EXTINF:-1 group-title="🎣 Охота и рыбалка",Охотник и рыболов
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=PwJ0rnTzfyYCgqlWLbHmCw&e=2069285052&scheme=https
+http://cdn.balelbrus.com/bigteisti19/08946924/index.m3u8?token=U2VyZ2lvNTV8fE5qVXlOREV4
+#EXTINF:0 tvg-logo="https://p.rapidnas.org/img/logos/show/oxotnik-i-rybolov-hd.png" tvg-id="elb374",Рыболов
+#EXTGRP:🎣 Охота и рыбалка
+http://cdn.balelbrus.com/bigteisti1/rybolov/index.m3u8?token=U2VyZ2lvNTV8fE5qVXlOREV4
 
 #EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg",Смотрим 100% Ток-шоу
 https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8
