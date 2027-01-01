@@ -1119,28 +1119,34 @@ https://s1.iptv-24.net/1251/tracks-v1a1/mono.m3u8
 
 
 
-#EXTINF:-1 tvg-id="Диалоги о рыбалке HD" group-title="🎣 Охота и рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/1b753ebc647f3b96f1be8ce5e852.png?d=1792067470" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/1b753ebc647f3b96f1be8ce5e852/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Диалоги о рыбалке HD
-http://tv.bcumedia.pro/1b753ebc647f3b96f1be8ce5e852/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Дикая охота HD" group-title="🎣 Охота и рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/10bab22b2edd3694c29bb5f737437a1e.png?d=1787067047" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/10bab22b2edd3694c29bb5f737437a1e/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикая охота HD
-http://tv.bcumedia.pro/10bab22b2edd3694c29bb5f737437a1e/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Дикая рыбалка HD" group-title="🎣 Охота и рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/b623447fa96f2e4239cb4ba5c977ffc3.png?d=1787067047" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/b623447fa96f2e4239cb4ba5c977ffc3/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикая рыбалка HD
-http://tv.bcumedia.pro/b623447fa96f2e4239cb4ba5c977ffc3/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Дикий" group-title="🎣 Охота и рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/4076843ca7f6f40484fa4a015793616c.png?d=1785691848" catchup="default" catchup-days="3" catchup-source="http://tv.bcumedia.pro/4076843ca7f6f40484fa4a015793616c/video-${start}-${duration}.m3u8?token=z68cdxrqxk" timeshift="3",Дикий
-http://tv.bcumedia.pro/4076843ca7f6f40484fa4a015793616c/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Охота и рыбалка" group-title="🎣 Охота и рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/e7b73fb39bfc56fb6fca26e8f33fc0cb.png?d=1792243821" catchup-days="0",Охота и рыбалка HD
-http://tv.bcumedia.pro/e7b73fb39bfc56fb6fca26e8f33fc0cb/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Охотник и рыболов HD" group-title="🎣 Охота и рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/952b9d9b804fd06e909e8c5dadf.png?d=1792070485" catchup-days="0",Охотник и рыболов HD
-http://tv.bcumedia.pro/952b9d9b804fd06e909e8c5dadf/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Рыбалка и охота" group-title="🎣 Охота и рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/57b4e4ca784316bc440ded0af9a5adf3.png?d=1792065683" catchup-days="0",Рыбалка и охота HD
-http://tv.bcumedia.pro/57b4e4ca784316bc440ded0af9a5adf3/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 tvg-id="Рыболов" group-title="🎣 Охота и рыбалка" tvg-logo="https://bcumedia.pro/storage/images/channels/b3890f3223b3040d69fe2404c159dace.png?d=1792065683" catchup-days="0",Рыболов HD
-http://tv.bcumedia.pro/b3890f3223b3040d69fe2404c159dace/video.m3u8?token=z68cdxrqxk
-#EXTINF:-1 group-title="🎣 Охота и рыбалка" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00532.jpg",Рыбалка 
-http://iptv.prosto.tv:7000/ch344/video.m3u
 #EXTINF:-1 group-title="🎣 Охота и рыбалка" tvg-logo="https://katinklev.ru/wp-content/uploads/2025/07/klev_logo-1.png" tvg-id="no_epg", Астраханский Клёв!
 https://live-mirror-18.ott.tricolor.tv/dtv/id1014_MSKSG-PVR-1--Kinozal26_SD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
 #EXTINF:-1 group-title="🎣 Охота и рыбалка" tvg-id="Охотник и Рыболов Int ", Охотник и рыболов International
 https://stream-msk-14.ott.tricolor.tv:443/dtv/id614_MSKSG-PVR-1--Ohotnik_i_ryb_int_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="🎣 Охота и рыбалка",Диалоги о рыбалке
+https://flussonic.mkpnet.ru/tv-695a246cce5fb820/video.m3u8
+#EXTINF:-1 group-title="🎣 Охота и рыбалка", Дикая рыбалка HD
+http://45.146.165.179:8080/hls.php?c=nf805e6c
+#EXTINF:-1 group-title="🎣 Охота и рыбалка", ДИКАЯ ОХОТА HD
+http://45.146.165.179:8080/hls.php?c=n451d7c8d
+#EXTINF:-1 group-title="🎣 Охота и рыбалка", ДИКАЯ ОХОТА HD
+http://de1.plist.link:3355/FGfpnUmovVu5449/index.m3u8?token=oYHLnks0X_7VBji5gzX9LbAgH9IaHd7spKi2VyVO1DRHnl00JeGd75e7pIsXfPf6.tg6457680141
+#EXTINF:-1 group-title="🎣 Охота и рыбалка" tvg-id="oxota-i-rybalka", Охота и рыбалка
+http://45.146.165.179:8080/hls.php?c=n2085baab
+#EXTINF:-1 group-title="🎣 Охота и рыбалка" tvg-id="oxota-i-rybalka", РЫБАЛКА И ОХОТА HD
+#EXTINF:-1 group-title="🎣 Охота и рыбалка", Дикий
+http://hls127.freeott.top:8080/Dikiy/video.m3u8
+#EXTINF:-1 group-title="🎣 Охота и рыбалка" tvg-id="Охотник и рыболов HD", Охотник и рыболов HD
+http://sgw.ott.tricolor.tv/streamingGateway/GetLivePlayList?source=HD_Oh_Rbl.m3u8&serviceArea=MSK-SA-1&drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+#EXTINF:-1 group-title="🎣 Охота и рыбалка", Рыболов
+https://stream-msk-13.ott.tricolor.tv/dtv/id665_MSKSG-PVR-1--Rybalov/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiIzNjAyNTUwNDI2MjA5MSIsImV4cCI6MTc5ODg5MTg1NiwiaHdpZCI6IjVlODA1NGRlZmQxNGRjZWVhNzA0MmZmMzFhMGRiMzg2YWRmZDMwZWY0MDRmZWEwM2I0YWIyZjU2OWM2YWY3OWMiLCJsYXN0X3JlcV9kYXRlIjoxNzk4Mjg3MDU2LCJzZXNzaW9uX2lkIjoiYjE1Mzk5YzY1MmJiMmE5NTE5YTZlMThmMTk4NjNiNGMiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.dhGo2r0gT2QhOC3gcVZTpgnm1QpBwMSwjN5kcWU1uvA
+
+
+
+
+
+
+
 
 
 
