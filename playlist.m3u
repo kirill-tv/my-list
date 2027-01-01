@@ -1130,13 +1130,19 @@ http://stitch.teletarget.ru/vintera/terra/index.m3u8
 http://hls.peers.tv/streaming/dialogi_o_rybalke/16/vh1w/playlist.m3u8?token=d680c0c502834299a358e0c1783e9f94&client=97
 #EXTINF:-1  tvg-id="oxotnikrybolov" ,Охотник и рыболов
 #EXTGRP:🎣 Охота и рыбалка
-https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=S3OW3K1q-6sHOoToygA7gg&e=2083580093&scheme=https#EXTGRP:Познавательные 🤓
-#EXTINF:-1 tvg-id="ohota-i-rybalka",Охота и рыбалка
-#EXTGRP:🎣 Охота и рыбалка
 http://cdntv.online/high/hvjm5u94w7/271.mpeg
 #EXTINF:-1  tvg-id="oxotikrybolov" ,Дикий
-
-
+#EXTGRP:🎣 Охота и рыбалка
+https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8
+#EXTINF:0 tvg-logo="https://p.rapidnas.org/img/logos/poznanie/dialogi-o-rib.png" tvg-id="elb189",Диалоги о рыбалке
+#EXTGRP:🎣 Охота и рыбалка
+http://cdn.balelbrus.com/bigteisti10/dialogi/index.m3u8?token=U2VyZ2lvNTV8fE5qVXlOREV4
+#EXTINF:0 tvg-logo="https://p.rapidnas.org/img/logos/show/dikaya-oxota-hd.png" tvg-id="elb190",Дикая Охота HD
+#EXTGRP:🎣 Охота и рыбалка
+http://cdn.balelbrus.com/bigteisti9/DIKAYAOHOTA/index.m3u8?token=U2VyZ2lvNTV8fE5qVXlOREV4
+#EXTINF:0 tvg-logo="https://p.rapidnas.org/img/logos/show/dikaya-rybalka-hd.png" tvg-id="elb191",Дикая Рыбалка HD
+#EXTGRP:🎣 Охота и рыбалка
+http://cdn.balelbrus.com/bigteisti9/DIKAYARYBALKA/index.m3u8?token=U2VyZ2lvNTV8fE5qVXlOREV4
 
 
 #EXTINF:-1 group-title="🎉 Развлекалово" tvg-logo="https://cdn.smotrim.ru/photobank/prod/large/156/431/82.jpg",Смотрим 100% Ток-шоу
